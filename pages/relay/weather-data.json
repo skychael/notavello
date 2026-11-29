@@ -1,33 +1,33 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T10:33:26.068Z",
-  "latest_success_at": "2026-11-29T10:33:26.068Z",
+  "generated_at": "2026-11-29T19:21:35.983Z",
+  "latest_success_at": "2026-11-29T19:21:35.983Z",
   "status": "ok",
   "items": [
     {
-      "id": "012337d9be399dc1",
-      "title": "SPC Nov 29, 2026 Day 4-8 Severe Weather Outlook",
-      "url": "https://www.spc.noaa.gov/products/exper/day4-8",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-11-29T10:03:24.000Z",
-      "topic": "Hurricane",
-      "status": "ok"
-    },
-    {
-      "id": "577689e4c4b11dcc",
-      "title": "SPC Nov 29, 2026 0700 UTC Day 2 Convective Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_0700.html",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-11-29T06:52:13.000Z",
-      "topic": "Hurricane",
-      "status": "ok"
-    },
-    {
-      "id": "b5ad93019d019ede",
-      "title": "Atlantic Tropical Weather Outlook",
-      "url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
+      "id": "ee8e390990a944fc",
+      "title": "Eastern North Pacific Tropical Weather Outlook",
+      "url": "https://www.nhc.noaa.gov/gtwo.php?basin=epac",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-11-29T05:03:07.000Z",
+      "published_at": "2026-11-29T17:26:14.000Z",
+      "topic": "Hurricane",
+      "status": "ok"
+    },
+    {
+      "id": "4c31190a9c521e8a",
+      "title": "SPC Nov 29, 2026 1730 UTC Day 2 Convective Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_1730.html",
+      "publisher": "Storm Prediction Center",
+      "published_at": "2026-11-29T17:22:07.000Z",
+      "topic": "Hurricane",
+      "status": "ok"
+    },
+    {
+      "id": "38a1d8630caa0383",
+      "title": "SPC Nov 29, 2026 1630 UTC Day 1 Convective Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day1otlk_1630.html",
+      "publisher": "Storm Prediction Center",
+      "published_at": "2026-11-29T16:33:20.000Z",
       "topic": "Hurricane",
       "status": "ok"
     }
