@@ -1,15 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T02:11:31.715Z",
-  "latest_success_at": "2026-11-29T02:11:31.715Z",
+  "generated_at": "2026-11-29T10:33:26.068Z",
+  "latest_success_at": "2026-11-29T10:33:26.068Z",
   "status": "ok",
   "items": [
     {
-      "id": "8b47ae60d8cbd9b2",
-      "title": "SPC Nov 29, 2026 0100 UTC Day 1 Convective Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day1otlk_0100.html",
+      "id": "012337d9be399dc1",
+      "title": "SPC Nov 29, 2026 Day 4-8 Severe Weather Outlook",
+      "url": "https://www.spc.noaa.gov/products/exper/day4-8",
       "publisher": "Storm Prediction Center",
-      "published_at": "2026-11-29T00:49:18.000Z",
+      "published_at": "2026-11-29T10:03:24.000Z",
+      "topic": "Hurricane",
+      "status": "ok"
+    },
+    {
+      "id": "577689e4c4b11dcc",
+      "title": "SPC Nov 29, 2026 0700 UTC Day 2 Convective Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_0700.html",
+      "publisher": "Storm Prediction Center",
+      "published_at": "2026-11-29T06:52:13.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
@@ -18,17 +27,8 @@
       "title": "Atlantic Tropical Weather Outlook",
       "url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-11-28T23:28:34.000Z",
+      "published_at": "2026-11-29T05:03:07.000Z",
       "topic": "Hurricane",
-      "status": "ok"
-    },
-    {
-      "id": "17209d1a3cc8e283",
-      "title": "Flood Warning issued November 28 at 8:35PM EST by NWS Melbourne FL",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.defdccdf78ee2ab40d629dcd0d3843aaa77c1e80.001.1.cap",
-      "publisher": "National Weather Service",
-      "published_at": "2026-11-29T01:35:00.000Z",
-      "topic": "Flooding",
       "status": "ok"
     }
   ]
