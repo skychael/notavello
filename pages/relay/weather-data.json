@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T01:58:17.875Z",
-  "latest_success_at": "2026-11-30T01:58:17.875Z",
+  "generated_at": "2026-11-30T11:45:19.303Z",
+  "latest_success_at": "2026-11-30T11:45:19.303Z",
   "status": "ok",
   "items": [
     {
@@ -9,7 +9,16 @@
       "title": "Eastern North Pacific Tropical Weather Outlook",
       "url": "https://www.nhc.noaa.gov/gtwo.php?basin=epac",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-11-29T23:47:11.000Z",
+      "published_at": "2026-11-30T11:16:24.000Z",
+      "topic": "Hurricane",
+      "status": "ok"
+    },
+    {
+      "id": "f96d8d4917bc3d7d",
+      "title": "SPC Nov 30, 2026 0830 UTC Day 3 Severe Thunderstorm Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day3otlk_0830.html",
+      "publisher": "Storm Prediction Center",
+      "published_at": "2026-11-30T08:28:53.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
@@ -19,15 +28,6 @@
       "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c632b3044ecd8b0904a6d8aee9810eb07d87b3d6.001.1.cap",
       "publisher": "National Weather Service",
       "published_at": "2026-11-30T00:45:00.000Z",
-      "topic": "Flooding",
-      "status": "ok"
-    },
-    {
-      "id": "c2e7536e5dde2d11",
-      "title": "Flood Warning issued November 29 at 7:42PM EST by NWS Melbourne FL",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.22dd3b15b9232562344290495d1cbd87e8e3595c.001.1.cap",
-      "publisher": "National Weather Service",
-      "published_at": "2026-11-30T00:42:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     }
