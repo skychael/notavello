@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T10:24:09.528Z",
+  "generatedAt": "2026-12-01T17:57:46.575Z",
   "totals": {
-    "pages": 407,
-    "indexable": 403,
-    "articles": 328,
-    "sitemap": 403,
+    "pages": 409,
+    "indexable": 405,
+    "articles": 330,
+    "sitemap": 405,
     "errors": 0,
-    "warnings": 444
+    "warnings": 447
   },
   "errors": [],
   "warnings": [
@@ -203,6 +203,16 @@
     {
       "type": "topic-review",
       "page": "/pages/blog/apple-speechanalyzer-local-transcription-apps/",
+      "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/argentina-lng-fid-hormuz-gas-supply/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "topic-review",
+      "page": "/pages/blog/argentina-lng-fid-hormuz-gas-supply/",
       "detail": "title/description lacks a clear AI, software, or computing connection"
     },
     {
@@ -1811,6 +1821,11 @@
       "detail": "title/description lacks a clear AI, software, or computing connection"
     },
     {
+      "type": "template-pattern",
+      "page": "/pages/blog/step-by-step-using-metrics-traces-and-logs-to-troubleshoot-cloud-service/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
       "type": "topic-review",
       "page": "/pages/blog/strait-of-hormuz-oil-crisis-rationing-timeline/",
       "detail": "title/description lacks a clear AI, software, or computing connection"
@@ -2240,7 +2255,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2264,7 +2279,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2372,7 +2387,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2384,9 +2399,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
-      "lastmod": "2026-11-29",
-      "bodyWords": 735
+      "incomingLinks": 409,
+      "lastmod": "2026-11-30",
+      "bodyWords": 736
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2792,9 +2807,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 267,
-      "lastmod": "2026-11-29",
-      "bodyWords": 4041
+      "incomingLinks": 269,
+      "lastmod": "2026-11-30",
+      "bodyWords": 4067
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -2819,6 +2834,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-07-14",
       "bodyWords": 1529
+    },
+    {
+      "route": "/pages/blog/argentina-lng-fid-hormuz-gas-supply/",
+      "file": "pages/blog/argentina-lng-fid-hormuz-gas-supply/index.html",
+      "title": "Argentina LNG Moves Ahead as Hormuz Disruption Tightens Gas Supply — The Export | Notavello",
+      "description": "Argentina LNG moved to execution as Hormuz disruption cuts LNG supply and keeps gas, power and fertilizer pressure alive.",
+      "canonical": "https://notavello.com/pages/blog/argentina-lng-fid-hormuz-gas-supply/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-01",
+      "bodyWords": 1422
     },
     {
       "route": "/pages/blog/armed-men-seize-cargo-ship-off-yemen-gulf-of-aden-risk-returns/",
@@ -3824,7 +3851,7 @@
       "canonical": "https://notavello.com/pages/blog/hormuz-fertilizer-shock-farm-costs-food-prices/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 4,
+      "incomingLinks": 5,
       "lastmod": "2026-08-02",
       "bodyWords": 1517
     },
@@ -5061,8 +5088,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 655
+      "lastmod": "2026-11-30",
+      "bodyWords": 657
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5073,8 +5100,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 684
+      "lastmod": "2026-11-30",
+      "bodyWords": 686
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5085,8 +5112,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 674
+      "lastmod": "2026-11-30",
+      "bodyWords": 681
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5097,8 +5124,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 649
+      "lastmod": "2026-11-30",
+      "bodyWords": 643
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5109,8 +5136,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 690
+      "lastmod": "2026-11-30",
+      "bodyWords": 677
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5121,8 +5148,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 680
+      "lastmod": "2026-11-30",
+      "bodyWords": 693
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5133,8 +5160,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 779
+      "lastmod": "2026-11-30",
+      "bodyWords": 767
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5145,8 +5172,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 830
+      "lastmod": "2026-11-30",
+      "bodyWords": 824
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5157,8 +5184,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 872
+      "lastmod": "2026-11-30",
+      "bodyWords": 871
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5169,8 +5196,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-11-29",
-      "bodyWords": 230
+      "lastmod": "2026-11-30",
+      "bodyWords": 322
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5181,7 +5208,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
+      "lastmod": "2026-11-30",
       "bodyWords": 751
     },
     {
@@ -5193,8 +5220,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 666
+      "lastmod": "2026-11-30",
+      "bodyWords": 676
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5205,8 +5232,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 664
+      "lastmod": "2026-11-30",
+      "bodyWords": 666
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5217,8 +5244,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 670
+      "lastmod": "2026-11-30",
+      "bodyWords": 662
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5229,8 +5256,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 652
+      "lastmod": "2026-11-30",
+      "bodyWords": 657
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5241,8 +5268,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 664
+      "lastmod": "2026-11-30",
+      "bodyWords": 659
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5253,8 +5280,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 624
+      "lastmod": "2026-11-30",
+      "bodyWords": 626
     },
     {
       "route": "/pages/blog/page-9/",
@@ -5265,8 +5292,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-11-29",
-      "bodyWords": 679
+      "lastmod": "2026-11-30",
+      "bodyWords": 674
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -5711,6 +5738,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-09-26",
       "bodyWords": 1398
+    },
+    {
+      "route": "/pages/blog/step-by-step-using-metrics-traces-and-logs-to-troubleshoot-cloud-service/",
+      "file": "pages/blog/step-by-step-using-metrics-traces-and-logs-to-troubleshoot-cloud-service/index.html",
+      "title": "Step-by-step: Using metrics, traces, and logs to troubleshoot cloud services — The Export | Notavello",
+      "description": "Learn a repeatable workflow that starts with metrics to spot changes, uses traces to locate the affected path, and finishes with logs to identify the exact",
+      "canonical": "https://notavello.com/pages/blog/step-by-step-using-metrics-traces-and-logs-to-troubleshoot-cloud-service/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-11-30",
+      "bodyWords": 786
     },
     {
       "route": "/pages/blog/strait-of-hormuz-oil-crisis-rationing-timeline/",
@@ -6560,7 +6599,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -6572,7 +6611,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -6584,7 +6623,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -6596,7 +6635,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -6608,7 +6647,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -6621,8 +6660,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-11-30",
-      "bodyWords": 805
+      "lastmod": "2026-12-01",
+      "bodyWords": 813
     },
     {
       "route": "/pages/sample",
@@ -6644,7 +6683,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -6656,7 +6695,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -6680,7 +6719,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7112,7 +7151,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 407,
+      "incomingLinks": 409,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
