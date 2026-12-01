@@ -1,33 +1,33 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T02:23:55.615Z",
-  "latest_success_at": "2026-12-01T02:23:55.615Z",
+  "generated_at": "2026-12-01T21:21:11.412Z",
+  "latest_success_at": "2026-12-01T21:21:11.412Z",
   "status": "ok",
   "items": [
     {
-      "id": "b5ad93019d019ede",
-      "title": "Atlantic Tropical Weather Outlook",
-      "url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
-      "publisher": "National Hurricane Center",
-      "published_at": "2026-11-30T23:09:57.000Z",
+      "id": "20010a07739c96ae",
+      "title": "SPC Dec 1, 2026 1930 UTC Day 3 Severe Thunderstorm Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day3otlk_1930.html",
+      "publisher": "Storm Prediction Center",
+      "published_at": "2026-12-01T19:29:55.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "67b4de948894152c",
-      "title": "Flood Warning issued November 30 at 5:31PM PST until December 1 at 3:14PM PST by NWS Seattle WA",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c69f8cc011169a7cd01658ad72b740b73271e511.001.1.cap",
-      "publisher": "National Weather Service",
-      "published_at": "2026-12-01T01:31:00.000Z",
-      "topic": "Flooding",
+      "id": "ee8e390990a944fc",
+      "title": "Eastern North Pacific Tropical Weather Outlook",
+      "url": "https://www.nhc.noaa.gov/gtwo.php?basin=epac",
+      "publisher": "National Hurricane Center",
+      "published_at": "2026-12-01T05:16:32.000Z",
+      "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "93917a246d14ff2b",
-      "title": "Flood Warning issued November 30 at 7:54PM EST by NWS Melbourne FL",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd68df21a2b5e18aaf5f53e950977b66d4d486ae.001.1.cap",
+      "id": "cba98133a259d2f7",
+      "title": "Flood Warning issued December 1 at 10:57AM PST until December 2 at 4:00PM PST by NWS Seattle WA",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c3366956bb5effd6be067ef8a4bed1ebf1d889d.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2026-12-01T00:54:00.000Z",
+      "published_at": "2026-12-01T18:57:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     }
