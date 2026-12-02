@@ -1,37 +1,37 @@
 {
   "schema_version": "1.0",
-  "date_key": "11-30",
-  "display_date": "November 30",
-  "generated_at": "2026-11-30T21:26:35.199Z",
+  "date_key": "12-01",
+  "display_date": "December 1",
+  "generated_at": "2026-12-02T05:47:53.325Z",
   "source": "Wikimedia On This Day",
-  "selection_method": "deterministic_fallback",
+  "selection_method": "ai",
   "items": [
     {
-      "candidate_id": "event-e946ebeeb47d819566eefc30",
+      "candidate_id": "event-15bc4bf2e80b7e8e79830ade",
       "type": "event",
-      "year": 1954,
-      "text": "In Sylacauga, Alabama, United States, the Hodges meteorite crashes through a roof and hits a woman taking an afternoon nap; this is the only documented case in the Western Hemisphere of a human being hit by a rock from space.",
-      "article_title": "Sylacauga, Alabama",
-      "url": "https://en.wikipedia.org/wiki/Sylacauga%2C_Alabama",
-      "category": "Science and technology"
+      "year": 1955,
+      "text": "American Civil Rights Movement: In Montgomery, Alabama, seamstress Rosa Parks refuses to give up her bus seat to a white man and is arrested for violating the city's racial segregation laws, an incident which leads to that city's bus boycott.",
+      "article_title": "Civil rights movement",
+      "url": "https://en.wikipedia.org/wiki/Civil_rights_movement",
+      "category": "Politics and society"
     },
     {
-      "candidate_id": "event-d62b8b3306b065eade444297",
+      "candidate_id": "event-3b1b2be8b0e028079ae990b8",
       "type": "event",
-      "year": 2004,
-      "text": "A McDonnell Douglas MD-82, operating as Lion Air Flight 538, overran the runway at Adisoemarmo Airport and crashed, killing 25 people.",
-      "article_title": "McDonnell Douglas MD-80",
-      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80",
+      "year": 2019,
+      "text": "The outbreak of coronavirus infection begins in Wuhan.",
+      "article_title": "COVID-19 pandemic",
+      "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
       "category": "World history"
     },
     {
-      "candidate_id": "event-8aa0094a9e9451ac072fa10b",
+      "candidate_id": "event-5d9b9961510f781626db4c1a",
       "type": "event",
-      "year": 2018,
-      "text": "A magnitude 7.1 earthquake with its epicenter only 24 km from Anchorage, Alaska causes significant property damage but no deaths.",
-      "article_title": "2018 Anchorage earthquake",
-      "url": "https://en.wikipedia.org/wiki/2018_Anchorage_earthquake",
-      "category": "Disasters and exploration"
+      "year": 1991,
+      "text": "Cold War: Ukrainian voters overwhelmingly approve a referendum for independence from the Soviet Union.",
+      "article_title": "Ukraine",
+      "url": "https://en.wikipedia.org/wiki/Ukraine",
+      "category": "World history"
     }
   ]
 }
