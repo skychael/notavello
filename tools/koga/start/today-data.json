@@ -1,36 +1,36 @@
 {
   "schema_version": "1.0",
-  "date_key": "12-01",
-  "display_date": "December 1",
-  "generated_at": "2026-12-02T05:47:53.325Z",
+  "date_key": "12-03",
+  "display_date": "December 3",
+  "generated_at": "2026-12-03T10:16:03.822Z",
   "source": "Wikimedia On This Day",
-  "selection_method": "ai",
+  "selection_method": "deterministic_fallback",
   "items": [
     {
-      "candidate_id": "event-15bc4bf2e80b7e8e79830ade",
+      "candidate_id": "event-259e8bb3684a6e7e99fcb6cb",
       "type": "event",
-      "year": 1955,
-      "text": "American Civil Rights Movement: In Montgomery, Alabama, seamstress Rosa Parks refuses to give up her bus seat to a white man and is arrested for violating the city's racial segregation laws, an incident which leads to that city's bus boycott.",
-      "article_title": "Civil rights movement",
-      "url": "https://en.wikipedia.org/wiki/Civil_rights_movement",
-      "category": "Politics and society"
-    },
-    {
-      "candidate_id": "event-3b1b2be8b0e028079ae990b8",
-      "type": "event",
-      "year": 2019,
-      "text": "The outbreak of coronavirus infection begins in Wuhan.",
-      "article_title": "COVID-19 pandemic",
-      "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+      "year": 2005,
+      "text": "XCOR Aerospace makes the first crewed rocket aircraft delivery of U.S. Mail in Kern County, California.",
+      "article_title": "XCOR Aerospace",
+      "url": "https://en.wikipedia.org/wiki/XCOR_Aerospace",
       "category": "World history"
     },
     {
-      "candidate_id": "event-5d9b9961510f781626db4c1a",
+      "candidate_id": "event-ede2ad7b846d69b2d6357da2",
       "type": "event",
-      "year": 1991,
-      "text": "Cold War: Ukrainian voters overwhelmingly approve a referendum for independence from the Soviet Union.",
-      "article_title": "Ukraine",
-      "url": "https://en.wikipedia.org/wiki/Ukraine",
+      "year": 1973,
+      "text": "Pioneer program: Pioneer 10 sends back the first close-up images of Jupiter.",
+      "article_title": "Pioneer program",
+      "url": "https://en.wikipedia.org/wiki/Pioneer_program",
+      "category": "World history"
+    },
+    {
+      "candidate_id": "event-6e7111cb0747e101f4d273c7",
+      "type": "event",
+      "year": 1979,
+      "text": "Iranian Revolution: Ayatollah Ruhollah Khomeini becomes the first Supreme Leader of Iran.",
+      "article_title": "Iranian Revolution",
+      "url": "https://en.wikipedia.org/wiki/Iranian_Revolution",
       "category": "World history"
     }
   ]
