@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T19:34:45.732Z",
-  "latest_success_at": "2026-12-03T19:34:45.732Z",
+  "generated_at": "2026-12-04T10:17:10.363Z",
+  "latest_success_at": "2026-12-04T10:17:10.363Z",
   "status": "ok",
   "items": [
     {
@@ -14,20 +14,20 @@
       "status": "ok"
     },
     {
-      "id": "20010a07739c96ae",
-      "title": "SPC Dec 3, 2026 1930 UTC Day 3 Severe Thunderstorm Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day3otlk_1930.html",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-03T19:31:53.000Z",
-      "topic": "Hurricane",
-      "status": "ok"
-    },
-    {
       "id": "ba526a051bc1f8f6",
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-03T19:28:11.000Z",
+      "published_at": "2026-12-04T10:10:05.000Z",
+      "topic": "Hurricane",
+      "status": "ok"
+    },
+    {
+      "id": "f96d8d4917bc3d7d",
+      "title": "SPC Dec 4, 2026 0830 UTC Day 3 Severe Thunderstorm Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day3otlk_0830.html",
+      "publisher": "Storm Prediction Center",
+      "published_at": "2026-12-04T08:35:53.000Z",
       "topic": "Hurricane",
       "status": "ok"
     }
