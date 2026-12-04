@@ -190,6 +190,109 @@ async function handleGenerateBlog(request, env) {
   }, 202);
 }
 
+// ── CheckOnKin card for The Export ───────────────────────────────────────────
+// Every article in /pages/blog/<slug>/ gets one card above its footer. The
+// angle follows the article's tag, so a cron article hears about heartbeat
+// checks and a privacy article hears about monitoring without surveillance.
+// Remove this block and the one call in fetch() to take the card off the site.
+
+const CHECKONKIN_LINKS = {
+  site: 'https://checkonkin.com/?utm_source=notavello&utm_medium=the-export&utm_campaign=checkonkin-card',
+  appStore: 'https://apps.apple.com/app/id6839417655',
+  googlePlay: 'https://play.google.com/store/apps/details?id=com.phonewatch&referrer=utm_source%3Dnotavello%26utm_medium%3Dthe-export%26utm_campaign%3Dcheckonkin-card',
+};
+
+const CHECKONKIN_ANGLES = {
+  ops: {
+    title: 'A heartbeat check, for people',
+    body: 'You would never run a scheduled job without an alert for missed runs. CheckOnKin does the same for a parent who lives alone: their phone checks in quietly each day, and the family hears about it if a check-in doesn’t arrive. No location tracking, no camera, nothing to wear.',
+  },
+  privacy: {
+    title: 'Checking on Mom without watching her',
+    body: 'Most elderly monitoring means cameras, GPS or a pendant. CheckOnKin shares one thing: whether your parent’s phone has checked in. No location, no camera, and never what they did or which apps they used. They also get an “I’m OK” button and a one-slide SOS.',
+  },
+  energy: {
+    title: 'When the weather turns, check on the people who live alone',
+    body: 'Energy prices make the headlines, but for an older parent living alone, a cold snap, a heat wave or a power cut is the real worry. CheckOnKin gives families a quiet daily check-in from a parent’s phone, an “I’m OK” button and a one-slide SOS, so you know they’re fine without calling every morning.',
+  },
+  general: {
+    title: 'Not everything needs AI. Some things need a daily “I’m OK.”',
+    body: 'We built CheckOnKin for families with a parent who lives alone. Their phone checks in on its own each day, they can tap “I’m OK” or slide for SOS, and you see it all on a simple family dashboard. No location tracking, no camera, no wearable.',
+  },
+};
+
+const CHECKONKIN_TAG_ANGLE = {
+  'automation': 'ops',
+  'developer tools': 'ops',
+  'apis': 'ops',
+  'cloud basics': 'ops',
+  'git and github': 'ops',
+  'software troubleshooting': 'ops',
+  'linux': 'ops',
+  'operating systems': 'ops',
+  'privacy': 'privacy',
+  'privacy basics': 'privacy',
+  'safe cybersecurity': 'privacy',
+  'browsers': 'privacy',
+  'energy': 'energy',
+  'consumer prices': 'energy',
+  'insurance': 'energy',
+  'insurance work': 'energy',
+};
+
+const CHECKONKIN_STYLE = `<style>
+.ck-card{margin:56px 0 0;padding:26px 28px;border:1px solid var(--border,#E2E8F0);border-radius:var(--radius-sm,12px);background:#FFF7F5;display:flex;gap:20px;align-items:flex-start}
+.ck-icon{flex:0 0 52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#FF6B5B,#E8483A);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(232,72,58,.3)}
+.ck-kicker{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#C2410C;margin:0 0 6px}
+.ck-title{font-family:'Lora',serif;font-size:1.2rem;font-weight:600;color:var(--ink,#0F172A);line-height:1.3;margin:0 0 10px}
+.ck-body{font-size:.92rem;line-height:1.7;color:var(--ink-muted,#475569);margin:0 0 16px}
+.ck-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ck-btn{display:inline-flex;align-items:center;padding:9px 16px;border-radius:10px;background:#1F2937;color:#fff;font-size:.8rem;font-weight:600;text-decoration:none}
+.ck-btn:hover{opacity:.88}
+.ck-site{font-size:.8rem;font-weight:600;color:#C2410C;text-decoration:none;margin-left:4px}
+.ck-site:hover{text-decoration:underline}
+@media (max-width:560px){.ck-card{flex-direction:column;padding:22px}}
+</style>`;
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function checkOnKinCard(tag) {
+  const key = CHECKONKIN_TAG_ANGLE[String(tag || '').trim().toLowerCase()] || 'general';
+  const angle = CHECKONKIN_ANGLES[key];
+  return `${CHECKONKIN_STYLE}
+<aside class="ck-card" aria-label="CheckOnKin, an app from Notavello" data-ck-angle="${key}">
+  <div class="ck-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/><path d="M8.2 12.1l2.6 2.6 5-5.2" stroke="#E8483A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div>
+    <p class="ck-kicker">From the Notavello workshop</p>
+    <p class="ck-title">${escapeHtml(angle.title)}</p>
+    <p class="ck-body">${escapeHtml(angle.body)}</p>
+    <div class="ck-actions">
+      <a class="ck-btn" href="${CHECKONKIN_LINKS.appStore}" rel="noopener">Download on the App Store</a>
+      <a class="ck-btn" href="${CHECKONKIN_LINKS.googlePlay}" rel="noopener">Get it on Google Play</a>
+      <a class="ck-site" href="${CHECKONKIN_LINKS.site}">checkonkin.com &rarr;</a>
+    </div>
+  </div>
+</aside>
+`;
+}
+
+function addCheckOnKinCard(html, path) {
+  if (!/^\/pages\/blog\/[^/]+\/(index\.html)?$/.test(path)) return html;
+  if (path.startsWith('/pages/blog/all-posts/')) return html;
+  if (html.includes('class="ck-card"')) return html;
+  const anchor = '<div class="post-footer">';
+  const at = html.indexOf(anchor);
+  if (at === -1) return html;
+  const tagMatch = html.match(/<span class="post-tag">([^<]*)<\/span>/);
+  return html.slice(0, at) + checkOnKinCard(tagMatch ? tagMatch[1] : '') + '\n  ' + html.slice(at);
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -227,7 +330,12 @@ export default {
 
     // Only bother if the page actually has our placeholders
     if (!html.includes('<!--HEADER-->') && !html.includes('<!--FOOTER-->')) {
-      return new Response(html, pageResponse);
+      const withCard = addCheckOnKinCard(html, path);
+      if (withCard === html) return new Response(html, pageResponse);
+      const cardHeaders = new Headers(pageResponse.headers);
+      cardHeaders.set('content-type', 'text/html; charset=utf-8');
+      cardHeaders.delete('content-length');
+      return new Response(withCard, { status: pageResponse.status, headers: cardHeaders });
     }
 
     // Fetch header and footer from assets (not HTTP — no Error 1000 loop)
@@ -247,6 +355,8 @@ export default {
     // Replace placeholders
     if (header) html = html.replace('<!--HEADER-->', header);
     if (footer) html = html.replace('<!--FOOTER-->', footer);
+
+    html = addCheckOnKinCard(html, path);
 
     // Return with original headers preserved
     const newHeaders = new Headers(pageResponse.headers);
