@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Interpreting NVMe error logs and critical warnings for drive decisions — The Export | Notavello</title>
+<meta name="description" content="NVMe SMART fields such as Critical Warning bits, media error counts, and unsafe shutdowns provide actionable signals beyond endurance percentages."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://notavello.com/pages/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/"/>
+<meta property="og:type" content="article"/>
+<meta property="article:published_time" content="2026-12-03T11:46:11.170Z"/>
+<meta property="article:modified_time" content="2026-12-03T11:46:11.170Z"/>
+<meta name="notavello:published_at" content="2026-12-03T11:46:11.170Z"/>
+<meta name="syndication-origin-site" content="toysforbots"/>
+<meta name="syndication-origin-id" content="toysforbots:interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions"/>
+<meta name="syndication-origin-slug" content="interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions"/>
+<meta name="syndication-origin-url" content="https://toysforbots.com/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/"/>
+<meta name="syndication-source-format" content="toysforbots-syndication-v1"/>
+<meta property="og:url" content="https://notavello.com/pages/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/"/>
+<meta property="og:title" content="Interpreting NVMe error logs and critical warnings for drive decisions"/>
+<meta property="og:description" content="NVMe SMART fields such as Critical Warning bits, media error counts, and unsafe shutdowns provide actionable signals beyond endurance percentages."/>
+<meta property="og:site_name" content="Notavello"/>
+<meta property="og:image" content="https://notavello.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Interpreting NVMe error logs and critical warnings for drive decisions"/>
+<meta name="twitter:description" content="NVMe SMART fields such as Critical Warning bits, media error counts, and unsafe shutdowns provide actionable signals beyond endurance percentages."/>
+<meta name="twitter:image" content="https://notavello.com/og-image.png"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Interpreting NVMe error logs and critical warnings for drive decisions",
+  "description": "NVMe SMART fields such as Critical Warning bits, media error counts, and unsafe shutdowns provide actionable signals beyond endurance percentages.",
+  "url": "https://notavello.com/pages/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://notavello.com/pages/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/" },
+  "image": "https://notavello.com/og-image.png",
+  "datePublished": "2026-12-03T11:46:11.170Z",
+  "dateModified": "2026-12-03T11:46:11.170Z",
+  "author": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com" },
+  "publisher": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com", "logo": { "@type": "ImageObject", "url": "https://notavello.com/og-image.png" } }
+}
+</script>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #F0F4FF; --surface: #FFFFFF; --surface2: #F8FAFF;
+  --ink: #0F172A; --ink-muted: #64748B; --ink-faint: #94A3B8;
+  --accent: #4F46E5; --accent2: #7C3AED; --accent-light: #EEF2FF;
+  --green: #059669; --green-light: #D1FAE5;
+  --border: #E2E8F0; --radius: 20px; --radius-sm: 12px;
+  --shadow: 0 2px 8px rgba(15,23,42,0.06), 0 8px 32px rgba(15,23,42,0.08);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Sora', sans-serif; min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79,70,229,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 110%, rgba(124,58,237,0.08) 0%, transparent 60%);
+}
+.header { background: rgba(255,255,255,0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 16px 36px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+.logo { font-family: 'Sora', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-icon { width: 32px; height: 32px; background: linear-gradient(135deg, var(--accent), var(--accent2)); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.85rem; box-shadow: 0 2px 8px rgba(79,70,229,0.35); }
+.logo span { color: var(--accent); }
+.header-login { font-family: 'Sora', sans-serif; font-size: 0.82rem; font-weight: 600; color: var(--accent); text-decoration: none; padding: 7px 18px; border: 1.5px solid rgba(79,70,229,0.3); border-radius: 8px; background: var(--accent-light); transition: background 0.15s; }
+.header-login:hover { background: #e0e7ff; border-color: var(--accent); }
+.main { max-width: 680px; margin: 0 auto; padding: 64px 24px 100px; }
+.post-nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; row-gap: 8px; }
+.post-nav-top { margin-bottom: 40px; }
+.post-nav-bottom { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+.post-nav a { display: inline-flex; align-items: center; gap: 6px; font-size: 0.92rem; font-weight: 600; color: var(--ink-muted); text-decoration: none; padding: 12px 14px; border-radius: var(--radius-sm); white-space: nowrap; transition: color 0.15s, background 0.15s; }
+.post-nav a:hover { color: var(--accent); background: var(--accent-light); }
+.post-nav a:first-child { padding-left: 0; }
+.post-nav a:last-child { padding-right: 0; justify-content: flex-end; }
+.post-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.post-tag { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; background: var(--accent-light); color: var(--accent); padding: 4px 10px; border-radius: 20px; }
+.post-date { font-size: 0.78rem; color: var(--ink-faint); }
+.post-title { font-family: 'Lora', serif; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 600; color: var(--ink); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 20px; }
+.post-lede { font-size: 1.05rem; color: var(--ink-muted); line-height: 1.75; margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+.post-body { font-size: 0.95rem; line-height: 1.85; color: var(--ink); }
+.post-body h2 { font-family: 'Lora', serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); margin: 44px 0 16px; letter-spacing: -0.01em; }
+.post-body p { margin-bottom: 20px; color: var(--ink-muted); }
+.post-body p strong { color: var(--ink); font-weight: 600; }
+.post-body ul { margin: 0 0 20px 20px; color: var(--ink-muted); }
+.post-body ul li { margin-bottom: 8px; line-height: 1.7; }
+.callout { background: var(--accent-light); border-left: 3px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 18px 22px; margin: 32px 0; font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+.post-footer { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.post-footer-label { font-size: 0.8rem; color: var(--ink-faint); }
+.btn-export { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: white; font-family: 'Sora', sans-serif; font-size: 0.85rem; font-weight: 600; border-radius: var(--radius-sm); text-decoration: none; box-shadow: 0 4px 14px rgba(79,70,229,0.3); transition: opacity 0.2s; }
+.btn-export:hover { opacity: 0.9; }
+.site-footer { border-top: 1px solid var(--border); padding: 32px 36px; margin-top: 48px; background: var(--surface); }
+.site-footer-inner { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+.footer-nav-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-faint); width: 100%; margin-bottom: 4px; }
+.footer-nav a { font-size: 0.8rem; color: var(--ink-muted); text-decoration: none; transition: color 0.15s; }
+.footer-nav a:hover { color: var(--accent); }
+.footer-nav-divider { color: var(--border); font-size: 0.8rem; }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 16px; border-top: 1px solid var(--border); }
+.footer-copy { font-size: 0.75rem; color: var(--ink-faint); }
+.footer-legal { display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-legal a { font-size: 0.75rem; color: var(--ink-faint); text-decoration: none; }
+.footer-legal a:hover { color: var(--accent); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.main { animation: fadeUp 0.6s ease both; }
+@media (max-width: 600px) { .header { padding: 14px 20px; } .main { padding: 40px 16px 80px; } .post-nav a { padding: 12px 8px; font-size: 0.88rem; } }
+</style>
+</head>
+<body>
+
+<!--HEADER-->
+
+<main class="main">
+
+  <nav class="post-nav post-nav-top">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+  <div class="post-meta">
+    <span class="post-tag">Hardware Explainers</span>
+    <span class="post-date">December 3, 2026</span>
+  </div>
+
+  <h1 class="post-title">Interpreting NVMe error logs and critical warnings for drive decisions</h1>
+
+  <p class="post-lede">NVMe drives report health through several independent fields rather than one overall score. The Critical Warning bitmask flags immediate conditions such as spare capacity below threshold or media in read-only mode. Separate counters track unrecovered media errors and unsafe shutdowns. These values together give clearer guidance than Percentage Used alone, which estimates endurance consumption but does not predict sudden failure. Checking the full set of fields helps identify whether a drive needs prompt replacement or continued monitoring with stronger backups.</p>
+
+  <div class="post-body">
+
+<h2>Critical Warning bits flag current problems</h2>
+<p>The Critical Warning field is a bitmask. Bit 0 indicates available spare below its threshold. Bit 1 signals temperature outside critical limits. Bit 2 shows degraded reliability from media or internal errors. Bit 3 means the media has entered read-only mode. Bit 4 reports failure of the volatile memory backup device when present.</p>
+<p>Any set bit requires immediate attention. Read-only mode, for example, protects remaining data but prevents normal writes. Temperature warnings may resolve after improved cooling, yet repeated triggers still warrant investigation of firmware and airflow.</p><ul><li>Read the bitmask value directly from the health log rather than relying on rounded health scores shown in some tools.</li><li>Multiple bits can be active at once; address each condition separately.</li></ul><div class="callout"><strong>Action first</strong> A non-zero Critical Warning or rising media error count means back up data immediately and prepare for replacement. Do not rely on Percentage Used to decide timing.</div>
+<h2>Percentage Used measures endurance consumed</h2>
+<p>Percentage Used is a vendor estimate of NVM subsystem life consumed based on actual usage and the manufacturer prediction. The value may exceed 100 and reaching 100 does not guarantee immediate failure. It serves best for long-term planning when tracked over time alongside Data Units Written and the drive rated TBW.</p>
+<p>Subtracting the reported value from 100 to obtain remaining life is a presentation choice made by some utilities, not a specification requirement. Compare the trend against the drive workload to forecast when rated endurance will be reached.</p><ul><li>Trend the value across multiple power-on hours rather than treating any single reading as decisive.</li><li>Cross-check against actual writes performed to verify the estimate remains consistent with rated endurance.</li></ul>
+<h2>Available Spare tracks reserve blocks separately</h2>
+<p>Available Spare reports normalized remaining spare capacity as a percentage. The log also includes an Available Spare Threshold, often set near 10 percent. When spare falls below the threshold the corresponding Critical Warning bit is set.</p>
+<p>Spare capacity belongs to the controller internal pool used to replace worn NAND blocks. It is unrelated to free space visible in the file system. Deleting user files does not increase spare blocks.</p><ul><li>Monitor both the spare percentage and its threshold value together.</li><li>A drop accompanied by rising media errors indicates accelerating wear that simple endurance percentages may understate.</li></ul>
+<h2>Media errors and error log entries need context</h2>
+<p>The SMART log separates Media and Data Integrity Errors from the total Number of Error Information Log Entries. The first counter records unrecovered data events. The second counts all entries added to the detailed error log, which may include command failures unrelated to NAND wear.</p>
+<p>Zero media errors under normal use is expected. Any sustained increase calls for immediate backup and review of thermals, firmware, and host behavior. Error log entries that rise without corresponding media errors usually point to command or interface issues rather than storage media failure.</p><ul><li>Examine the detailed error log entries when media error counts stay flat but total entries climb.</li><li>Treat cumulative counters as trend indicators; they do not reset automatically after a transient problem ends.</li></ul>
+<h2>Unsafe shutdown counts reflect power environment</h2>
+<p>Unsafe shutdowns record events where power was lost without the expected clean notification. Common causes include forced power-off, unstable enclosures, surprise removal, or system crashes. The count itself does not quantify resulting file corruption.</p>
+<p>Compare the rate of increase against known power events. Persistent growth without matching media errors often points to enclosure or sleep behavior rather than drive hardware failure. Drives used in workloads intolerant of interrupted writes benefit from power-loss protection features.</p><ul><li>Review enclosure power delivery and sleep settings when unsafe shutdown counts rise steadily.</li><li>Pair the count with media error trends before attributing data integrity problems to the drive.</li></ul>
+<h2>Practical monitoring workflow</h2>
+<p>Query the NVMe health log periodically and record Critical Warning, Percentage Used, Available Spare, media error counts, and unsafe shutdown totals. Set alerts for any non-zero Critical Warning or for media errors that increase between checks. Maintain verified backups on separate media so that drive replacement decisions can be made without data urgency.</p>
+<p>When a warning appears, remove the drive from write-critical roles while investigating firmware updates, cooling, and host logs. Replacement timing should weigh the combination of active warnings, error growth rate, and operational tolerance for risk rather than any single percentage threshold.</p><ul><li>Schedule log collection through existing system monitoring tools rather than manual checks.</li><li>Document baseline values after initial deployment to make trend detection reliable.</li></ul><h2>Sources</h2><ul><li><a href="https://nvmexpress.org/resource/features-for-error-reporting-smart-log-pages-failures-and-management-capabilities-in-nvme-architectures/" rel="noopener noreferrer">nvmexpress.org</a></li><li><a href="https://www.kalstor.com/resources/knowledge/nvme-smart-health-percentage-used-media-errors/" rel="noopener noreferrer">kalstor.com</a></li><li><a href="https://www.crucial.com/support/articles-faq-ssd/ssds-and-smart-data" rel="noopener noreferrer">crucial.com</a></li><li><a href="https://www.intel.com/content/www/us/en/support/articles/000056596/technologies/memory-and-storage/client-ssds.html" rel="noopener noreferrer">intel.com</a></li></ul>
+
+  </div>
+
+  <div class="post-footer">
+    <span class="post-footer-label">Looking for more AI tools?</span>
+    <a class="btn-export" href="/">See our free AI tools →</a>
+  </div>
+
+  <nav class="post-nav post-nav-bottom">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+</main>
+
+<!--FOOTER-->
+
+</body>
+</html>

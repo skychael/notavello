@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T23:13:37.038Z",
+  "generatedAt": "2026-12-04T02:26:01.386Z",
   "totals": {
-    "pages": 411,
-    "indexable": 407,
-    "articles": 332,
-    "sitemap": 407,
+    "pages": 413,
+    "indexable": 409,
+    "articles": 334,
+    "sitemap": 409,
     "errors": 0,
-    "warnings": 450
+    "warnings": 454
   },
   "errors": [],
   "warnings": [
@@ -508,6 +508,16 @@
     {
       "type": "topic-review",
       "page": "/pages/blog/east-coast-heating-oil-gap-is-the-winter-bill/",
+      "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/eia-crude-build-spr-270-5m-barrels/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "topic-review",
+      "page": "/pages/blog/eia-crude-build-spr-270-5m-barrels/",
       "detail": "title/description lacks a clear AI, software, or computing connection"
     },
     {
@@ -1208,6 +1218,16 @@
     {
       "type": "topic-review",
       "page": "/pages/blog/inkling-open-weights-deployment-plan/",
+      "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "topic-review",
+      "page": "/pages/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/",
       "detail": "title/description lacks a clear AI, software, or computing connection"
     },
     {
@@ -2270,7 +2290,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2294,7 +2314,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2402,7 +2422,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2414,9 +2434,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
-      "lastmod": "2026-12-01",
-      "bodyWords": 727
+      "incomingLinks": 413,
+      "lastmod": "2026-12-02",
+      "bodyWords": 719
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2822,9 +2842,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 271,
-      "lastmod": "2026-12-01",
-      "bodyWords": 4099
+      "incomingLinks": 273,
+      "lastmod": "2026-12-02",
+      "bodyWords": 4127
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -3413,6 +3433,18 @@
       "incomingLinks": 4,
       "lastmod": "2026-10-07",
       "bodyWords": 1512
+    },
+    {
+      "route": "/pages/blog/eia-crude-build-spr-270-5m-barrels/",
+      "file": "pages/blog/eia-crude-build-spr-270-5m-barrels/index.html",
+      "title": "EIA Reports 3.3M-Barrel Crude Build As The SPR Falls To 270.5M Barrels — The Export | Notavello",
+      "description": "EIA’s latest oil report shows crude stocks rising while the SPR keeps shrinking and diesel stays painfully expensive.",
+      "canonical": "https://notavello.com/pages/blog/eia-crude-build-spr-270-5m-barrels/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-04",
+      "bodyWords": 1197
     },
     {
       "route": "/pages/blog/eia-diesel-5695-freight-volumes-lower/",
@@ -4591,6 +4623,18 @@
       "bodyWords": 1383
     },
     {
+      "route": "/pages/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/",
+      "file": "pages/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/index.html",
+      "title": "Interpreting NVMe error logs and critical warnings for drive decisions — The Export | Notavello",
+      "description": "NVMe SMART fields such as Critical Warning bits, media error counts, and unsafe shutdowns provide actionable signals beyond endurance percentages.",
+      "canonical": "https://notavello.com/pages/blog/interpreting-nvme-error-logs-and-critical-warnings-for-drive-decisions/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-03",
+      "bodyWords": 860
+    },
+    {
       "route": "/pages/blog/iran-reports-tanker-mine-fires-hormuz-transits-65-percent-below-prewar/",
       "file": "pages/blog/iran-reports-tanker-mine-fires-hormuz-transits-65-percent-below-prewar/index.html",
       "title": "Iran Reports 3 Tanker Mine Fires While UKMTO Puts Hormuz Traffic 65% Below Prewar — The Export | Notavello",
@@ -5103,8 +5147,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 664
+      "lastmod": "2026-12-02",
+      "bodyWords": 666
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5115,8 +5159,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 684
+      "lastmod": "2026-12-02",
+      "bodyWords": 680
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5127,8 +5171,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 675
+      "lastmod": "2026-12-02",
+      "bodyWords": 680
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5139,8 +5183,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 645
+      "lastmod": "2026-12-02",
+      "bodyWords": 655
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5151,8 +5195,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 669
+      "lastmod": "2026-12-02",
+      "bodyWords": 664
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5163,8 +5207,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 698
+      "lastmod": "2026-12-02",
+      "bodyWords": 693
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5175,8 +5219,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 755
+      "lastmod": "2026-12-02",
+      "bodyWords": 745
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5187,8 +5231,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 826
+      "lastmod": "2026-12-02",
+      "bodyWords": 831
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5199,8 +5243,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 859
+      "lastmod": "2026-12-02",
+      "bodyWords": 838
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5211,8 +5255,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-01",
-      "bodyWords": 419
+      "lastmod": "2026-12-02",
+      "bodyWords": 516
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5223,8 +5267,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 751
+      "lastmod": "2026-12-02",
+      "bodyWords": 752
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5235,8 +5279,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 687
+      "lastmod": "2026-12-02",
+      "bodyWords": 704
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5247,8 +5291,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 677
+      "lastmod": "2026-12-02",
+      "bodyWords": 673
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5259,8 +5303,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 652
+      "lastmod": "2026-12-02",
+      "bodyWords": 644
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5271,8 +5315,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 657
+      "lastmod": "2026-12-02",
+      "bodyWords": 661
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5283,7 +5327,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-02",
       "bodyWords": 655
     },
     {
@@ -5295,8 +5339,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 641
+      "lastmod": "2026-12-02",
+      "bodyWords": 649
     },
     {
       "route": "/pages/blog/page-9/",
@@ -5307,8 +5351,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-01",
-      "bodyWords": 661
+      "lastmod": "2026-12-02",
+      "bodyWords": 652
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -6050,7 +6094,7 @@
       "canonical": "https://notavello.com/pages/blog/us-emergency-oil-cushion-shrinks-273-5m-diesel-high/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 2,
+      "incomingLinks": 3,
       "lastmod": "2026-11-27",
       "bodyWords": 1582
     },
@@ -6638,7 +6682,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -6650,7 +6694,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -6662,7 +6706,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -6674,7 +6718,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -6686,7 +6730,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -6699,8 +6743,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-02",
-      "bodyWords": 819
+      "lastmod": "2026-12-03",
+      "bodyWords": 825
     },
     {
       "route": "/pages/sample",
@@ -6722,7 +6766,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -6734,7 +6778,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -6758,7 +6802,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7190,7 +7234,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 411,
+      "incomingLinks": 413,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
