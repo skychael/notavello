@@ -546,8 +546,14 @@ Fix every listed problem. The LINK REQUIREMENTS above are machine-enforced.`;
 
   if (DRY_RUN) {
     console.log("\nDry run only. No files written.");
-    console.log("\nPreview first 1200 chars:\n");
-    console.log(built.html.slice(0, 1200));
+    const bodyMatch = built.html.match(/<div\s+class=["']post-body["']>([\s\S]*?)<\/div>\s*<div\s+class=["']post-footer["']>/i);
+    const bodyHtml = bodyMatch ? bodyMatch[1] : "";
+    console.log("\nSections:");
+    for (const m of bodyHtml.matchAll(/<h2>([\s\S]*?)<\/h2>/gi)) console.log("  - " + stripTags(m[1]));
+    console.log("\nLinks in the article body:");
+    for (const m of bodyHtml.matchAll(/<a\s+[^>]*href=["']([^"']+)["']/gi)) console.log("  - " + m[1]);
+    console.log("\nArticle text:\n");
+    console.log(stripTags(bodyHtml.replace(/<\/(p|li|h2)>/gi, "\n")).slice(0, 6000));
     return;
   }
 
