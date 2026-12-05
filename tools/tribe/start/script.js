@@ -99,7 +99,8 @@
     renderPicker();
     $("[data-picker]").hidden = false;
     $("[data-picker-cancel]").hidden = picks.length === 0;
-    $("[data-picker]").scrollIntoView({ block: "start" });
+    document.body.classList.add("is-picking");
+    window.scrollTo(0, 0);
   }
 
   function renderPicker() {
@@ -127,19 +128,25 @@
       }
     }
     const done = $("[data-picker-done]");
-    done.textContent = draft.length ? `Done (${draft.length})` : "Pick at least one";
+    done.textContent = draft.length ? `Done (${draft.length})` : "Pick one";
+    done.disabled = !draft.length;
+    $("[data-picker-names]").textContent = draft.length ? draft.map((id) => known(id).name).join(", ") : "Tap a team or party";
   }
 
+  function closePicker() {
+    $("[data-picker]").hidden = true;
+    document.body.classList.remove("is-picking");
+    window.scrollTo(0, 0);
+  }
   $("[data-picker-done]").addEventListener("click", () => {
     if (!draft.length) return;
     picks = draft.slice();
     writeStore(picks);
     peeking.clear();
-    $("[data-picker]").hidden = true;
+    closePicker();
     renderTribes();
-    window.scrollTo(0, 0);
   });
-  $("[data-picker-cancel]").addEventListener("click", () => { $("[data-picker]").hidden = true; });
+  $("[data-picker-cancel]").addEventListener("click", closePicker);
   $("[data-change]").addEventListener("click", openPicker);
 
   $("[data-today]").textContent = new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" });

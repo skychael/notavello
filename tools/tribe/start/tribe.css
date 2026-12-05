@@ -20,6 +20,12 @@
 .pick { position: relative; min-height: 52px; border: 0; border-radius: 13px; color: #fff; cursor: pointer; font-size: .92rem; font-weight: 800; opacity: .55; }
 .pick[aria-pressed="true"] { opacity: 1; outline: 3px solid var(--text); outline-offset: 2px; }
 .pick[aria-pressed="true"]::after { content: "✓"; position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; color: var(--background); background: var(--text); font-size: .75rem; }
-.picker-actions { margin-top: 16px; display: flex; justify-content: flex-end; align-items: center; gap: 14px; }
-.done-button { min-height: 48px; padding: 0 22px; border: 0; border-radius: 13px; color: var(--button-text); background: var(--accent); cursor: pointer; font-weight: 800; }
+/* While picking, the picker is the whole page and Done stays pinned to the bottom. */
+body.is-picking .welcome, body.is-picking [data-tabs], body.is-picking [data-tribes], body.is-picking .change-button, body.is-picking footer { display: none !important; }
+body.is-picking .picker { margin-top: 12px; padding-bottom: 96px; }
+.picker-bar { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 10; max-width: 936px; margin-inline: auto; padding: 8px 8px 8px 12px; border-radius: 18px; display: flex; align-items: center; gap: 10px; color: var(--background); background: var(--text); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.picker-bar .text-button { color: var(--background); opacity: .8; }
+.picker-names { min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .85rem; }
+.done-button { min-height: 48px; padding: 0 20px; border: 0; border-radius: 13px; flex: 0 0 auto; color: var(--button-text); background: var(--accent); cursor: pointer; font-weight: 800; }
+.done-button:disabled { opacity: .5; cursor: default; }
 @media (min-width: 680px) { .tribe-links { columns: 2; column-gap: 24px; } .tribe-links li { break-inside: avoid; } .tribe-links li + li { border-top: 0; } }
