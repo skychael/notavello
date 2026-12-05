@@ -190,92 +190,169 @@ async function handleGenerateBlog(request, env) {
   }, 202);
 }
 
-// ── CheckOnKin card for The Export ───────────────────────────────────────────
-// Every article in /pages/blog/<slug>/ gets one card above its footer. The
-// angle follows the article's tag, so a cron article hears about heartbeat
-// checks and a privacy article hears about monitoring without surveillance.
-// Remove this block and the one call in fetch() to take the card off the site.
+// ── CheckOnKin pieces for The Export ─────────────────────────────────────────
+// Every article in /pages/blog/<slug>/ gets one short caregiving piece above
+// its footer: a useful mini-article about checking on an older parent, then a
+// clearly labelled line about CheckOnKin. There are ten pieces. Each article
+// draws from a pool that suits its tag, and the slug picks the piece, so an
+// article always shows the same one while the site as a whole cycles all ten.
+// Claims about CheckOnKin must stay true to the app: automatic daily check-ins,
+// "I'm OK", one-slide SOS, call requests, daily summary emails, check-in
+// deadline alerts. No location, no camera, no fall detection.
+// Remove this block and the two calls to addCheckOnKinCard() in fetch() to
+// take the pieces off the site.
 
 const CHECKONKIN_LINKS = {
-  site: 'https://checkonkin.com/?utm_source=notavello&utm_medium=the-export&utm_campaign=checkonkin-card',
+  site: 'https://checkonkin.com/?utm_source=notavello&utm_medium=the-export&utm_campaign=checkonkin-piece',
   appStore: 'https://apps.apple.com/app/id6839417655',
-  googlePlay: 'https://play.google.com/store/apps/details?id=com.phonewatch&referrer=utm_source%3Dnotavello%26utm_medium%3Dthe-export%26utm_campaign%3Dcheckonkin-card',
+  googlePlay: 'https://play.google.com/store/apps/details?id=com.phonewatch&referrer=utm_source%3Dnotavello%26utm_medium%3Dthe-export%26utm_campaign%3Dcheckonkin-piece',
 };
 
-const CHECKONKIN_ANGLES = {
-  ops: {
-    title: 'A heartbeat check, for people',
-    body: 'You would never run a scheduled job without an alert for missed runs. CheckOnKin does the same for a parent who lives alone: their phone checks in quietly each day, and the family hears about it if a check-in doesn’t arrive. No location tracking, no camera, nothing to wear.',
+const CHECKONKIN_PIECES = {
+  heartbeat: {
+    title: 'Your servers have a heartbeat check. Does your mom?',
+    body: [
+      'In operations, silence is a signal. A job that stops reporting gets flagged before anyone notices the missing data. Families looking after an elderly parent who lives alone usually do the opposite: they rely on “call me if you need anything,” which only works when the person who needs help is able to call.',
+      'A missed check-in alert turns that around. If the expected “I’m fine” doesn’t arrive, someone asks a question early, while it’s still a question and not an emergency.',
+    ],
+    pitch: 'CheckOnKin puts that heartbeat on your parent’s phone. It checks in on its own each day, and you can set a time for an “I’m OK” so the family is emailed and texted if it doesn’t come.',
+  },
+  plan: {
+    title: '“Call me if you need anything” is not a safety plan',
+    body: [
+      'Falls, sudden illness and confusion are exactly the moments when an older person can’t pick up the phone. A real plan answers three questions: who checks in, how often, and what happens when there’s no answer.',
+      'Write it down. Give a nearby neighbor or friend a key. Post the important numbers by the phone. And agree on how long silence is allowed to last before someone goes round.',
+    ],
+    pitch: 'CheckOnKin covers the “how often” part: a quiet daily check-in from your parent’s phone, a one-slide SOS that texts the family, and an alert if an expected check-in is missed.',
   },
   privacy: {
     title: 'Checking on Mom without watching her',
-    body: 'Most elderly monitoring means cameras, GPS or a pendant. CheckOnKin shares one thing: whether your parent’s phone has checked in. No location, no camera, and never what they did or which apps they used. They also get an “I’m OK” button and a one-slide SOS.',
+    body: [
+      'Most elderly monitoring means cameras, GPS tracking or a pendant, and many older parents say no, with good reason. Being watched in your own home doesn’t feel like help.',
+      'Start by asking your parent what they’re comfortable with, then collect the least information that answers the real question: are they up and about today? Monitoring someone agrees to beats monitoring they quietly switch off.',
+    ],
+    pitch: 'CheckOnKin was built that way. It shares whether your parent’s phone has checked in, with no location, no camera, and never what they did or which apps they used.',
   },
-  energy: {
+  weather: {
     title: 'When the weather turns, check on the people who live alone',
-    body: 'Energy prices make the headlines, but for an older parent living alone, a cold snap, a heat wave or a power cut is the real worry. CheckOnKin gives families a quiet daily check-in from a parent’s phone, an “I’m OK” button and a one-slide SOS, so you know they’re fine without calling every morning.',
+    body: [
+      'Heat waves and cold snaps are hardest on older adults, and some common medications make it harder for the body to handle heat. People living alone are the most likely to go unnoticed.',
+      'During extreme weather, check in more often than usual: by phone, through a neighbor, or in person. Make sure the heating or cooling actually works, and agree on a backup place to go if it fails.',
+    ],
+    pitch: 'With CheckOnKin, your parent can tap “I’m OK” once and the whole family knows, or slide once for SOS if they need help.',
   },
-  general: {
-    title: 'Not everything needs AI. Some things need a daily “I’m OK.”',
-    body: 'We built CheckOnKin for families with a parent who lives alone. Their phone checks in on its own each day, they can tap “I’m OK” or slide for SOS, and you see it all on a simple family dashboard. No location tracking, no camera, no wearable.',
+  outage: {
+    title: 'A power-cut plan for a parent who lives alone',
+    body: [
+      'Long outages are more than an inconvenience for an older person on their own. Keep a charged battery pack and a flashlight within reach, and keep a list of important numbers on paper, not just in the phone.',
+      'If your parent relies on powered medical equipment, ask their utility about a medical priority or medical baseline program. Many utilities keep a list of customers to contact first.',
+    ],
+    pitch: 'After the storm, one tap on “I’m OK” in CheckOnKin tells the whole family at once, without five separate phone calls.',
+  },
+  pendant: {
+    title: 'Check-in app or medical alert pendant?',
+    body: [
+      'A medical alert pendant is the right tool for falls. Many detect them automatically and connect to a call center. But they usually carry a monthly fee, and they only help if your parent is wearing one.',
+      'A daily check-in app uses the phone your parent already carries, and it notices the quiet days, when nothing dramatic happened but something still isn’t right. Plenty of families use both.',
+    ],
+    pitch: 'CheckOnKin is the check-in half. It doesn’t detect falls, but it confirms each day that your parent’s phone has checked in and gives them a one-slide SOS.',
+  },
+  distance: {
+    title: 'Caring for a parent from far away',
+    body: [
+      'Long-distance caregiving works best with people on the ground: a neighbor, a friend, someone from their faith community. Agree on who they call first if something seems off.',
+      'Many areas also run free telephone reassurance programs that call older adults each day. Your local Area Agency on Aging can point you to one: search the <a href="https://eldercare.acl.gov" rel="noopener">Eldercare Locator</a> or call 1-800-677-1116.',
+    ],
+    pitch: 'CheckOnKin adds a daily signal you can see from anywhere, on a simple family dashboard in any web browser.',
+  },
+  calls: {
+    title: 'Stop making the daily “just checking” call',
+    body: [
+      'A daily call to confirm a parent is alive quietly turns into roll call. They feel monitored, you feel anxious when they don’t pick up, and the actual conversation gets squeezed out.',
+      'Let something else answer “are you OK?” so your calls can go back to being about grandchildren, gardens and gossip.',
+    ],
+    pitch: 'CheckOnKin answers that question in the background: your parent’s phone checks in on its own, and they can tap “I’m OK” or ask for a call whenever they like.',
+  },
+  trend: {
+    title: 'What the “Are You Dead?” app got right',
+    body: [
+      'Early in 2026 a Chinese app called “Are You Dead?” went viral and climbed the charts in the US and Australia. Its idea was simple: check in every couple of days, and an emergency contact is alerted if you don’t.',
+      'The name put plenty of people off, but the demand was real. More people than ever live alone, and their families want a light, reliable safety net, not round-the-clock surveillance.',
+    ],
+    pitch: 'CheckOnKin is that safety net, made for families: a quiet daily check-in, an “I’m OK” button, and a one-slide SOS.',
+  },
+  signs: {
+    title: 'Signs a parent living alone needs more support',
+    body: [
+      'Watch for small changes: piles of unopened mail, spoiled food in the fridge, missed medication, new scrapes on the car, weight loss, or bills going unpaid. One alone means little. A pattern is worth a gentle conversation.',
+      'Have that conversation early, while your parent can shape the plan. Tools help, but they don’t replace visits.',
+    ],
+    pitch: 'CheckOnKin can be part of that plan. A daily summary email shows how your parent’s phone has been checking in, so changes in routine are easier to notice.',
   },
 };
 
-const CHECKONKIN_TAG_ANGLE = {
-  'automation': 'ops',
-  'developer tools': 'ops',
-  'apis': 'ops',
-  'cloud basics': 'ops',
-  'git and github': 'ops',
-  'software troubleshooting': 'ops',
-  'linux': 'ops',
-  'operating systems': 'ops',
-  'privacy': 'privacy',
-  'privacy basics': 'privacy',
-  'safe cybersecurity': 'privacy',
-  'browsers': 'privacy',
-  'energy': 'energy',
-  'consumer prices': 'energy',
-  'insurance': 'energy',
-  'insurance work': 'energy',
+// Pools by article tag. Anything not listed draws from all ten.
+const CHECKONKIN_TAG_POOL = {
+  'automation': ['heartbeat', 'plan', 'calls', 'signs'],
+  'developer tools': ['heartbeat', 'plan', 'calls', 'signs'],
+  'apis': ['heartbeat', 'plan', 'calls', 'signs'],
+  'cloud basics': ['heartbeat', 'plan', 'calls', 'signs'],
+  'git and github': ['heartbeat', 'plan', 'calls', 'signs'],
+  'software troubleshooting': ['heartbeat', 'plan', 'calls', 'signs'],
+  'linux': ['heartbeat', 'plan', 'calls', 'signs'],
+  'operating systems': ['heartbeat', 'plan', 'calls', 'signs'],
+  'privacy': ['privacy', 'pendant', 'calls'],
+  'privacy basics': ['privacy', 'pendant', 'calls'],
+  'safe cybersecurity': ['privacy', 'pendant', 'plan'],
+  'browsers': ['privacy', 'pendant', 'calls'],
+  'energy': ['weather', 'outage', 'distance', 'plan'],
+  'consumer prices': ['pendant', 'weather', 'outage'],
+  'insurance': ['pendant', 'plan', 'signs'],
+  'insurance work': ['pendant', 'plan', 'signs'],
 };
 
 const CHECKONKIN_STYLE = `<style>
-.ck-card{margin:56px 0 0;padding:26px 28px;border:1px solid var(--border,#E2E8F0);border-radius:var(--radius-sm,12px);background:#FFF7F5;display:flex;gap:20px;align-items:flex-start}
-.ck-icon{flex:0 0 52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#FF6B5B,#E8483A);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(232,72,58,.3)}
-.ck-kicker{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#C2410C;margin:0 0 6px}
-.ck-title{font-family:'Lora',serif;font-size:1.2rem;font-weight:600;color:var(--ink,#0F172A);line-height:1.3;margin:0 0 10px}
-.ck-body{font-size:.92rem;line-height:1.7;color:var(--ink-muted,#475569);margin:0 0 16px}
+.ck-card{margin:56px 0 0;padding:28px 30px;border:1px solid var(--border,#E2E8F0);border-radius:var(--radius-sm,12px);background:#FFF9F7}
+.ck-kicker{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#C2410C;margin:0 0 8px}
+.ck-title{font-family:'Lora',serif;font-size:1.25rem;font-weight:600;color:var(--ink,#0F172A);line-height:1.3;margin:0 0 12px}
+.ck-body p{font-size:.93rem;line-height:1.75;color:var(--ink-muted,#475569);margin:0 0 12px}
+.ck-body a{color:#C2410C}
+.ck-pitch{display:flex;gap:16px;align-items:flex-start;margin-top:18px;padding-top:18px;border-top:1px solid #F3D9D2}
+.ck-icon{flex:0 0 44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#FF6B5B,#E8483A);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(232,72,58,.3)}
+.ck-pitch-text{font-size:.9rem;line-height:1.65;color:var(--ink,#0F172A);margin:0 0 12px}
+.ck-pitch-text strong{color:#C2410C}
 .ck-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .ck-btn{display:inline-flex;align-items:center;padding:9px 16px;border-radius:10px;background:#1F2937;color:#fff;font-size:.8rem;font-weight:600;text-decoration:none}
 .ck-btn:hover{opacity:.88}
 .ck-site{font-size:.8rem;font-weight:600;color:#C2410C;text-decoration:none;margin-left:4px}
 .ck-site:hover{text-decoration:underline}
-@media (max-width:560px){.ck-card{flex-direction:column;padding:22px}}
+@media (max-width:560px){.ck-card{padding:22px}.ck-pitch{flex-direction:column}}
 </style>`;
 
-function escapeHtml(value) {
-  return String(value)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+function checkOnKinPick(tag, slug) {
+  const pool = CHECKONKIN_TAG_POOL[String(tag || '').trim().toLowerCase()] || Object.keys(CHECKONKIN_PIECES);
+  let hash = 0;
+  for (const ch of String(slug || '')) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
+  return pool[hash % pool.length];
 }
 
-function checkOnKinCard(tag) {
-  const key = CHECKONKIN_TAG_ANGLE[String(tag || '').trim().toLowerCase()] || 'general';
-  const angle = CHECKONKIN_ANGLES[key];
+function checkOnKinCard(tag, slug) {
+  const key = checkOnKinPick(tag, slug);
+  const piece = CHECKONKIN_PIECES[key];
   return `${CHECKONKIN_STYLE}
-<aside class="ck-card" aria-label="CheckOnKin, an app from Notavello" data-ck-angle="${key}">
-  <div class="ck-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/><path d="M8.2 12.1l2.6 2.6 5-5.2" stroke="#E8483A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-  <div>
-    <p class="ck-kicker">From the Notavello workshop</p>
-    <p class="ck-title">${escapeHtml(angle.title)}</p>
-    <p class="ck-body">${escapeHtml(angle.body)}</p>
-    <div class="ck-actions">
-      <a class="ck-btn" href="${CHECKONKIN_LINKS.appStore}" rel="noopener">Download on the App Store</a>
-      <a class="ck-btn" href="${CHECKONKIN_LINKS.googlePlay}" rel="noopener">Get it on Google Play</a>
-      <a class="ck-site" href="${CHECKONKIN_LINKS.site}">checkonkin.com &rarr;</a>
+<aside class="ck-card" aria-label="Caregiving, briefly: a note from the makers of CheckOnKin" data-ck-piece="${key}">
+  <p class="ck-kicker">Caregiving, briefly</p>
+  <p class="ck-title">${piece.title}</p>
+  <div class="ck-body">${piece.body.map((p) => `<p>${p}</p>`).join('')}</div>
+  <div class="ck-pitch">
+    <div class="ck-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/><path d="M8.2 12.1l2.6 2.6 5-5.2" stroke="#E8483A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div>
+      <p class="ck-pitch-text"><strong>Our app:</strong> ${piece.pitch}</p>
+      <div class="ck-actions">
+        <a class="ck-btn" href="${CHECKONKIN_LINKS.appStore}" rel="noopener">Download on the App Store</a>
+        <a class="ck-btn" href="${CHECKONKIN_LINKS.googlePlay}" rel="noopener">Get it on Google Play</a>
+        <a class="ck-site" href="${CHECKONKIN_LINKS.site}">checkonkin.com &rarr;</a>
+      </div>
     </div>
   </div>
 </aside>
@@ -283,14 +360,14 @@ function checkOnKinCard(tag) {
 }
 
 function addCheckOnKinCard(html, path) {
-  if (!/^\/pages\/blog\/[^/]+\/(index\.html)?$/.test(path)) return html;
-  if (path.startsWith('/pages/blog/all-posts/')) return html;
+  const match = path.match(/^\/pages\/blog\/([^/]+)\/(index\.html)?$/);
+  if (!match || match[1] === 'all-posts') return html;
   if (html.includes('class="ck-card"')) return html;
   const anchor = '<div class="post-footer">';
   const at = html.indexOf(anchor);
   if (at === -1) return html;
   const tagMatch = html.match(/<span class="post-tag">([^<]*)<\/span>/);
-  return html.slice(0, at) + checkOnKinCard(tagMatch ? tagMatch[1] : '') + '\n  ' + html.slice(at);
+  return html.slice(0, at) + checkOnKinCard(tagMatch ? tagMatch[1] : '', match[1]) + '\n  ' + html.slice(at);
 }
 
 export default {
