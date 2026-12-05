@@ -192,8 +192,8 @@ async function handleGenerateBlog(request, env) {
 
 // ── CheckOnKin pieces for The Export ─────────────────────────────────────────
 // Every article in /pages/blog/<slug>/ gets one short caregiving piece above
-// its footer: a useful mini-article about checking on an older parent, then a
-// clearly labelled line about CheckOnKin. There are ten pieces. Each article
+// its footer: a useful mini-article about checking on someone who lives alone,
+// then a clearly labelled line about CheckOnKin. There are thirteen pieces. Each article
 // draws from a pool that suits its tag, and the slug picks the piece, so an
 // article always shows the same one while the site as a whole cycles all ten.
 // Claims about CheckOnKin must stay true to the app: automatic daily check-ins,
@@ -289,26 +289,57 @@ const CHECKONKIN_PIECES = {
     ],
     pitch: 'CheckOnKin can be part of that plan. A daily summary email shows how your parent’s phone has been checking in, so changes in routine are easier to notice.',
   },
+  // Beyond aging parents: people who choose to share with their family.
+  // Aimed at teens and adults who install it themselves, never young children.
+  pregnancy: {
+    kicker: 'Family, briefly',
+    title: 'The last weeks of pregnancy, without the flood of “any news?” texts',
+    body: [
+      'In the last weeks of pregnancy, every quiet hour can set off a round of “Are you OK? Anything happening?” messages from parents, in-laws and friends. It comes from love, but it adds up, especially when a partner is at work or travelling.',
+      'Agree on a plan before the due date: who hears first when labor starts, who can come round at short notice, and how she can tell everyone she’s fine without answering ten messages. For anything medical, her midwife, doctor or 911 always comes first.',
+    ],
+    pitch: 'CheckOnKin lets her tap “I’m OK” once so the whole family knows, ask someone to call when it suits her, or slide once for an SOS that texts the family at the same time. She installs it and chooses who sees it.',
+  },
+  teen: {
+    kicker: 'Family, briefly',
+    title: 'Home alone after school, without tracking their location',
+    body: [
+      'The first year a teenager comes home to an empty house, most parents want one thing at around four o’clock: to know they made it. Location-sharing apps answer that, but many teens resent being followed all day, and the arguments can cost more trust than they buy.',
+      'Agree on something lighter together: a time they’ll let you know they’re home, who they call if something goes wrong, and what happens if you don’t hear from them. Teens tend to keep rules they helped write.',
+    ],
+    pitch: 'With CheckOnKin, your teen taps “I’m OK” when they get in, and you can set a time so you’re emailed and texted if it doesn’t come. No location tracking, and they install it and agree to it on their own phone.',
+  },
+  movedout: {
+    kicker: 'Family, briefly',
+    title: 'When they move out: staying close without hovering',
+    body: [
+      'Whether it’s a first apartment or a college dorm, the first months away are when parents worry most and grown children most want to prove they’re fine. Daily calls feel like checking up. Silence feels worse.',
+      'Agree on a light rhythm that respects their independence: a quick sign of life most days, a real conversation once a week, and a clear way to raise the alarm if something goes wrong. The same idea works for anyone who lives alone, at any age.',
+    ],
+    pitch: 'CheckOnKin gives them a one-tap “I’m OK”, a one-slide SOS that texts the family, and a way to ask you to call when it suits them. They install it and choose what to share.',
+  },
 };
 
-// Pools by article tag. Anything not listed draws from all ten.
+// Pools by article tag. Anything not listed draws from every piece.
+// The three newer audiences (pregnancy, teen, movedout) appear in about a
+// fifth of articles; aging parents stay the main message.
 const CHECKONKIN_TAG_POOL = {
-  'automation': ['heartbeat', 'plan', 'calls', 'signs'],
-  'developer tools': ['heartbeat', 'plan', 'calls', 'signs'],
-  'apis': ['heartbeat', 'plan', 'calls', 'signs'],
-  'cloud basics': ['heartbeat', 'plan', 'calls', 'signs'],
-  'git and github': ['heartbeat', 'plan', 'calls', 'signs'],
-  'software troubleshooting': ['heartbeat', 'plan', 'calls', 'signs'],
-  'linux': ['heartbeat', 'plan', 'calls', 'signs'],
-  'operating systems': ['heartbeat', 'plan', 'calls', 'signs'],
-  'privacy': ['privacy', 'pendant', 'calls'],
-  'privacy basics': ['privacy', 'pendant', 'calls'],
-  'safe cybersecurity': ['privacy', 'pendant', 'plan'],
-  'browsers': ['privacy', 'pendant', 'calls'],
-  'energy': ['weather', 'outage', 'distance', 'plan'],
-  'consumer prices': ['pendant', 'weather', 'outage'],
-  'insurance': ['pendant', 'plan', 'signs'],
-  'insurance work': ['pendant', 'plan', 'signs'],
+  'automation': ['heartbeat', 'plan', 'calls', 'signs', 'movedout'],
+  'developer tools': ['heartbeat', 'plan', 'calls', 'signs', 'movedout'],
+  'apis': ['heartbeat', 'plan', 'calls', 'signs', 'movedout'],
+  'cloud basics': ['heartbeat', 'plan', 'calls', 'signs', 'movedout'],
+  'git and github': ['heartbeat', 'plan', 'calls', 'signs', 'movedout'],
+  'software troubleshooting': ['heartbeat', 'plan', 'calls', 'signs', 'movedout'],
+  'linux': ['heartbeat', 'plan', 'calls', 'signs', 'movedout'],
+  'operating systems': ['heartbeat', 'plan', 'calls', 'signs', 'movedout'],
+  'privacy': ['privacy', 'pendant', 'calls', 'teen'],
+  'privacy basics': ['privacy', 'pendant', 'calls', 'teen'],
+  'safe cybersecurity': ['privacy', 'pendant', 'plan', 'teen'],
+  'browsers': ['privacy', 'pendant', 'calls', 'teen'],
+  'energy': ['weather', 'outage', 'distance', 'plan', 'pregnancy'],
+  'consumer prices': ['pendant', 'weather', 'outage', 'pregnancy'],
+  'insurance': ['pendant', 'plan', 'signs', 'pregnancy'],
+  'insurance work': ['pendant', 'plan', 'signs', 'pregnancy'],
 };
 
 const CHECKONKIN_STYLE = `<style>
@@ -340,8 +371,8 @@ function checkOnKinCard(tag, slug) {
   const key = checkOnKinPick(tag, slug);
   const piece = CHECKONKIN_PIECES[key];
   return `${CHECKONKIN_STYLE}
-<aside class="ck-card" aria-label="Caregiving, briefly: a note from the makers of CheckOnKin" data-ck-piece="${key}">
-  <p class="ck-kicker">Caregiving, briefly</p>
+<aside class="ck-card" aria-label="${piece.kicker || 'Caregiving, briefly'}: a note from the makers of CheckOnKin" data-ck-piece="${key}">
+  <p class="ck-kicker">${piece.kicker || 'Caregiving, briefly'}</p>
   <p class="ck-title">${piece.title}</p>
   <div class="ck-body">${piece.body.map((p) => `<p>${p}</p>`).join('')}</div>
   <div class="ck-pitch">
