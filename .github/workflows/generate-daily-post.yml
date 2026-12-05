@@ -9,9 +9,18 @@ on:
   workflow_dispatch:
     inputs:
       topic:
-        description: "Blog topic (blank uses the Iran/energy/food-supply editorial brief)"
+        description: "Blog topic (blank uses the editorial brief chosen below)"
         required: false
         type: string
+      brief:
+        description: "Editorial brief when topic is blank (auto = AI-risk from Dec 6 2026 UTC, energy before)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - "auto"
+          - "ai-risk"
+          - "energy"
       source_context:
         description: "Optional one-time source/context for this post only"
         required: false
@@ -55,6 +64,7 @@ jobs:
           BLOG_TOPIC: ${{ github.event.inputs.topic || '' }}
           SOURCE_CONTEXT: ${{ github.event.inputs.source_context || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          BRIEF: ${{ github.event.inputs.brief || 'auto' }}
         run: |
           # A manually entered topic or one-time source/context still overrides
           # the automatic editorial brief.
@@ -62,6 +72,17 @@ jobs:
           # Blank scheduled/manual runs use ChatGPT's own web search to find
           # the strongest current, verified angle. Relay and Hacker News are
           # not used as sources or topic selectors.
+          #
+          # Brief: "auto" switches from the energy brief to the AI-risk brief
+          # (blog-automation/briefs/ai-risk.txt) from 2026-12-06 UTC, which is
+          # the evening of Dec 5 in Pacific time. "ai-risk" or "energy" force one.
+          if [ "$BRIEF" = "auto" ]; then
+            if [ "$(date -u +%Y%m%d)" -ge 20261206 ]; then BRIEF="ai-risk"; else BRIEF="energy"; fi
+          fi
+          echo "Editorial brief: $BRIEF"
+          if [ -z "$BLOG_TOPIC" ] && [ -z "$SOURCE_CONTEXT" ] && [ "$BRIEF" = "ai-risk" ]; then
+            export BLOG_TOPIC="$(cat blog-automation/briefs/ai-risk.txt)"
+          fi
           if [ -z "$BLOG_TOPIC" ] && [ -z "$SOURCE_CONTEXT" ]; then
             export BLOG_TOPIC="Choose one strong, current, non-duplicate article angle from this editorial field: the Iran war and regional escalation; Strait of Hormuz, Persian Gulf, Red Sea or Suez shipping risk; tanker, port, refinery, pipeline, LNG or oil-production disruptions; Brent and WTI price moves; U.S. Strategic Petroleum Reserve and commercial petroleum inventory levels; sanctions, OPEC or government emergency responses; natural-gas, ammonia, urea and fertilizer scarcity; crop-input, food-price and inflation consequences. Use web search to discover what is genuinely important now. Prefer a concrete development with a measurable consequence for ordinary people, industry, agriculture, shipping or markets. Do not write a generic war recap, routine military-hardware story, speculative prediction, or claim a shortage or reserve low without current evidence. Verify important facts directly. Prefer primary and authoritative sources such as EIA, IEA, DOE, USDA, FAO, World Bank, OPEC, government or maritime notices, plus strong original reporting from Reuters or AP and specialist energy, shipping or defense publications when they provide the underlying reporting."
           fi
