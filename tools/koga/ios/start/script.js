@@ -20,7 +20,7 @@
   const RELAY_CACHE_KEY = "kogaStartRelayCache";
   const PULSE_CACHE_KEY = "kogaStartPulseCache";
   const HISTORY_CACHE_KEY = "kogaStartOnThisDayCache";
-  const WEATHER_WORKER = "https://notavello-weather.notavello.workers.dev";
+  const WEATHER_WORKER = "https://weather-worker.mikekoga.workers.dev";
   const MAX_CACHE_AGE = 24 * 60 * 60 * 1000;
   const HISTORY_CATEGORIES = new Set([
     "World history",
