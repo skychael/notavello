@@ -9,6 +9,8 @@ const excludedFiles = new Set([
   'login.html',
   'pages/blog/blog-post-template.html',
   'phonewatch-panel-mockup.html',
+  // My Tribe start page: people's teams and party must never reach analytics.
+  'tools/tribe/start/index.html',
   'yandex_661668d20012fbbf.html',
 ]);
 const marker = "posthog.init('phc_Da42RaejuPDp7aaSe8ay5ek3Pz3Aqur4etrHaxYKzgQf'";

@@ -1,0 +1,46 @@
+{
+  "tribes": [
+    {
+      "id": "giants",
+      "name": "Giants",
+      "group": "Baseball",
+      "color": "#FD5A1E",
+      "rival": "dodgers"
+    },
+    {
+      "id": "dodgers",
+      "name": "Dodgers",
+      "group": "Baseball",
+      "color": "#005A9C",
+      "rival": "giants"
+    },
+    {
+      "id": "49ers",
+      "name": "49ers",
+      "group": "Football",
+      "color": "#AA0000",
+      "rival": "rams"
+    },
+    {
+      "id": "rams",
+      "name": "Rams",
+      "group": "Football",
+      "color": "#003594",
+      "rival": "49ers"
+    },
+    {
+      "id": "democrat",
+      "name": "Democrat",
+      "group": "Politics",
+      "color": "#1F56C8",
+      "rival": "republican"
+    },
+    {
+      "id": "republican",
+      "name": "Republican",
+      "group": "Politics",
+      "color": "#C8102E",
+      "rival": "democrat"
+    }
+  ]
+}

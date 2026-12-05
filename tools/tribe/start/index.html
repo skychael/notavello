@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Your My Tribe start page: the best links for your teams and your side.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f4f3f8">
+  <title>My Tribe</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="tribe.css">
+</head>
+<body>
+  <main class="start-page">
+    <header class="masthead">
+      <span class="brand">My Tribe</span>
+      <p class="today" data-today></p>
+      <button type="button" class="change-button" data-change>Change my tribes</button>
+    </header>
+
+    <section class="welcome" aria-labelledby="welcome-title">
+      <h1 id="welcome-title">Search the web</h1>
+      <form class="search" action="https://www.google.com/search" method="get" role="search">
+        <label class="visually-hidden" for="web-search">Search the web</label>
+        <div class="search-row">
+          <span aria-hidden="true">⌕</span>
+          <input id="web-search" name="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="Search the web" required>
+          <button type="submit">Search</button>
+        </div>
+      </form>
+    </section>
+
+    <nav class="tribe-tabs" aria-label="Your tribes" data-tabs hidden></nav>
+    <div data-tribes></div>
+
+    <section class="card picker" aria-labelledby="picker-title" data-picker hidden>
+      <div class="card-heading"><div><p class="eyebrow">As many as you like</p><h2 id="picker-title">Pick your tribe</h2></div></div>
+      <div data-picker-list></div>
+      <div class="picker-actions">
+        <button type="button" class="text-button" data-picker-cancel>Cancel</button>
+        <button type="button" class="done-button" data-picker-done>Done</button>
+      </div>
+    </section>
+
+    <p class="data-note" role="status" data-status></p>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© My Tribe by Notavello</span>
+      <span>Your picks stay on this phone.</span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
