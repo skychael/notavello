@@ -340,6 +340,7 @@ const CHECKONKIN_TAG_POOL = {
   'consumer prices': ['pendant', 'weather', 'outage', 'pregnancy'],
   'insurance': ['pendant', 'plan', 'signs', 'pregnancy'],
   'insurance work': ['pendant', 'plan', 'signs', 'pregnancy'],
+  'everyday ai': ['privacy', 'calls', 'distance', 'teen', 'movedout'],
 };
 
 const CHECKONKIN_STYLE = `<style>
