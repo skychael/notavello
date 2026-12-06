@@ -41,6 +41,16 @@
     bitcoin: "Bitcoin"
   };
 
+  const MARKET_QUOTES = {
+    "sp-500": "https://finance.yahoo.com/quote/%5EGSPC/",
+    "nasdaq-composite": "https://finance.yahoo.com/quote/%5EIXIC/",
+    "dow-jones-industrial-average": "https://finance.yahoo.com/quote/%5EDJI/",
+    vix: "https://finance.yahoo.com/quote/%5EVIX/",
+    "brent-crude-oil": "https://finance.yahoo.com/quote/BZ%3DF/",
+    gold: "https://finance.yahoo.com/quote/GC%3DF/",
+    bitcoin: "https://finance.yahoo.com/quote/BTC-USD/"
+  };
+
   function safeParse(value) {
     if (typeof value !== "string" || !value) return null;
     try {
@@ -165,6 +175,7 @@
         if (!value) return null;
         return {
           name,
+          url: MARKET_QUOTES[item.id],
           value: value.slice(0, 40),
           movement: pulseMovement(item),
           basis:
@@ -459,11 +470,12 @@
       if (!rail || !items.length) return;
       replaceChildren(rail);
       items.forEach(function (item) {
-        const cell = doc.createElement("div");
+        const cell = doc.createElement("a");
         const name = doc.createElement("span");
         const value = doc.createElement("strong");
         const change = doc.createElement("span");
         cell.className = "market-cell";
+        cell.href = item.url;
         name.className = "market-name";
         value.className = "market-value";
         change.className = "market-change";
