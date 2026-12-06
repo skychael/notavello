@@ -1,0 +1,73 @@
+{
+  "id": "bills",
+  "name": "Bills",
+  "short": "Bills",
+  "city": "Buffalo",
+  "group": "Football",
+  "division": "AFC East",
+  "color": "#00338D",
+  "rival": "patriots",
+  "more": "more-football",
+  "sections": [
+    {
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.buffalobills.com",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Buffalo Rumblings",
+          "url": "https://www.buffalorumblings.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/buffalobills",
+          "url": "https://www.reddit.com/r/buffalobills/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/team/_/name/buf/buffalo-bills",
+          "note": "Scores, standings and stats"
+        },
+        {
+          "name": "NFL.com",
+          "url": "https://www.nfl.com/teams/buffalo-bills/",
+          "note": "Schedule and roster"
+        }
+      ]
+    },
+    {
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.ourlads.com/nfldepthcharts/depthchart/BUF",
+          "note": "Who's starting at every position"
+        },
+        {
+          "name": "Injuries",
+          "url": "https://www.espn.com/nfl/team/injuries/_/name/buf/buffalo-bills",
+          "note": "Who's out this week"
+        },
+        {
+          "name": "Pro Football Reference",
+          "url": "https://www.pro-football-reference.com/teams/buf/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Salary cap",
+          "url": "https://overthecap.com/salary-cap/buffalo-bills",
+          "note": "Cap space, dead money, contracts"
+        },
+        {
+          "name": "Spotrac",
+          "url": "https://www.spotrac.com/nfl/buffalo-bills/",
+          "note": "Who's paid what, and for how long"
+        }
+      ]
+    }
+  ]
+}

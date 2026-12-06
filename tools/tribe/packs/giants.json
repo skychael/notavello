@@ -1,53 +1,128 @@
 {
   "id": "giants",
   "name": "Giants",
+  "short": "SF Giants",
+  "city": "San Francisco",
   "group": "Baseball",
+  "division": "NL West",
   "color": "#FD5A1E",
   "rival": "dodgers",
-  "links": [
+  "more": "more-baseball",
+  "sections": [
     {
-      "name": "Schedule",
-      "url": "https://www.mlb.com/giants/schedule"
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.mlb.com/giants",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Schedule",
+          "url": "https://www.mlb.com/giants/schedule",
+          "note": "Every game, with TV and radio"
+        },
+        {
+          "name": "McCovey Chronicles",
+          "url": "https://www.mccoveychronicles.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/SFGiants",
+          "url": "https://www.reddit.com/r/SFGiants/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/mlb/team/_/name/sf/san-francisco-giants",
+          "note": "Scores, standings and stats"
+        }
+      ]
     },
     {
-      "name": "Baseball Savant",
-      "url": "https://baseballsavant.mlb.com/team/137"
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.fangraphs.com/roster-resource/depth-charts/giants",
+          "note": "Who's starting, who's hurt, who's next"
+        },
+        {
+          "name": "FanGraphs",
+          "url": "https://www.fangraphs.com/teams/giants",
+          "note": "Advanced stats for every player"
+        },
+        {
+          "name": "Baseball Savant",
+          "url": "https://baseballsavant.mlb.com/team/137",
+          "note": "Statcast: exit velocity, spin, sprint speed"
+        },
+        {
+          "name": "Baseball-Reference",
+          "url": "https://www.baseball-reference.com/teams/SFG/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Payroll",
+          "url": "https://www.spotrac.com/mlb/san-francisco-giants/",
+          "note": "Who's paid what, and for how long"
+        },
+        {
+          "name": "Trade rumors",
+          "url": "https://www.mlbtraderumors.com/san-francisco-giants",
+          "note": "Every rumor, signing and trade"
+        },
+        {
+          "name": "Top prospects",
+          "url": "https://www.mlb.com/prospects/giants",
+          "note": "The farm system's top 30"
+        }
+      ]
     },
     {
-      "name": "McCovey Chronicles",
-      "url": "https://www.mccoveychronicles.com"
+      "title": "The ballpark",
+      "links": [
+        {
+          "name": "Ballpark guide",
+          "url": "https://www.mlb.com/giants/ballpark",
+          "note": "Getting there, food, bag rules"
+        },
+        {
+          "name": "Team history",
+          "url": "https://www.mlb.com/giants/history",
+          "note": "Retired numbers, records, the old days"
+        }
+      ]
     },
     {
-      "name": "KNBR radio",
-      "url": "https://www.knbr.com"
-    },
-    {
-      "name": "r/SFGiants",
-      "url": "https://www.reddit.com/r/SFGiants/"
-    },
-    {
-      "name": "FanGraphs",
-      "url": "https://www.fangraphs.com/teams/giants"
-    },
-    {
-      "name": "Ump Scorecards",
-      "url": "https://umpscorecards.com"
-    },
-    {
-      "name": "River Cats",
-      "url": "https://www.milb.com/sacramento"
-    },
-    {
-      "name": "Spotrac",
-      "url": "https://www.spotrac.com/mlb/san-francisco-giants/"
-    },
-    {
-      "name": "Prospects",
-      "url": "https://www.mlb.com/prospects/giants"
-    },
-    {
-      "name": "Retrosheet",
-      "url": "https://www.retrosheet.org"
+      "title": "Local",
+      "links": [
+        {
+          "name": "KNBR",
+          "url": "https://www.knbr.com",
+          "note": "Giants radio, call-in shows"
+        },
+        {
+          "name": "NBC Sports Bay Area",
+          "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/",
+          "note": "The TV home of the Giants"
+        },
+        {
+          "name": "SF Chronicle",
+          "url": "https://www.sfchronicle.com/sports/giants/",
+          "note": "The hometown paper's beat writers"
+        },
+        {
+          "name": "Around the Foghorn",
+          "url": "https://aroundthefoghorn.com",
+          "note": "Another fan blog"
+        },
+        {
+          "name": "Sacramento River Cats",
+          "url": "https://www.milb.com/sacramento",
+          "note": "Triple-A: who's coming up next"
+        }
+      ]
     }
   ]
 }

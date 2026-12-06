@@ -1,0 +1,73 @@
+{
+  "id": "lions",
+  "name": "Lions",
+  "short": "Lions",
+  "city": "Detroit",
+  "group": "Football",
+  "division": "NFC North",
+  "color": "#0076B6",
+  "rival": "packers",
+  "more": "more-football",
+  "sections": [
+    {
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.detroitlions.com",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Pride of Detroit",
+          "url": "https://www.prideofdetroit.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/detroitlions",
+          "url": "https://www.reddit.com/r/detroitlions/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/team/_/name/det/detroit-lions",
+          "note": "Scores, standings and stats"
+        },
+        {
+          "name": "NFL.com",
+          "url": "https://www.nfl.com/teams/detroit-lions/",
+          "note": "Schedule and roster"
+        }
+      ]
+    },
+    {
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.ourlads.com/nfldepthcharts/depthchart/DET",
+          "note": "Who's starting at every position"
+        },
+        {
+          "name": "Injuries",
+          "url": "https://www.espn.com/nfl/team/injuries/_/name/det/detroit-lions",
+          "note": "Who's out this week"
+        },
+        {
+          "name": "Pro Football Reference",
+          "url": "https://www.pro-football-reference.com/teams/det/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Salary cap",
+          "url": "https://overthecap.com/salary-cap/detroit-lions",
+          "note": "Cap space, dead money, contracts"
+        },
+        {
+          "name": "Spotrac",
+          "url": "https://www.spotrac.com/nfl/detroit-lions/",
+          "note": "Who's paid what, and for how long"
+        }
+      ]
+    }
+  ]
+}

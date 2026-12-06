@@ -1,0 +1,73 @@
+{
+  "id": "bengals",
+  "name": "Bengals",
+  "short": "Bengals",
+  "city": "Cincinnati",
+  "group": "Football",
+  "division": "AFC North",
+  "color": "#FB4F14",
+  "rival": "steelers",
+  "more": "more-football",
+  "sections": [
+    {
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.bengals.com",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Cincy Jungle",
+          "url": "https://www.cincyjungle.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/bengals",
+          "url": "https://www.reddit.com/r/bengals/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+          "note": "Scores, standings and stats"
+        },
+        {
+          "name": "NFL.com",
+          "url": "https://www.nfl.com/teams/cincinnati-bengals/",
+          "note": "Schedule and roster"
+        }
+      ]
+    },
+    {
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.ourlads.com/nfldepthcharts/depthchart/CIN",
+          "note": "Who's starting at every position"
+        },
+        {
+          "name": "Injuries",
+          "url": "https://www.espn.com/nfl/team/injuries/_/name/cin/cincinnati-bengals",
+          "note": "Who's out this week"
+        },
+        {
+          "name": "Pro Football Reference",
+          "url": "https://www.pro-football-reference.com/teams/cin/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Salary cap",
+          "url": "https://overthecap.com/salary-cap/cincinnati-bengals",
+          "note": "Cap space, dead money, contracts"
+        },
+        {
+          "name": "Spotrac",
+          "url": "https://www.spotrac.com/nfl/cincinnati-bengals/",
+          "note": "Who's paid what, and for how long"
+        }
+      ]
+    }
+  ]
+}

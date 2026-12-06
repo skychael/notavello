@@ -1,41 +1,88 @@
 {
   "id": "49ers",
   "name": "49ers",
+  "short": "49ers",
+  "city": "San Francisco",
   "group": "Football",
+  "division": "NFC West",
   "color": "#AA0000",
   "rival": "rams",
-  "links": [
+  "more": "more-football",
+  "sections": [
     {
-      "name": "49ers.com",
-      "url": "https://www.49ers.com"
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.49ers.com",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Niners Nation",
+          "url": "https://www.ninersnation.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/49ers",
+          "url": "https://www.reddit.com/r/49ers/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers",
+          "note": "Scores, standings and stats"
+        },
+        {
+          "name": "NFL.com",
+          "url": "https://www.nfl.com/teams/san-francisco-49ers/",
+          "note": "Schedule and roster"
+        }
+      ]
     },
     {
-      "name": "Niners Nation",
-      "url": "https://www.ninersnation.com"
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.ourlads.com/nfldepthcharts/depthchart/SF",
+          "note": "Who's starting at every position"
+        },
+        {
+          "name": "Injuries",
+          "url": "https://www.espn.com/nfl/team/injuries/_/name/sf/san-francisco-49ers",
+          "note": "Who's out this week"
+        },
+        {
+          "name": "Pro Football Reference",
+          "url": "https://www.pro-football-reference.com/teams/sfo/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Salary cap",
+          "url": "https://overthecap.com/salary-cap/san-francisco-49ers",
+          "note": "Cap space, dead money, contracts"
+        },
+        {
+          "name": "Spotrac",
+          "url": "https://www.spotrac.com/nfl/san-francisco-49ers/",
+          "note": "Who's paid what, and for how long"
+        }
+      ]
     },
     {
-      "name": "r/49ers",
-      "url": "https://www.reddit.com/r/49ers/"
-    },
-    {
-      "name": "KNBR radio",
-      "url": "https://www.knbr.com"
-    },
-    {
-      "name": "Pro Football Reference",
-      "url": "https://www.pro-football-reference.com/teams/sfo/"
-    },
-    {
-      "name": "Over The Cap",
-      "url": "https://overthecap.com/salary-cap/san-francisco-49ers"
-    },
-    {
-      "name": "Next Gen Stats",
-      "url": "https://nextgenstats.nfl.com"
-    },
-    {
-      "name": "Levi's Stadium",
-      "url": "https://www.levisstadium.com"
+      "title": "Local",
+      "links": [
+        {
+          "name": "KNBR",
+          "url": "https://www.knbr.com",
+          "note": "49ers radio, call-in shows"
+        },
+        {
+          "name": "Levi's Stadium",
+          "url": "https://www.levisstadium.com",
+          "note": "Getting to the game"
+        }
+      ]
     }
   ]
 }

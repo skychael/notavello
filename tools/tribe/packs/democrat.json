@@ -1,49 +1,178 @@
 {
   "id": "democrat",
   "name": "Democrat",
+  "short": "Democrat",
+  "city": "",
   "group": "Politics",
+  "division": "",
   "color": "#1F56C8",
   "rival": "republican",
-  "links": [
+  "more": "more-politics",
+  "sections": [
     {
-      "name": "Democrats.org",
-      "url": "https://democrats.org"
+      "title": "The party",
+      "links": [
+        {
+          "name": "Democrats.org",
+          "url": "https://democrats.org",
+          "note": "The party itself"
+        },
+        {
+          "name": "DCCC",
+          "url": "https://dccc.org",
+          "note": "House Democrats' campaign arm"
+        },
+        {
+          "name": "DSCC",
+          "url": "https://www.dscc.org",
+          "note": "Senate Democrats' campaign arm"
+        }
+      ]
     },
     {
-      "name": "DCCC",
-      "url": "https://dccc.org"
+      "title": "Read",
+      "links": [
+        {
+          "name": "The American Prospect",
+          "url": "https://prospect.org",
+          "note": "Liberal policy reporting since 1990"
+        },
+        {
+          "name": "Talking Points Memo",
+          "url": "https://talkingpointsmemo.com",
+          "note": "Political scoops and the news behind the news"
+        },
+        {
+          "name": "Mother Jones",
+          "url": "https://www.motherjones.com",
+          "note": "Investigative journalism"
+        },
+        {
+          "name": "The Nation",
+          "url": "https://www.thenation.com",
+          "note": "America's oldest weekly magazine, progressive since 1865"
+        },
+        {
+          "name": "Popular Information",
+          "url": "https://popular.info",
+          "note": "Judd Legum's newsletter on corporate power and politics"
+        },
+        {
+          "name": "ProPublica",
+          "url": "https://www.propublica.org",
+          "note": "Nonprofit investigative reporting"
+        },
+        {
+          "name": "Jacobin",
+          "url": "https://jacobin.com",
+          "note": "Socialist magazine: labor, economics, history"
+        },
+        {
+          "name": "The New Republic",
+          "url": "https://newrepublic.com",
+          "note": "Liberal politics and culture since 1914"
+        },
+        {
+          "name": "Washington Monthly",
+          "url": "https://washingtonmonthly.com",
+          "note": "Policy ideas that could actually pass"
+        },
+        {
+          "name": "Slate",
+          "url": "https://slate.com",
+          "note": "Politics, law and culture with a liberal tilt"
+        },
+        {
+          "name": "The Intercept",
+          "url": "https://theintercept.com",
+          "note": "Adversarial reporting on national security and power"
+        },
+        {
+          "name": "Democracy Now!",
+          "url": "https://www.democracynow.org",
+          "note": "Daily independent news hour"
+        },
+        {
+          "name": "Dissent",
+          "url": "https://www.dissentmagazine.org",
+          "note": "Democratic-left ideas since 1954"
+        },
+        {
+          "name": "Balls and Strikes",
+          "url": "https://ballsandstrikes.org",
+          "note": "The Supreme Court and courts, from the left"
+        },
+        {
+          "name": "Letters from an American",
+          "url": "https://heathercoxrichardson.substack.com",
+          "note": "Historian Heather Cox Richardson's nightly letter"
+        },
+        {
+          "name": "Crooked Media",
+          "url": "https://crooked.com",
+          "note": "Pod Save America and other shows"
+        },
+        {
+          "name": "Public Notice",
+          "url": "https://www.publicnotice.co",
+          "note": "Aaron Rupar's newsletter: what was actually said, with the clips"
+        },
+        {
+          "name": "In These Times",
+          "url": "https://inthesetimes.com",
+          "note": "Labor and working-class politics since 1976"
+        }
+      ]
     },
     {
-      "name": "DSCC",
-      "url": "https://www.dscc.org"
+      "title": "Quick hits",
+      "links": [
+        {
+          "name": "Daily Kos",
+          "url": "https://www.dailykos.com",
+          "note": "Activist news and community blogs"
+        },
+        {
+          "name": "Raw Story",
+          "url": "https://www.rawstory.com",
+          "note": "Fast progressive news"
+        },
+        {
+          "name": "Common Dreams",
+          "url": "https://www.commondreams.org",
+          "note": "Progressive breaking news"
+        }
+      ]
     },
     {
-      "name": "The American Prospect",
-      "url": "https://prospect.org"
-    },
-    {
-      "name": "Talking Points Memo",
-      "url": "https://talkingpointsmemo.com"
-    },
-    {
-      "name": "Popular Information",
-      "url": "https://popular.info"
-    },
-    {
-      "name": "ProPublica",
-      "url": "https://www.propublica.org"
-    },
-    {
-      "name": "Ballotpedia",
-      "url": "https://ballotpedia.org"
-    },
-    {
-      "name": "GovTrack",
-      "url": "https://www.govtrack.us"
-    },
-    {
-      "name": "OpenSecrets",
-      "url": "https://www.opensecrets.org"
+      "title": "Think tanks",
+      "links": [
+        {
+          "name": "Center for American Progress",
+          "url": "https://www.americanprogress.org",
+          "note": "Policy research for Democratic administrations"
+        },
+        {
+          "name": "Economic Policy Institute",
+          "url": "https://www.epi.org",
+          "note": "Wages, jobs and labor research"
+        },
+        {
+          "name": "Brookings",
+          "url": "https://www.brookings.edu",
+          "note": "Center-left research on everything"
+        },
+        {
+          "name": "Roosevelt Institute",
+          "url": "https://rooseveltinstitute.org",
+          "note": "Progressive economics"
+        },
+        {
+          "name": "Urban Institute",
+          "url": "https://www.urban.org",
+          "note": "Housing, poverty and tax research"
+        }
+      ]
     }
   ]
 }

@@ -1,46 +1,644 @@
 {
   "tribes": [
     {
-      "id": "giants",
-      "name": "Giants",
-      "group": "Baseball",
-      "color": "#FD5A1E",
-      "rival": "dodgers"
-    },
-    {
-      "id": "dodgers",
-      "name": "Dodgers",
-      "group": "Baseball",
-      "color": "#005A9C",
-      "rival": "giants"
-    },
-    {
-      "id": "49ers",
-      "name": "49ers",
-      "group": "Football",
-      "color": "#AA0000",
-      "rival": "rams"
-    },
-    {
-      "id": "rams",
-      "name": "Rams",
-      "group": "Football",
-      "color": "#003594",
-      "rival": "49ers"
-    },
-    {
       "id": "democrat",
       "name": "Democrat",
+      "short": "Democrat",
+      "city": "",
       "group": "Politics",
+      "division": "",
       "color": "#1F56C8",
       "rival": "republican"
     },
     {
       "id": "republican",
       "name": "Republican",
+      "short": "Republican",
+      "city": "",
       "group": "Politics",
+      "division": "",
       "color": "#C8102E",
       "rival": "democrat"
+    },
+    {
+      "id": "giants",
+      "name": "Giants",
+      "short": "SF Giants",
+      "city": "San Francisco",
+      "group": "Baseball",
+      "division": "NL West",
+      "color": "#FD5A1E",
+      "rival": "dodgers"
+    },
+    {
+      "id": "dodgers",
+      "name": "Dodgers",
+      "short": "Dodgers",
+      "city": "Los Angeles",
+      "group": "Baseball",
+      "division": "NL West",
+      "color": "#005A9C",
+      "rival": "giants"
+    },
+    {
+      "id": "padres",
+      "name": "Padres",
+      "short": "Padres",
+      "city": "San Diego",
+      "group": "Baseball",
+      "division": "NL West",
+      "color": "#2F241D",
+      "rival": "dodgers"
+    },
+    {
+      "id": "dbacks",
+      "name": "Diamondbacks",
+      "short": "Diamondbacks",
+      "city": "Arizona",
+      "group": "Baseball",
+      "division": "NL West",
+      "color": "#A71930",
+      "rival": "dodgers"
+    },
+    {
+      "id": "rockies",
+      "name": "Rockies",
+      "short": "Rockies",
+      "city": "Colorado",
+      "group": "Baseball",
+      "division": "NL West",
+      "color": "#33006F",
+      "rival": "dbacks"
+    },
+    {
+      "id": "cubs",
+      "name": "Cubs",
+      "short": "Cubs",
+      "city": "Chicago",
+      "group": "Baseball",
+      "division": "NL Central",
+      "color": "#0E3386",
+      "rival": "cardinals"
+    },
+    {
+      "id": "cardinals",
+      "name": "Cardinals",
+      "short": "STL Cardinals",
+      "city": "St. Louis",
+      "group": "Baseball",
+      "division": "NL Central",
+      "color": "#C41E3A",
+      "rival": "cubs"
+    },
+    {
+      "id": "brewers",
+      "name": "Brewers",
+      "short": "Brewers",
+      "city": "Milwaukee",
+      "group": "Baseball",
+      "division": "NL Central",
+      "color": "#12284B",
+      "rival": "cubs"
+    },
+    {
+      "id": "reds",
+      "name": "Reds",
+      "short": "Reds",
+      "city": "Cincinnati",
+      "group": "Baseball",
+      "division": "NL Central",
+      "color": "#C6011F",
+      "rival": "cardinals"
+    },
+    {
+      "id": "pirates",
+      "name": "Pirates",
+      "short": "Pirates",
+      "city": "Pittsburgh",
+      "group": "Baseball",
+      "division": "NL Central",
+      "color": "#27251F",
+      "rival": "reds"
+    },
+    {
+      "id": "braves",
+      "name": "Braves",
+      "short": "Braves",
+      "city": "Atlanta",
+      "group": "Baseball",
+      "division": "NL East",
+      "color": "#CE1141",
+      "rival": "mets"
+    },
+    {
+      "id": "mets",
+      "name": "Mets",
+      "short": "Mets",
+      "city": "New York",
+      "group": "Baseball",
+      "division": "NL East",
+      "color": "#002D72",
+      "rival": "yankees"
+    },
+    {
+      "id": "phillies",
+      "name": "Phillies",
+      "short": "Phillies",
+      "city": "Philadelphia",
+      "group": "Baseball",
+      "division": "NL East",
+      "color": "#E81828",
+      "rival": "mets"
+    },
+    {
+      "id": "marlins",
+      "name": "Marlins",
+      "short": "Marlins",
+      "city": "Miami",
+      "group": "Baseball",
+      "division": "NL East",
+      "color": "#00A3E0",
+      "rival": "braves"
+    },
+    {
+      "id": "nationals",
+      "name": "Nationals",
+      "short": "Nationals",
+      "city": "Washington",
+      "group": "Baseball",
+      "division": "NL East",
+      "color": "#AB0003",
+      "rival": "orioles"
+    },
+    {
+      "id": "astros",
+      "name": "Astros",
+      "short": "Astros",
+      "city": "Houston",
+      "group": "Baseball",
+      "division": "AL West",
+      "color": "#EB6E1F",
+      "rival": "rangers"
+    },
+    {
+      "id": "rangers",
+      "name": "Rangers",
+      "short": "Rangers",
+      "city": "Texas",
+      "group": "Baseball",
+      "division": "AL West",
+      "color": "#003278",
+      "rival": "astros"
+    },
+    {
+      "id": "mariners",
+      "name": "Mariners",
+      "short": "Mariners",
+      "city": "Seattle",
+      "group": "Baseball",
+      "division": "AL West",
+      "color": "#005C5C",
+      "rival": "astros"
+    },
+    {
+      "id": "angels",
+      "name": "Angels",
+      "short": "Angels",
+      "city": "Los Angeles",
+      "group": "Baseball",
+      "division": "AL West",
+      "color": "#BA0021",
+      "rival": "dodgers"
+    },
+    {
+      "id": "athletics",
+      "name": "Athletics",
+      "short": "Athletics",
+      "city": "Sacramento",
+      "group": "Baseball",
+      "division": "AL West",
+      "color": "#003831",
+      "rival": "giants"
+    },
+    {
+      "id": "yankees",
+      "name": "Yankees",
+      "short": "Yankees",
+      "city": "New York",
+      "group": "Baseball",
+      "division": "AL East",
+      "color": "#0C2340",
+      "rival": "redsox"
+    },
+    {
+      "id": "redsox",
+      "name": "Red Sox",
+      "short": "Red Sox",
+      "city": "Boston",
+      "group": "Baseball",
+      "division": "AL East",
+      "color": "#BD3039",
+      "rival": "yankees"
+    },
+    {
+      "id": "orioles",
+      "name": "Orioles",
+      "short": "Orioles",
+      "city": "Baltimore",
+      "group": "Baseball",
+      "division": "AL East",
+      "color": "#DF4601",
+      "rival": "yankees"
+    },
+    {
+      "id": "rays",
+      "name": "Rays",
+      "short": "Rays",
+      "city": "Tampa Bay",
+      "group": "Baseball",
+      "division": "AL East",
+      "color": "#092C5C",
+      "rival": "yankees"
+    },
+    {
+      "id": "bluejays",
+      "name": "Blue Jays",
+      "short": "Blue Jays",
+      "city": "Toronto",
+      "group": "Baseball",
+      "division": "AL East",
+      "color": "#134A8E",
+      "rival": "yankees"
+    },
+    {
+      "id": "guardians",
+      "name": "Guardians",
+      "short": "Guardians",
+      "city": "Cleveland",
+      "group": "Baseball",
+      "division": "AL Central",
+      "color": "#00385D",
+      "rival": "tigers"
+    },
+    {
+      "id": "tigers",
+      "name": "Tigers",
+      "short": "Tigers",
+      "city": "Detroit",
+      "group": "Baseball",
+      "division": "AL Central",
+      "color": "#0C2340",
+      "rival": "guardians"
+    },
+    {
+      "id": "twins",
+      "name": "Twins",
+      "short": "Twins",
+      "city": "Minnesota",
+      "group": "Baseball",
+      "division": "AL Central",
+      "color": "#002B5C",
+      "rival": "whitesox"
+    },
+    {
+      "id": "royals",
+      "name": "Royals",
+      "short": "Royals",
+      "city": "Kansas City",
+      "group": "Baseball",
+      "division": "AL Central",
+      "color": "#004687",
+      "rival": "cardinals"
+    },
+    {
+      "id": "whitesox",
+      "name": "White Sox",
+      "short": "White Sox",
+      "city": "Chicago",
+      "group": "Baseball",
+      "division": "AL Central",
+      "color": "#27251F",
+      "rival": "cubs"
+    },
+    {
+      "id": "49ers",
+      "name": "49ers",
+      "short": "49ers",
+      "city": "San Francisco",
+      "group": "Football",
+      "division": "NFC West",
+      "color": "#AA0000",
+      "rival": "rams"
+    },
+    {
+      "id": "rams",
+      "name": "Rams",
+      "short": "Rams",
+      "city": "Los Angeles",
+      "group": "Football",
+      "division": "NFC West",
+      "color": "#003594",
+      "rival": "49ers"
+    },
+    {
+      "id": "seahawks",
+      "name": "Seahawks",
+      "short": "Seahawks",
+      "city": "Seattle",
+      "group": "Football",
+      "division": "NFC West",
+      "color": "#002244",
+      "rival": "49ers"
+    },
+    {
+      "id": "az-cardinals",
+      "name": "Cardinals",
+      "short": "AZ Cardinals",
+      "city": "Arizona",
+      "group": "Football",
+      "division": "NFC West",
+      "color": "#97233F",
+      "rival": "seahawks"
+    },
+    {
+      "id": "cowboys",
+      "name": "Cowboys",
+      "short": "Cowboys",
+      "city": "Dallas",
+      "group": "Football",
+      "division": "NFC East",
+      "color": "#041E42",
+      "rival": "eagles"
+    },
+    {
+      "id": "eagles",
+      "name": "Eagles",
+      "short": "Eagles",
+      "city": "Philadelphia",
+      "group": "Football",
+      "division": "NFC East",
+      "color": "#004C54",
+      "rival": "cowboys"
+    },
+    {
+      "id": "ny-giants",
+      "name": "Giants",
+      "short": "NY Giants",
+      "city": "New York",
+      "group": "Football",
+      "division": "NFC East",
+      "color": "#0B2265",
+      "rival": "eagles"
+    },
+    {
+      "id": "commanders",
+      "name": "Commanders",
+      "short": "Commanders",
+      "city": "Washington",
+      "group": "Football",
+      "division": "NFC East",
+      "color": "#5A1414",
+      "rival": "cowboys"
+    },
+    {
+      "id": "packers",
+      "name": "Packers",
+      "short": "Packers",
+      "city": "Green Bay",
+      "group": "Football",
+      "division": "NFC North",
+      "color": "#203731",
+      "rival": "bears"
+    },
+    {
+      "id": "bears",
+      "name": "Bears",
+      "short": "Bears",
+      "city": "Chicago",
+      "group": "Football",
+      "division": "NFC North",
+      "color": "#0B162A",
+      "rival": "packers"
+    },
+    {
+      "id": "vikings",
+      "name": "Vikings",
+      "short": "Vikings",
+      "city": "Minnesota",
+      "group": "Football",
+      "division": "NFC North",
+      "color": "#4F2683",
+      "rival": "packers"
+    },
+    {
+      "id": "lions",
+      "name": "Lions",
+      "short": "Lions",
+      "city": "Detroit",
+      "group": "Football",
+      "division": "NFC North",
+      "color": "#0076B6",
+      "rival": "packers"
+    },
+    {
+      "id": "saints",
+      "name": "Saints",
+      "short": "Saints",
+      "city": "New Orleans",
+      "group": "Football",
+      "division": "NFC South",
+      "color": "#101820",
+      "rival": "falcons"
+    },
+    {
+      "id": "falcons",
+      "name": "Falcons",
+      "short": "Falcons",
+      "city": "Atlanta",
+      "group": "Football",
+      "division": "NFC South",
+      "color": "#A71930",
+      "rival": "saints"
+    },
+    {
+      "id": "panthers",
+      "name": "Panthers",
+      "short": "Panthers",
+      "city": "Carolina",
+      "group": "Football",
+      "division": "NFC South",
+      "color": "#0085CA",
+      "rival": "falcons"
+    },
+    {
+      "id": "buccaneers",
+      "name": "Buccaneers",
+      "short": "Buccaneers",
+      "city": "Tampa Bay",
+      "group": "Football",
+      "division": "NFC South",
+      "color": "#D50A0A",
+      "rival": "saints"
+    },
+    {
+      "id": "chiefs",
+      "name": "Chiefs",
+      "short": "Chiefs",
+      "city": "Kansas City",
+      "group": "Football",
+      "division": "AFC West",
+      "color": "#E31837",
+      "rival": "raiders"
+    },
+    {
+      "id": "raiders",
+      "name": "Raiders",
+      "short": "Raiders",
+      "city": "Las Vegas",
+      "group": "Football",
+      "division": "AFC West",
+      "color": "#000000",
+      "rival": "chiefs"
+    },
+    {
+      "id": "chargers",
+      "name": "Chargers",
+      "short": "Chargers",
+      "city": "Los Angeles",
+      "group": "Football",
+      "division": "AFC West",
+      "color": "#0080C6",
+      "rival": "chiefs"
+    },
+    {
+      "id": "broncos",
+      "name": "Broncos",
+      "short": "Broncos",
+      "city": "Denver",
+      "group": "Football",
+      "division": "AFC West",
+      "color": "#FB4F14",
+      "rival": "raiders"
+    },
+    {
+      "id": "patriots",
+      "name": "Patriots",
+      "short": "Patriots",
+      "city": "New England",
+      "group": "Football",
+      "division": "AFC East",
+      "color": "#002244",
+      "rival": "jets"
+    },
+    {
+      "id": "bills",
+      "name": "Bills",
+      "short": "Bills",
+      "city": "Buffalo",
+      "group": "Football",
+      "division": "AFC East",
+      "color": "#00338D",
+      "rival": "patriots"
+    },
+    {
+      "id": "dolphins",
+      "name": "Dolphins",
+      "short": "Dolphins",
+      "city": "Miami",
+      "group": "Football",
+      "division": "AFC East",
+      "color": "#008E97",
+      "rival": "jets"
+    },
+    {
+      "id": "jets",
+      "name": "Jets",
+      "short": "Jets",
+      "city": "New York",
+      "group": "Football",
+      "division": "AFC East",
+      "color": "#125740",
+      "rival": "patriots"
+    },
+    {
+      "id": "ravens",
+      "name": "Ravens",
+      "short": "Ravens",
+      "city": "Baltimore",
+      "group": "Football",
+      "division": "AFC North",
+      "color": "#241773",
+      "rival": "steelers"
+    },
+    {
+      "id": "steelers",
+      "name": "Steelers",
+      "short": "Steelers",
+      "city": "Pittsburgh",
+      "group": "Football",
+      "division": "AFC North",
+      "color": "#101820",
+      "rival": "ravens"
+    },
+    {
+      "id": "browns",
+      "name": "Browns",
+      "short": "Browns",
+      "city": "Cleveland",
+      "group": "Football",
+      "division": "AFC North",
+      "color": "#311D00",
+      "rival": "steelers"
+    },
+    {
+      "id": "bengals",
+      "name": "Bengals",
+      "short": "Bengals",
+      "city": "Cincinnati",
+      "group": "Football",
+      "division": "AFC North",
+      "color": "#FB4F14",
+      "rival": "steelers"
+    },
+    {
+      "id": "texans",
+      "name": "Texans",
+      "short": "Texans",
+      "city": "Houston",
+      "group": "Football",
+      "division": "AFC South",
+      "color": "#03202F",
+      "rival": "titans"
+    },
+    {
+      "id": "colts",
+      "name": "Colts",
+      "short": "Colts",
+      "city": "Indianapolis",
+      "group": "Football",
+      "division": "AFC South",
+      "color": "#002C5F",
+      "rival": "texans"
+    },
+    {
+      "id": "titans",
+      "name": "Titans",
+      "short": "Titans",
+      "city": "Tennessee",
+      "group": "Football",
+      "division": "AFC South",
+      "color": "#0C2340",
+      "rival": "texans"
+    },
+    {
+      "id": "jaguars",
+      "name": "Jaguars",
+      "short": "Jaguars",
+      "city": "Jacksonville",
+      "group": "Football",
+      "division": "AFC South",
+      "color": "#006778",
+      "rival": "titans"
     }
   ]
 }

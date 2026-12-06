@@ -1,0 +1,73 @@
+{
+  "id": "eagles",
+  "name": "Eagles",
+  "short": "Eagles",
+  "city": "Philadelphia",
+  "group": "Football",
+  "division": "NFC East",
+  "color": "#004C54",
+  "rival": "cowboys",
+  "more": "more-football",
+  "sections": [
+    {
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.philadelphiaeagles.com",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Bleeding Green Nation",
+          "url": "https://www.bleedinggreennation.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/eagles",
+          "url": "https://www.reddit.com/r/eagles/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles",
+          "note": "Scores, standings and stats"
+        },
+        {
+          "name": "NFL.com",
+          "url": "https://www.nfl.com/teams/philadelphia-eagles/",
+          "note": "Schedule and roster"
+        }
+      ]
+    },
+    {
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.ourlads.com/nfldepthcharts/depthchart/PHI",
+          "note": "Who's starting at every position"
+        },
+        {
+          "name": "Injuries",
+          "url": "https://www.espn.com/nfl/team/injuries/_/name/phi/philadelphia-eagles",
+          "note": "Who's out this week"
+        },
+        {
+          "name": "Pro Football Reference",
+          "url": "https://www.pro-football-reference.com/teams/phi/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Salary cap",
+          "url": "https://overthecap.com/salary-cap/philadelphia-eagles",
+          "note": "Cap space, dead money, contracts"
+        },
+        {
+          "name": "Spotrac",
+          "url": "https://www.spotrac.com/nfl/philadelphia-eagles/",
+          "note": "Who's paid what, and for how long"
+        }
+      ]
+    }
+  ]
+}

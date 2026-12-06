@@ -1,49 +1,173 @@
 {
   "id": "republican",
   "name": "Republican",
+  "short": "Republican",
+  "city": "",
   "group": "Politics",
+  "division": "",
   "color": "#C8102E",
   "rival": "democrat",
-  "links": [
+  "more": "more-politics",
+  "sections": [
     {
-      "name": "GOP.com",
-      "url": "https://gop.com"
+      "title": "The party",
+      "links": [
+        {
+          "name": "GOP.com",
+          "url": "https://gop.com",
+          "note": "The party itself"
+        },
+        {
+          "name": "NRCC",
+          "url": "https://www.nrcc.org",
+          "note": "House Republicans' campaign arm"
+        },
+        {
+          "name": "NRSC",
+          "url": "https://www.nrsc.org",
+          "note": "Senate Republicans' campaign arm"
+        }
+      ]
     },
     {
-      "name": "NRCC",
-      "url": "https://www.nrcc.org"
+      "title": "Read",
+      "links": [
+        {
+          "name": "City Journal",
+          "url": "https://www.city-journal.org",
+          "note": "Manhattan Institute's magazine on cities, crime and schools"
+        },
+        {
+          "name": "The Free Press",
+          "url": "https://www.thefp.com",
+          "note": "Bari Weiss's outlet: stories mainstream papers skip"
+        },
+        {
+          "name": "Washington Free Beacon",
+          "url": "https://freebeacon.com",
+          "note": "Investigative reporting and sharp satire"
+        },
+        {
+          "name": "The American Conservative",
+          "url": "https://www.theamericanconservative.com",
+          "note": "Traditionalist, skeptical of foreign wars"
+        },
+        {
+          "name": "The Dispatch",
+          "url": "https://thedispatch.com",
+          "note": "Fact-based conservative reporting and newsletters"
+        },
+        {
+          "name": "National Review",
+          "url": "https://www.nationalreview.com",
+          "note": "The flagship conservative magazine since 1955"
+        },
+        {
+          "name": "The Federalist",
+          "url": "https://thefederalist.com",
+          "note": "Combative conservative commentary"
+        },
+        {
+          "name": "American Greatness",
+          "url": "https://amgreatness.com",
+          "note": "The intellectual case for America First"
+        },
+        {
+          "name": "Claremont Review of Books",
+          "url": "https://claremontreviewofbooks.com",
+          "note": "Serious conservative essays and book reviews"
+        },
+        {
+          "name": "Reason",
+          "url": "https://reason.com",
+          "note": "Libertarian: free minds and free markets"
+        },
+        {
+          "name": "The Spectator World",
+          "url": "https://thespectator.com",
+          "note": "Witty, contrarian, British-born"
+        },
+        {
+          "name": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com",
+          "note": "Conservative political news from D.C."
+        },
+        {
+          "name": "Townhall",
+          "url": "https://townhall.com",
+          "note": "Columns from conservative writers, daily"
+        },
+        {
+          "name": "The Daily Signal",
+          "url": "https://www.dailysignal.com",
+          "note": "Heritage Foundation's news site"
+        },
+        {
+          "name": "Compact",
+          "url": "https://www.compactmag.com",
+          "note": "Populist: right on culture, left on economics"
+        },
+        {
+          "name": "First Things",
+          "url": "https://www.firstthings.com",
+          "note": "Religion and public life"
+        },
+        {
+          "name": "Law & Liberty",
+          "url": "https://lawliberty.org",
+          "note": "The Constitution and classical liberalism"
+        }
+      ]
     },
     {
-      "name": "NRSC",
-      "url": "https://www.nrsc.org"
+      "title": "Quick hits",
+      "links": [
+        {
+          "name": "Instapundit",
+          "url": "https://instapundit.com",
+          "note": "One-line links all day, since 2001"
+        },
+        {
+          "name": "Hot Air",
+          "url": "https://hotair.com",
+          "note": "Fast conservative takes on the day's news"
+        },
+        {
+          "name": "Twitchy",
+          "url": "https://twitchy.com",
+          "note": "What conservatives are saying on social media"
+        },
+        {
+          "name": "RealClearPolitics",
+          "url": "https://www.realclearpolitics.com",
+          "note": "The day's best opinion pieces plus polling averages"
+        }
+      ]
     },
     {
-      "name": "City Journal",
-      "url": "https://www.city-journal.org"
-    },
-    {
-      "name": "The Free Press",
-      "url": "https://www.thefp.com"
-    },
-    {
-      "name": "Washington Free Beacon",
-      "url": "https://freebeacon.com"
-    },
-    {
-      "name": "RealClearPolitics",
-      "url": "https://www.realclearpolitics.com"
-    },
-    {
-      "name": "Ballotpedia",
-      "url": "https://ballotpedia.org"
-    },
-    {
-      "name": "GovTrack",
-      "url": "https://www.govtrack.us"
-    },
-    {
-      "name": "OpenSecrets",
-      "url": "https://www.opensecrets.org"
+      "title": "Think tanks",
+      "links": [
+        {
+          "name": "Heritage Foundation",
+          "url": "https://www.heritage.org",
+          "note": "Policy research and the playbook for Republican administrations"
+        },
+        {
+          "name": "Cato Institute",
+          "url": "https://www.cato.org",
+          "note": "Libertarian policy research"
+        },
+        {
+          "name": "American Enterprise Institute",
+          "url": "https://www.aei.org",
+          "note": "Economics and foreign-policy research"
+        },
+        {
+          "name": "Manhattan Institute",
+          "url": "https://manhattan.institute",
+          "note": "Crime, cities and education research"
+        }
+      ]
     }
   ]
 }

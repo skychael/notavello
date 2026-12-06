@@ -1,41 +1,108 @@
 {
   "id": "dodgers",
   "name": "Dodgers",
+  "short": "Dodgers",
+  "city": "Los Angeles",
   "group": "Baseball",
+  "division": "NL West",
   "color": "#005A9C",
   "rival": "giants",
-  "links": [
+  "more": "more-baseball",
+  "sections": [
     {
-      "name": "Schedule",
-      "url": "https://www.mlb.com/dodgers/schedule"
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.mlb.com/dodgers",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Schedule",
+          "url": "https://www.mlb.com/dodgers/schedule",
+          "note": "Every game, with TV and radio"
+        },
+        {
+          "name": "True Blue LA",
+          "url": "https://www.truebluela.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/Dodgers",
+          "url": "https://www.reddit.com/r/Dodgers/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/mlb/team/_/name/lad/los-angeles-dodgers",
+          "note": "Scores, standings and stats"
+        }
+      ]
     },
     {
-      "name": "Baseball Savant",
-      "url": "https://baseballsavant.mlb.com/team/119"
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.fangraphs.com/roster-resource/depth-charts/dodgers",
+          "note": "Who's starting, who's hurt, who's next"
+        },
+        {
+          "name": "FanGraphs",
+          "url": "https://www.fangraphs.com/teams/dodgers",
+          "note": "Advanced stats for every player"
+        },
+        {
+          "name": "Baseball Savant",
+          "url": "https://baseballsavant.mlb.com/team/119",
+          "note": "Statcast: exit velocity, spin, sprint speed"
+        },
+        {
+          "name": "Baseball-Reference",
+          "url": "https://www.baseball-reference.com/teams/LAD/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Payroll",
+          "url": "https://www.spotrac.com/mlb/los-angeles-dodgers/",
+          "note": "Who's paid what, and for how long"
+        },
+        {
+          "name": "Trade rumors",
+          "url": "https://www.mlbtraderumors.com/los-angeles-dodgers",
+          "note": "Every rumor, signing and trade"
+        },
+        {
+          "name": "Top prospects",
+          "url": "https://www.mlb.com/prospects/dodgers",
+          "note": "The farm system's top 30"
+        }
+      ]
     },
     {
-      "name": "True Blue LA",
-      "url": "https://www.truebluela.com"
+      "title": "The ballpark",
+      "links": [
+        {
+          "name": "Ballpark guide",
+          "url": "https://www.mlb.com/dodgers/ballpark",
+          "note": "Getting there, food, bag rules"
+        },
+        {
+          "name": "Team history",
+          "url": "https://www.mlb.com/dodgers/history",
+          "note": "Retired numbers, records, the old days"
+        }
+      ]
     },
     {
-      "name": "r/Dodgers",
-      "url": "https://www.reddit.com/r/Dodgers/"
-    },
-    {
-      "name": "FanGraphs",
-      "url": "https://www.fangraphs.com/teams/dodgers"
-    },
-    {
-      "name": "OKC Comets",
-      "url": "https://www.milb.com/oklahoma-city"
-    },
-    {
-      "name": "Prospects",
-      "url": "https://www.mlb.com/prospects/dodgers"
-    },
-    {
-      "name": "Ump Scorecards",
-      "url": "https://umpscorecards.com"
+      "title": "Local",
+      "links": [
+        {
+          "name": "Oklahoma City Comets",
+          "url": "https://www.milb.com/oklahoma-city",
+          "note": "Triple-A: who's coming up next"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,98 @@
+{
+  "id": "mariners",
+  "name": "Mariners",
+  "short": "Mariners",
+  "city": "Seattle",
+  "group": "Baseball",
+  "division": "AL West",
+  "color": "#005C5C",
+  "rival": "astros",
+  "more": "more-baseball",
+  "sections": [
+    {
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.mlb.com/mariners",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Schedule",
+          "url": "https://www.mlb.com/mariners/schedule",
+          "note": "Every game, with TV and radio"
+        },
+        {
+          "name": "Lookout Landing",
+          "url": "https://www.lookoutlanding.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/Mariners",
+          "url": "https://www.reddit.com/r/Mariners/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/mlb/team/_/name/sea/seattle-mariners",
+          "note": "Scores, standings and stats"
+        }
+      ]
+    },
+    {
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.fangraphs.com/roster-resource/depth-charts/mariners",
+          "note": "Who's starting, who's hurt, who's next"
+        },
+        {
+          "name": "FanGraphs",
+          "url": "https://www.fangraphs.com/teams/mariners",
+          "note": "Advanced stats for every player"
+        },
+        {
+          "name": "Baseball Savant",
+          "url": "https://baseballsavant.mlb.com/team/136",
+          "note": "Statcast: exit velocity, spin, sprint speed"
+        },
+        {
+          "name": "Baseball-Reference",
+          "url": "https://www.baseball-reference.com/teams/SEA/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Payroll",
+          "url": "https://www.spotrac.com/mlb/seattle-mariners/",
+          "note": "Who's paid what, and for how long"
+        },
+        {
+          "name": "Trade rumors",
+          "url": "https://www.mlbtraderumors.com/seattle-mariners",
+          "note": "Every rumor, signing and trade"
+        },
+        {
+          "name": "Top prospects",
+          "url": "https://www.mlb.com/prospects/mariners",
+          "note": "The farm system's top 30"
+        }
+      ]
+    },
+    {
+      "title": "The ballpark",
+      "links": [
+        {
+          "name": "Ballpark guide",
+          "url": "https://www.mlb.com/mariners/ballpark",
+          "note": "Getting there, food, bag rules"
+        },
+        {
+          "name": "Team history",
+          "url": "https://www.mlb.com/mariners/history",
+          "note": "Retired numbers, records, the old days"
+        }
+      ]
+    }
+  ]
+}

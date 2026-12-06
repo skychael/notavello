@@ -2,30 +2,69 @@
 .brand { font-size: 1.15rem; }
 .change-button { min-height: 40px; padding: 0 14px; border: 1px solid var(--border); border-radius: 999px; color: var(--accent-text); background: var(--surface); cursor: pointer; font-size: .78rem; font-weight: 800; }
 .welcome { padding-bottom: 14px; }
-.tribe-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 12px; }
-.tribe-tabs a { flex: 0 0 auto; min-height: 40px; padding: 0 14px; border: 1px solid var(--border); border-radius: 999px; display: inline-flex; align-items: center; background: var(--surface); font-size: .82rem; font-weight: 800; text-decoration: none; }
-.tribe-tabs a span { width: 10px; height: 10px; margin-right: 8px; border-radius: 50%; }
-.tribe-card { margin-bottom: 12px; border-top: 6px solid var(--tribe); scroll-margin-top: 12px; }
+
+/* Tribe switcher: one chip per pick; the pressed one fills with its colour. */
+.tribe-tabs { margin: 0 -12px; padding: 2px 12px 12px; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+.tribe-tabs::-webkit-scrollbar { display: none; }
+.tribe-tab { min-height: 42px; padding: 0 14px; border: 1px solid var(--border); border-radius: 999px; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; color: var(--text); background: var(--surface); cursor: pointer; font-size: .84rem; font-weight: 800; }
+.tribe-tab .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--tribe); }
+.tribe-tab[aria-pressed="true"] { border-color: var(--tribe); color: #fff; background: var(--tribe); }
+.tribe-tab[aria-pressed="true"] .dot { background: #fff; }
+
+.tribe-card { margin-bottom: 12px; border-top: 6px solid var(--tribe); }
 .tribe-card.is-peek { border-style: dashed; border-top-style: solid; }
 .flip-link { min-height: 44px; margin: -10px -4px 0 0; padding: 0; border: 0; display: inline-flex; align-items: center; flex: 0 0 auto; color: var(--accent-text); background: none; cursor: pointer; font-size: .76rem; font-weight: 800; }
+.link-section { margin: 16px 0 2px; color: var(--muted); font-size: .66rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+.card-heading + .link-section { margin-top: 0; }
 .tribe-links { margin: 0; padding: 0; list-style: none; }
 .tribe-links li + li { border-top: 1px solid var(--border); }
-.tribe-links a { min-height: 48px; padding: 10px 0; display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.tribe-links .mark { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; flex: 0 0 auto; color: #fff; background: var(--tribe); font-size: .8rem; font-weight: 850; }
+.tribe-links a { min-height: 52px; padding: 8px 0; display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.tribe-links .mark { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; flex: 0 0 auto; color: #fff; background: var(--tribe, var(--accent)); font-size: .8rem; font-weight: 850; }
 .tribe-links strong { display: block; font-size: .9rem; line-height: 1.3; }
-.tribe-links small { display: block; color: var(--muted); font-size: .7rem; }
-.picker-group { margin: 14px 0 8px; color: var(--muted); font-size: .7rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
-.picker-pair { display: grid; grid-template-columns: minmax(0,1fr) 26px minmax(0,1fr); gap: 8px; align-items: center; margin-bottom: 10px; }
-.picker-pair .vs { color: var(--muted); font-size: .7rem; text-align: center; }
-.pick { position: relative; min-height: 52px; border: 0; border-radius: 13px; color: #fff; cursor: pointer; font-size: .92rem; font-weight: 800; opacity: .55; }
-.pick[aria-pressed="true"] { opacity: 1; outline: 3px solid var(--text); outline-offset: 2px; }
-.pick[aria-pressed="true"]::after { content: "✓"; position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; color: var(--background); background: var(--text); font-size: .75rem; }
-/* While picking, the picker is the whole page and Done stays pinned to the bottom. */
+.tribe-links small { display: block; color: var(--muted); font-size: .7rem; line-height: 1.35; }
+
+/* The league-wide links, folded away under the team's own. */
+.more-card { margin-bottom: 12px; padding-block: 0; }
+.more-card summary { min-height: 56px; display: flex; align-items: center; gap: 10px; cursor: pointer; list-style: none; font-weight: 850; }
+.more-card summary::-webkit-details-marker { display: none; }
+.more-card summary::after { content: "+"; margin-left: auto; color: var(--accent-text); font-size: 1.3rem; font-weight: 600; }
+.more-card[open] summary::after { content: "–"; }
+.more-card summary small { color: var(--muted); font-size: .72rem; font-weight: 700; }
+.more-card[open] { padding-bottom: 12px; }
+.more-card .mark { background: var(--muted); }
+
+/* Picker: the whole page while picking; Done stays pinned to the bottom. */
 body.is-picking .welcome, body.is-picking [data-tabs], body.is-picking [data-tribes], body.is-picking .change-button, body.is-picking footer { display: none !important; }
-body.is-picking .picker { margin-top: 12px; padding-bottom: 96px; }
+.picker { padding: 12px 0 104px; }
+.picker h1 { margin: 0 0 14px; color: var(--text); font-size: 1.6rem; letter-spacing: -.03em; text-transform: none; }
+.picker-search { min-height: 54px; margin-bottom: 12px; }
+.picker-search:focus-within { border-color: var(--accent); }
+.picker-search input { min-width: 0; min-height: 42px; padding: 0; border: 0; outline: 0; flex: 1; color: var(--text); background: transparent; font: inherit; font-size: 1rem; }
+.picker-search input::placeholder { color: var(--muted); opacity: 1; }
+.segs { margin-bottom: 4px; padding: 4px; border-radius: 14px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; background: var(--surface-soft); }
+.seg { min-height: 42px; border: 0; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; color: var(--muted); background: transparent; cursor: pointer; font-size: .86rem; font-weight: 800; }
+.seg[aria-pressed="true"] { color: var(--text); background: var(--surface); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.seg-count { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; display: inline-grid; place-items: center; color: var(--button-text); background: var(--accent); font-size: .68rem; }
+.picker-group { margin: 18px 0 8px; color: var(--muted); font-size: .7rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
+.pick-grid { margin-top: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.picker-group + .pick-grid { margin-top: 0; }
+.pick { position: relative; min-height: 58px; padding: 8px 12px 8px 16px; border: 1px solid var(--border); border-radius: 14px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; overflow: hidden; color: var(--text); background: var(--surface); cursor: pointer; text-align: left; }
+.pick::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 6px; background: var(--tribe); }
+.pick-name { font-size: .95rem; font-weight: 850; line-height: 1.15; }
+.pick-city { color: var(--muted); font-size: .72rem; }
+.pick[aria-pressed="true"] { border-color: var(--tribe); color: #fff; background: var(--tribe); }
+.pick[aria-pressed="true"] .pick-city { color: rgba(255,255,255,.85); }
+.pick[aria-pressed="true"]::after { content: "✓"; position: absolute; top: 8px; right: 10px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; color: var(--tribe); background: #fff; font-size: .75rem; font-weight: 900; }
 .picker-bar { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 10; max-width: 936px; margin-inline: auto; padding: 8px 8px 8px 12px; border-radius: 18px; display: flex; align-items: center; gap: 10px; color: var(--background); background: var(--text); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
 .picker-bar .text-button { color: var(--background); opacity: .8; }
 .picker-names { min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .85rem; }
 .done-button { min-height: 48px; padding: 0 20px; border: 0; border-radius: 13px; flex: 0 0 auto; color: var(--button-text); background: var(--accent); cursor: pointer; font-weight: 800; }
 .done-button:disabled { opacity: .5; cursor: default; }
-@media (min-width: 680px) { .tribe-links { columns: 2; column-gap: 24px; } .tribe-links li { break-inside: avoid; } .tribe-links li + li { border-top: 0; } }
+
+@media (min-width: 560px) { .pick-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 680px) {
+  .tribe-links { columns: 2; column-gap: 24px; }
+  .tribe-links li { break-inside: avoid; }
+  .tribe-links li + li { border-top: 0; }
+  .pick-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

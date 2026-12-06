@@ -1,37 +1,83 @@
 {
   "id": "rams",
   "name": "Rams",
+  "short": "Rams",
+  "city": "Los Angeles",
   "group": "Football",
+  "division": "NFC West",
   "color": "#003594",
   "rival": "49ers",
-  "links": [
+  "more": "more-football",
+  "sections": [
     {
-      "name": "TheRams.com",
-      "url": "https://www.therams.com"
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.therams.com",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Turf Show Times",
+          "url": "https://www.turfshowtimes.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/LosAngelesRams",
+          "url": "https://www.reddit.com/r/LosAngelesRams/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams",
+          "note": "Scores, standings and stats"
+        },
+        {
+          "name": "NFL.com",
+          "url": "https://www.nfl.com/teams/los-angeles-rams/",
+          "note": "Schedule and roster"
+        }
+      ]
     },
     {
-      "name": "Turf Show Times",
-      "url": "https://www.turfshowtimes.com"
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.ourlads.com/nfldepthcharts/depthchart/LAR",
+          "note": "Who's starting at every position"
+        },
+        {
+          "name": "Injuries",
+          "url": "https://www.espn.com/nfl/team/injuries/_/name/lar/los-angeles-rams",
+          "note": "Who's out this week"
+        },
+        {
+          "name": "Pro Football Reference",
+          "url": "https://www.pro-football-reference.com/teams/ram/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Salary cap",
+          "url": "https://overthecap.com/salary-cap/los-angeles-rams",
+          "note": "Cap space, dead money, contracts"
+        },
+        {
+          "name": "Spotrac",
+          "url": "https://www.spotrac.com/nfl/los-angeles-rams/",
+          "note": "Who's paid what, and for how long"
+        }
+      ]
     },
     {
-      "name": "r/LosAngelesRams",
-      "url": "https://www.reddit.com/r/LosAngelesRams/"
-    },
-    {
-      "name": "Pro Football Reference",
-      "url": "https://www.pro-football-reference.com/teams/ram/"
-    },
-    {
-      "name": "Over The Cap",
-      "url": "https://overthecap.com/salary-cap/los-angeles-rams"
-    },
-    {
-      "name": "Next Gen Stats",
-      "url": "https://nextgenstats.nfl.com"
-    },
-    {
-      "name": "SoFi Stadium",
-      "url": "https://www.sofistadium.com"
+      "title": "Local",
+      "links": [
+        {
+          "name": "SoFi Stadium",
+          "url": "https://www.sofistadium.com",
+          "note": "Getting to the game"
+        }
+      ]
     }
   ]
 }

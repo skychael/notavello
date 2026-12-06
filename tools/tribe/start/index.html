@@ -33,8 +33,15 @@
     <nav class="tribe-tabs" aria-label="Your tribes" data-tabs hidden></nav>
     <div data-tribes></div>
 
-    <section class="card picker" aria-labelledby="picker-title" data-picker hidden>
-      <div class="card-heading"><div><p class="eyebrow">As many as you like</p><h2 id="picker-title">Pick your tribe</h2></div></div>
+    <section class="picker" aria-labelledby="picker-title" data-picker hidden>
+      <p class="eyebrow">Teams and a party · as many as you like</p>
+      <h1 id="picker-title">Pick your tribes</h1>
+      <div class="search-row picker-search">
+        <span aria-hidden="true">⌕</span>
+        <label class="visually-hidden" for="tribe-search">Find a team or party</label>
+        <input id="tribe-search" type="search" autocomplete="off" enterkeyhint="search" placeholder="Find your team, e.g. Giants or Chicago" data-picker-search>
+      </div>
+      <div class="segs" role="group" aria-label="Show" data-picker-groups></div>
       <div data-picker-list></div>
       <div class="picker-bar">
         <button type="button" class="text-button" data-picker-cancel>Cancel</button>

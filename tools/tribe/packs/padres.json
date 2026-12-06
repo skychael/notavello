@@ -1,0 +1,98 @@
+{
+  "id": "padres",
+  "name": "Padres",
+  "short": "Padres",
+  "city": "San Diego",
+  "group": "Baseball",
+  "division": "NL West",
+  "color": "#2F241D",
+  "rival": "dodgers",
+  "more": "more-baseball",
+  "sections": [
+    {
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.mlb.com/padres",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Schedule",
+          "url": "https://www.mlb.com/padres/schedule",
+          "note": "Every game, with TV and radio"
+        },
+        {
+          "name": "Gaslamp Ball",
+          "url": "https://www.gaslampball.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/Padres",
+          "url": "https://www.reddit.com/r/Padres/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/mlb/team/_/name/sd/san-diego-padres",
+          "note": "Scores, standings and stats"
+        }
+      ]
+    },
+    {
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.fangraphs.com/roster-resource/depth-charts/padres",
+          "note": "Who's starting, who's hurt, who's next"
+        },
+        {
+          "name": "FanGraphs",
+          "url": "https://www.fangraphs.com/teams/padres",
+          "note": "Advanced stats for every player"
+        },
+        {
+          "name": "Baseball Savant",
+          "url": "https://baseballsavant.mlb.com/team/135",
+          "note": "Statcast: exit velocity, spin, sprint speed"
+        },
+        {
+          "name": "Baseball-Reference",
+          "url": "https://www.baseball-reference.com/teams/SDP/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Payroll",
+          "url": "https://www.spotrac.com/mlb/san-diego-padres/",
+          "note": "Who's paid what, and for how long"
+        },
+        {
+          "name": "Trade rumors",
+          "url": "https://www.mlbtraderumors.com/san-diego-padres",
+          "note": "Every rumor, signing and trade"
+        },
+        {
+          "name": "Top prospects",
+          "url": "https://www.mlb.com/prospects/padres",
+          "note": "The farm system's top 30"
+        }
+      ]
+    },
+    {
+      "title": "The ballpark",
+      "links": [
+        {
+          "name": "Ballpark guide",
+          "url": "https://www.mlb.com/padres/ballpark",
+          "note": "Getting there, food, bag rules"
+        },
+        {
+          "name": "Team history",
+          "url": "https://www.mlb.com/padres/history",
+          "note": "Retired numbers, records, the old days"
+        }
+      ]
+    }
+  ]
+}

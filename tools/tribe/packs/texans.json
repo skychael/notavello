@@ -1,0 +1,73 @@
+{
+  "id": "texans",
+  "name": "Texans",
+  "short": "Texans",
+  "city": "Houston",
+  "group": "Football",
+  "division": "AFC South",
+  "color": "#03202F",
+  "rival": "titans",
+  "more": "more-football",
+  "sections": [
+    {
+      "title": "Follow",
+      "links": [
+        {
+          "name": "Official site",
+          "url": "https://www.houstontexans.com",
+          "note": "News, video and tickets"
+        },
+        {
+          "name": "Battle Red Blog",
+          "url": "https://www.battleredblog.com",
+          "note": "Fan blog: game threads and long reads"
+        },
+        {
+          "name": "r/Texans",
+          "url": "https://www.reddit.com/r/Texans/",
+          "note": "Fans arguing in real time"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/team/_/name/hou/houston-texans",
+          "note": "Scores, standings and stats"
+        },
+        {
+          "name": "NFL.com",
+          "url": "https://www.nfl.com/teams/houston-texans/",
+          "note": "Schedule and roster"
+        }
+      ]
+    },
+    {
+      "title": "Dig in",
+      "links": [
+        {
+          "name": "Depth chart",
+          "url": "https://www.ourlads.com/nfldepthcharts/depthchart/HOU",
+          "note": "Who's starting at every position"
+        },
+        {
+          "name": "Injuries",
+          "url": "https://www.espn.com/nfl/team/injuries/_/name/hou/houston-texans",
+          "note": "Who's out this week"
+        },
+        {
+          "name": "Pro Football Reference",
+          "url": "https://www.pro-football-reference.com/teams/htx/",
+          "note": "Every season in team history"
+        },
+        {
+          "name": "Salary cap",
+          "url": "https://overthecap.com/salary-cap/houston-texans",
+          "note": "Cap space, dead money, contracts"
+        },
+        {
+          "name": "Spotrac",
+          "url": "https://www.spotrac.com/nfl/houston-texans/",
+          "note": "Who's paid what, and for how long"
+        }
+      ]
+    }
+  ]
+}
