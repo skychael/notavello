@@ -8,7 +8,7 @@
 .tribe-tabs::-webkit-scrollbar { display: none; }
 .tribe-tab { min-height: 42px; padding: 0 14px; border: 1px solid var(--border); border-radius: 999px; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; color: var(--text); background: var(--surface); cursor: pointer; font-size: .84rem; font-weight: 800; }
 .tribe-tab .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--tribe); }
-.tribe-tab[aria-pressed="true"] { border-color: var(--tribe); color: #fff; background: var(--tribe); }
+.tribe-tab[aria-pressed="true"] { border-color: var(--text); color: #fff; background: var(--tribe); box-shadow: 0 0 0 1px var(--text); }
 .tribe-tab[aria-pressed="true"] .dot { background: #fff; }
 
 .tribe-card { margin-bottom: 12px; border-top: 6px solid var(--tribe); }
@@ -52,7 +52,8 @@ body.is-picking .welcome, body.is-picking [data-tabs], body.is-picking [data-tri
 .pick::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 6px; background: var(--tribe); }
 .pick-name { font-size: .95rem; font-weight: 850; line-height: 1.15; }
 .pick-city { color: var(--muted); font-size: .72rem; }
-.pick[aria-pressed="true"] { border-color: var(--tribe); color: #fff; background: var(--tribe); }
+/* Navy and black teams vanish on the dark background, so a picked team also gets a bright ring. */
+.pick[aria-pressed="true"] { border-color: var(--tribe); color: #fff; background: var(--tribe); outline: 3px solid var(--text); outline-offset: 2px; }
 .pick[aria-pressed="true"] .pick-city { color: rgba(255,255,255,.85); }
 .pick[aria-pressed="true"]::after { content: "✓"; position: absolute; top: 8px; right: 10px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; color: var(--tribe); background: #fff; font-size: .75rem; font-weight: 900; }
 .picker-bar { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 10; max-width: 936px; margin-inline: auto; padding: 8px 8px 8px 12px; border-radius: 18px; display: flex; align-items: center; gap: 10px; color: var(--background); background: var(--text); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
