@@ -1,37 +1,37 @@
 {
   "schema_version": "1.0",
-  "date_key": "12-06",
-  "display_date": "December 6",
-  "generated_at": "2026-12-06T17:10:49.717Z",
+  "date_key": "12-07",
+  "display_date": "December 7",
+  "generated_at": "2026-12-07T21:54:53.148Z",
   "source": "Wikimedia On This Day",
   "selection_method": "deterministic_fallback",
   "items": [
     {
-      "candidate_id": "event-163366d775e066d69595c217",
+      "candidate_id": "event-0c99bf761b3486975bf618d2",
       "type": "event",
-      "year": 1957,
-      "text": "Project Vanguard: A launchpad explosion of Vanguard TV3 thwarts the first United States attempt to launch a satellite into Earth orbit.",
-      "article_title": "Project Vanguard",
-      "url": "https://en.wikipedia.org/wiki/Project_Vanguard",
+      "year": 1995,
+      "text": "The Galileo spacecraft arrives at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
+      "article_title": "Galileo (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)",
+      "category": "Science and technology"
+    },
+    {
+      "candidate_id": "event-ce354b990a3e919c7609f585",
+      "type": "event",
+      "year": 2015,
+      "text": "The JAXA probe Akatsuki successfully enters orbit around Venus five years after the first attempt.",
+      "article_title": "JAXA",
+      "url": "https://en.wikipedia.org/wiki/JAXA",
       "category": "World history"
     },
     {
-      "candidate_id": "event-d939ce32b2aefde6fdb59e4c",
+      "candidate_id": "event-5bba0a36276b09d978200c0d",
       "type": "event",
-      "year": 1921,
-      "text": "The Anglo-Irish Treaty is signed in London by British and Irish representatives.",
-      "article_title": "Anglo-Irish Treaty",
-      "url": "https://en.wikipedia.org/wiki/Anglo-Irish_Treaty",
-      "category": "Politics and society"
-    },
-    {
-      "candidate_id": "event-3b5ede111eac0f7944c05726",
-      "type": "event",
-      "year": 2005,
-      "text": "An Iranian Air Force C-130 military transport aircraft crashes into a ten-floor apartment building in a residential area of Tehran, killing all 94 on board and 12 more on the ground.",
-      "article_title": "Islamic Republic of Iran Air Force",
-      "url": "https://en.wikipedia.org/wiki/Islamic_Republic_of_Iran_Air_Force",
-      "category": "World history"
+      "year": 1988,
+      "text": "The 6.8 Ms Armenian earthquake shakes the northern part of the country with a maximum MSK intensity of X (Devastating), killing 25,000–50,000 and injuring 31,000–130,000.",
+      "article_title": "1988 Armenian earthquake",
+      "url": "https://en.wikipedia.org/wiki/1988_Armenian_earthquake",
+      "category": "Disasters and exploration"
     }
   ]
 }
