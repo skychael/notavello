@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T09:19:55.141Z",
+  "generatedAt": "2026-12-07T10:23:19.068Z",
   "totals": {
-    "pages": 418,
-    "indexable": 413,
-    "articles": 338,
-    "sitemap": 413,
+    "pages": 420,
+    "indexable": 415,
+    "articles": 340,
+    "sitemap": 415,
     "errors": 0,
-    "warnings": 459
+    "warnings": 461
   },
   "errors": [],
   "warnings": [
@@ -1557,6 +1557,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/openai-anthropic-ai-cryptography-warning/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/opentoys-local-voice-ai-toys-robots/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2206,6 +2211,11 @@
       "detail": "title/description lacks a clear AI, software, or computing connection"
     },
     {
+      "type": "template-pattern",
+      "page": "/pages/blog/why-every-family-needs-a-code-word-for-phone-calls-in-the-age-of-cloned/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
       "type": "topic-review",
       "page": "/pages/blog/why-everything-turns-into-two-sides/",
       "detail": "title/description lacks a clear AI, software, or computing connection"
@@ -2315,7 +2325,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2339,7 +2349,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2447,7 +2457,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2459,9 +2469,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
-      "lastmod": "2026-12-05",
-      "bodyWords": 723
+      "incomingLinks": 420,
+      "lastmod": "2026-12-06",
+      "bodyWords": 730
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2471,7 +2481,7 @@
       "canonical": "https://notavello.com/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 3,
+      "incomingLinks": 4,
       "lastmod": "2026-10-20",
       "bodyWords": 1090
     },
@@ -2867,9 +2877,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 277,
-      "lastmod": "2026-12-05",
-      "bodyWords": 4189
+      "incomingLinks": 279,
+      "lastmod": "2026-12-06",
+      "bodyWords": 4224
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -5176,6 +5186,18 @@
       "bodyWords": 1563
     },
     {
+      "route": "/pages/blog/openai-anthropic-ai-cryptography-warning/",
+      "file": "pages/blog/openai-anthropic-ai-cryptography-warning/index.html",
+      "title": "OpenAI And Anthropic Say AI Found Cryptography Weaknesses As U.S. Agencies Urge Upgrades — The Export | Notavello",
+      "description": "OpenAI, Anthropic, NSA and CISA say AI changed the encryption risk clock. Not panic, but not business as usual.",
+      "canonical": "https://notavello.com/pages/blog/openai-anthropic-ai-cryptography-warning/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-07",
+      "bodyWords": 1482
+    },
+    {
       "route": "/pages/blog/openai-anthropic-ipo-expected-outcome/",
       "file": "pages/blog/openai-anthropic-ipo-expected-outcome/index.html",
       "title": "What To Expect From The OpenAI And Anthropic IPOs — The Export | Notavello",
@@ -5220,8 +5242,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 668
+      "lastmod": "2026-12-06",
+      "bodyWords": 672
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5232,8 +5254,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 671
+      "lastmod": "2026-12-06",
+      "bodyWords": 666
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5244,8 +5266,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 687
+      "lastmod": "2026-12-06",
+      "bodyWords": 686
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5256,8 +5278,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 664
+      "lastmod": "2026-12-06",
+      "bodyWords": 666
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5268,8 +5290,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 646
+      "lastmod": "2026-12-06",
+      "bodyWords": 645
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5280,7 +5302,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-06",
       "bodyWords": 696
     },
     {
@@ -5292,8 +5314,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 714
+      "lastmod": "2026-12-06",
+      "bodyWords": 710
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5304,8 +5326,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 832
+      "lastmod": "2026-12-06",
+      "bodyWords": 809
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5316,8 +5338,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 826
+      "lastmod": "2026-12-06",
+      "bodyWords": 837
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5328,8 +5350,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-05",
-      "bodyWords": 700
+      "lastmod": "2026-12-06",
+      "bodyWords": 789
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5340,8 +5362,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 745
+      "lastmod": "2026-12-06",
+      "bodyWords": 750
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5352,8 +5374,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 727
+      "lastmod": "2026-12-06",
+      "bodyWords": 737
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5364,8 +5386,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 665
+      "lastmod": "2026-12-06",
+      "bodyWords": 661
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5376,8 +5398,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 636
+      "lastmod": "2026-12-06",
+      "bodyWords": 641
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5388,8 +5410,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 687
+      "lastmod": "2026-12-06",
+      "bodyWords": 692
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5400,8 +5422,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 639
+      "lastmod": "2026-12-06",
+      "bodyWords": 628
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5412,8 +5434,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 667
+      "lastmod": "2026-12-06",
+      "bodyWords": 671
     },
     {
       "route": "/pages/blog/page-9/",
@@ -5424,8 +5446,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-05",
-      "bodyWords": 640
+      "lastmod": "2026-12-06",
+      "bodyWords": 637
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -6532,6 +6554,18 @@
       "bodyWords": 595
     },
     {
+      "route": "/pages/blog/why-every-family-needs-a-code-word-for-phone-calls-in-the-age-of-cloned/",
+      "file": "pages/blog/why-every-family-needs-a-code-word-for-phone-calls-in-the-age-of-cloned/index.html",
+      "title": "Why every family needs a code word for phone calls in the age of cloned voices — The Export | Notavello",
+      "description": "AI voice cloning from short clips makes phone scams more convincing. A shared family code word offers a simple way to verify callers and protect relatives.",
+      "canonical": "https://notavello.com/pages/blog/why-every-family-needs-a-code-word-for-phone-calls-in-the-age-of-cloned/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-06",
+      "bodyWords": 809
+    },
+    {
       "route": "/pages/blog/why-everything-turns-into-two-sides/",
       "file": "pages/blog/why-everything-turns-into-two-sides/index.html",
       "title": "Why Everything Turns Into Two Sides, Even When It Isn’t — The Export | Notavello",
@@ -6755,7 +6789,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -6767,7 +6801,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -6779,7 +6813,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -6791,7 +6825,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -6803,7 +6837,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -6816,8 +6850,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-06",
-      "bodyWords": 843
+      "lastmod": "2026-12-07",
+      "bodyWords": 849
     },
     {
       "route": "/pages/sample",
@@ -6839,7 +6873,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -6851,7 +6885,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -6875,7 +6909,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7128,7 +7162,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-06",
       "bodyWords": 124
     },
     {
@@ -7164,7 +7198,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-11-13",
+      "lastmod": "2026-12-06",
       "bodyWords": 160
     },
     {
@@ -7319,7 +7353,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 418,
+      "incomingLinks": 420,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
