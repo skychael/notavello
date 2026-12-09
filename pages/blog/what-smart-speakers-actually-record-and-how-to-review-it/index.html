@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>What Smart Speakers Actually Record and How to Review It — The Export | Notavello</title>
+<meta name="description" content="Smart speakers listen for wake words before recording. Learn how Alexa and Google Assistant handle voice data, review history, and adjust deletion settings."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://notavello.com/pages/blog/what-smart-speakers-actually-record-and-how-to-review-it/"/>
+<meta property="og:type" content="article"/>
+<meta property="article:published_time" content="2026-12-08T21:28:27.322Z"/>
+<meta property="article:modified_time" content="2026-12-08T21:28:27.322Z"/>
+<meta name="notavello:published_at" content="2026-12-08T21:28:27.322Z"/>
+<meta name="syndication-origin-site" content="toysforbots"/>
+<meta name="syndication-origin-id" content="toysforbots:what-smart-speakers-actually-record-and-how-to-review-it"/>
+<meta name="syndication-origin-slug" content="what-smart-speakers-actually-record-and-how-to-review-it"/>
+<meta name="syndication-origin-url" content="https://toysforbots.com/blog/what-smart-speakers-actually-record-and-how-to-review-it/"/>
+<meta name="syndication-source-format" content="toysforbots-syndication-v1"/>
+<meta property="og:url" content="https://notavello.com/pages/blog/what-smart-speakers-actually-record-and-how-to-review-it/"/>
+<meta property="og:title" content="What Smart Speakers Actually Record and How to Review It"/>
+<meta property="og:description" content="Smart speakers listen for wake words before recording. Learn how Alexa and Google Assistant handle voice data, review history, and adjust deletion settings."/>
+<meta property="og:site_name" content="Notavello"/>
+<meta property="og:image" content="https://notavello.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="What Smart Speakers Actually Record and How to Review It"/>
+<meta name="twitter:description" content="Smart speakers listen for wake words before recording. Learn how Alexa and Google Assistant handle voice data, review history, and adjust deletion settings."/>
+<meta name="twitter:image" content="https://notavello.com/og-image.png"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "What Smart Speakers Actually Record and How to Review It",
+  "description": "Smart speakers listen for wake words before recording. Learn how Alexa and Google Assistant handle voice data, review history, and adjust deletion settings.",
+  "url": "https://notavello.com/pages/blog/what-smart-speakers-actually-record-and-how-to-review-it/",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://notavello.com/pages/blog/what-smart-speakers-actually-record-and-how-to-review-it/" },
+  "image": "https://notavello.com/og-image.png",
+  "datePublished": "2026-12-08T21:28:27.322Z",
+  "dateModified": "2026-12-08T21:28:27.322Z",
+  "author": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com" },
+  "publisher": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com", "logo": { "@type": "ImageObject", "url": "https://notavello.com/og-image.png" } }
+}
+</script>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #F0F4FF; --surface: #FFFFFF; --surface2: #F8FAFF;
+  --ink: #0F172A; --ink-muted: #64748B; --ink-faint: #94A3B8;
+  --accent: #4F46E5; --accent2: #7C3AED; --accent-light: #EEF2FF;
+  --green: #059669; --green-light: #D1FAE5;
+  --border: #E2E8F0; --radius: 20px; --radius-sm: 12px;
+  --shadow: 0 2px 8px rgba(15,23,42,0.06), 0 8px 32px rgba(15,23,42,0.08);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Sora', sans-serif; min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79,70,229,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 110%, rgba(124,58,237,0.08) 0%, transparent 60%);
+}
+.header { background: rgba(255,255,255,0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 16px 36px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+.logo { font-family: 'Sora', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-icon { width: 32px; height: 32px; background: linear-gradient(135deg, var(--accent), var(--accent2)); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.85rem; box-shadow: 0 2px 8px rgba(79,70,229,0.35); }
+.logo span { color: var(--accent); }
+.header-login { font-family: 'Sora', sans-serif; font-size: 0.82rem; font-weight: 600; color: var(--accent); text-decoration: none; padding: 7px 18px; border: 1.5px solid rgba(79,70,229,0.3); border-radius: 8px; background: var(--accent-light); transition: background 0.15s; }
+.header-login:hover { background: #e0e7ff; border-color: var(--accent); }
+.main { max-width: 680px; margin: 0 auto; padding: 64px 24px 100px; }
+.post-nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; row-gap: 8px; }
+.post-nav-top { margin-bottom: 40px; }
+.post-nav-bottom { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+.post-nav a { display: inline-flex; align-items: center; gap: 6px; font-size: 0.92rem; font-weight: 600; color: var(--ink-muted); text-decoration: none; padding: 12px 14px; border-radius: var(--radius-sm); white-space: nowrap; transition: color 0.15s, background 0.15s; }
+.post-nav a:hover { color: var(--accent); background: var(--accent-light); }
+.post-nav a:first-child { padding-left: 0; }
+.post-nav a:last-child { padding-right: 0; justify-content: flex-end; }
+.post-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.post-tag { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; background: var(--accent-light); color: var(--accent); padding: 4px 10px; border-radius: 20px; }
+.post-date { font-size: 0.78rem; color: var(--ink-faint); }
+.post-title { font-family: 'Lora', serif; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 600; color: var(--ink); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 20px; }
+.post-lede { font-size: 1.05rem; color: var(--ink-muted); line-height: 1.75; margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+.post-body { font-size: 0.95rem; line-height: 1.85; color: var(--ink); }
+.post-body h2 { font-family: 'Lora', serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); margin: 44px 0 16px; letter-spacing: -0.01em; }
+.post-body p { margin-bottom: 20px; color: var(--ink-muted); }
+.post-body p strong { color: var(--ink); font-weight: 600; }
+.post-body ul { margin: 0 0 20px 20px; color: var(--ink-muted); }
+.post-body ul li { margin-bottom: 8px; line-height: 1.7; }
+.callout { background: var(--accent-light); border-left: 3px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 18px 22px; margin: 32px 0; font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+.post-footer { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.post-footer-label { font-size: 0.8rem; color: var(--ink-faint); }
+.btn-export { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: white; font-family: 'Sora', sans-serif; font-size: 0.85rem; font-weight: 600; border-radius: var(--radius-sm); text-decoration: none; box-shadow: 0 4px 14px rgba(79,70,229,0.3); transition: opacity 0.2s; }
+.btn-export:hover { opacity: 0.9; }
+.site-footer { border-top: 1px solid var(--border); padding: 32px 36px; margin-top: 48px; background: var(--surface); }
+.site-footer-inner { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+.footer-nav-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-faint); width: 100%; margin-bottom: 4px; }
+.footer-nav a { font-size: 0.8rem; color: var(--ink-muted); text-decoration: none; transition: color 0.15s; }
+.footer-nav a:hover { color: var(--accent); }
+.footer-nav-divider { color: var(--border); font-size: 0.8rem; }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 16px; border-top: 1px solid var(--border); }
+.footer-copy { font-size: 0.75rem; color: var(--ink-faint); }
+.footer-legal { display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-legal a { font-size: 0.75rem; color: var(--ink-faint); text-decoration: none; }
+.footer-legal a:hover { color: var(--accent); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.main { animation: fadeUp 0.6s ease both; }
+@media (max-width: 600px) { .header { padding: 14px 20px; } .main { padding: 40px 16px 80px; } .post-nav a { padding: 12px 8px; font-size: 0.88rem; } }
+</style>
+</head>
+<body>
+
+<!--HEADER-->
+
+<main class="main">
+
+  <nav class="post-nav post-nav-top">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+  <div class="post-meta">
+    <span class="post-tag">Everyday AI</span>
+    <span class="post-date">December 8, 2026</span>
+  </div>
+
+  <h1 class="post-title">What Smart Speakers Actually Record and How to Review It</h1>
+
+  <p class="post-lede">Smart speakers from Amazon and Google do not record continuously. They stay in standby until they detect a chosen wake word or receive a button press. Once triggered, the device captures audio and sends it to the cloud for processing. Users can review those recordings, delete them, and change how long data is kept. This article explains the mechanics behind wake words, unintended activations, and the exact steps to inspect or remove voice history on Alexa and Google Assistant devices.</p>
+
+  <div class="post-body">
+
+<h2>Wake Words and On-Device Detection</h2>
+<p>Echo devices listen for specific wake words such as Alexa, Amazon, Echo, Ziggy, or Computer. Keyword spotting technology matches spoken audio against acoustic patterns using a short on-device buffer that is overwritten continuously. No audio leaves the device until the wake word is confirmed.</p>
+<p>Google Assistant devices work similarly. They process short audio snippets locally to detect phrases like Hey Google. If no match occurs, the snippets are discarded and never sent to servers.</p>
+<p>The on-device buffer approach means the speaker only begins full recording and cloud transmission after confirmation. This design limits what reaches remote servers to moments after the wake word or button press. Users who want extra confirmation can enable an optional audio tone that plays when the device starts listening.</p><ul><li>The blue light on Echo devices shows when recording has started.</li><li>A red light appears when microphones are manually turned off.</li><li>Users can add an optional audio tone to confirm listening.</li></ul><div class="callout"><strong>Quick Tip</strong> Deleting voice recordings can reduce how well the assistant recognizes your speech over time. Consider keeping a short history if accuracy matters more than minimal storage.</div>
+<h2>Accidental Activations and Limited Recording</h2>
+<p>Background noise or similar-sounding words can trigger an unintended activation. When this happens, the device records a few seconds before the activation phrase to capture the full request. The audio is sent to the cloud only after detection.</p>
+<p>If Web &amp; App Activity is turned off in a Google Account, unintended activations are not stored. Alexa stores requests once the wake word is detected, regardless of intent. Users who notice an accidental trigger can issue a follow-up command such as Hey Google, that wasn’t for you to request deletion of the mistaken recording right away.</p>
+<p>Microphones can be disabled on all Echo models for complete silence when no listening is desired. This physical or software mute prevents any audio from leaving the device until the microphones are re-enabled.</p><ul><li>Say Hey Google, that wasn’t for you to request deletion of a mistaken recording.</li><li>Microphones can be disabled on all Echo models for complete silence.</li></ul>
+<h2>Reviewing Alexa Voice History</h2>
+<p>Alexa voice recordings are stored in the cloud and can be reviewed through the Alexa app or the Alexa Privacy Settings page on the web. Users see the exact audio that was sent after the wake word.</p>
+<p>To begin, open the Alexa app, tap More, then Alexa Privacy, then Review Alexa History. From there, filter by date range, device, or profile to locate specific entries. Each item can be played back so users hear precisely what was captured. Individual recordings can be deleted one at a time, or the entire history can be cleared with a single choice labeled Delete all History.</p>
+<p>Regular review helps identify patterns such as repeated accidental triggers and supports informed decisions about keeping or removing older entries.</p><ul><li>Open the Alexa app, tap More, then Alexa Privacy, then Review Alexa History.</li><li>Filter by date range, device, or profile to locate specific entries.</li><li>Play individual recordings or delete selected items.</li><li>Choose Delete all History to clear everything at once.</li></ul>
+<h2>Reviewing Google Assistant Recordings</h2>
+<p>Google saves audio recordings only when the Include voice and audio activity setting is enabled. Recordings appear in My Activity with an audio icon. Users can play them or delete them individually.</p>
+<p>To reach the relevant controls, go to your Google Account, select Data &amp; privacy, then My Activity. Open Web &amp; App Activity and check the voice and audio activity box to view or change the setting. Items marked with an audio icon contain a playable recording that shows exactly what was sent after the wake phrase.</p>
+<p>An auto-delete option inside the same section lets users remove activity older than three or eighteen months automatically, reducing the need for manual cleanup.</p><ul><li>Go to your Google Account, select Data &amp; privacy, then My Activity.</li><li>Open Web &amp; App Activity and check the voice and audio activity box to view or change the setting.</li><li>Items with an audio icon contain a playable recording.</li><li>Use the auto-delete option to remove activity older than three or eighteen months.</li></ul>
+<h2>Automatic Deletion and Do-Not-Save Options</h2>
+<p>Both services offer controls that limit how long recordings remain stored. Alexa lets users select a date range for automatic deletion or set the account to Don’t save future recordings. Transcripts stay for up to thirty days before automatic removal when this option is active.</p>
+<p>Google provides the same auto-delete choices inside Web &amp; App Activity. Turning the voice setting off stops new recordings from being saved, though previously stored audio must be deleted manually.</p>
+<p>Voice recordings help improve recognition accuracy; deleting them may reduce performance. Messages sent through Alexa are not removed when voice history is cleared. Changes to deletion settings apply going forward and do not retroactively affect older data, so users should combine scheduled deletion with occasional manual reviews for full control.</p><ul><li>Voice recordings help improve recognition accuracy; deleting them may reduce performance.</li><li>Messages sent through Alexa are not removed when voice history is cleared.</li><li>Changes to deletion settings apply going forward and do not retroactively affect older data.</li></ul>
+<h2>Practical Limits and Next Steps</h2>
+<p>Reviewing history regularly helps users understand what was captured and remove anything unwanted. Both Amazon and Google provide clear paths through their apps and account pages. Settings that stop saving recordings reduce stored data but may affect how well the assistant learns individual speech patterns.</p>
+<p>Users who want the most control should combine manual reviews with automatic deletion schedules. For example, enabling auto-delete for older items while keeping a short recent window allows the assistant to maintain useful recognition accuracy without indefinite storage. Checking the history after periods of background noise or when multiple people share a device can surface unintended recordings that would otherwise remain unnoticed.</p>
+<p>These tools give individuals direct oversight of the audio their smart speakers send to the cloud, supporting informed choices about privacy and performance trade-offs.</p><h2>Sources</h2><ul><li><a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW" rel="noopener noreferrer">amazon.com</a></li><li><a href="https://support.google.com/accounts/answer/6030020" rel="noopener noreferrer">support.google.com</a></li><li><a href="https://www.aboutamazon.com/news/devices/busting-the-5-biggest-myths-about-amazons-alexa" rel="noopener noreferrer">aboutamazon.com</a></li></ul>
+
+  </div>
+
+  <div class="post-footer">
+    <span class="post-footer-label">Looking for more AI tools?</span>
+    <a class="btn-export" href="/">See our free AI tools →</a>
+  </div>
+
+  <nav class="post-nav post-nav-bottom">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+</main>
+
+<!--FOOTER-->
+
+</body>
+</html>

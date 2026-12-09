@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T12:15:03.149Z",
+  "generatedAt": "2026-12-09T13:24:11.842Z",
   "totals": {
-    "pages": 422,
-    "indexable": 417,
-    "articles": 342,
-    "sitemap": 417,
+    "pages": 425,
+    "indexable": 420,
+    "articles": 344,
+    "sitemap": 420,
     "errors": 0,
-    "warnings": 464
+    "warnings": 466
   },
   "errors": [],
   "warnings": [
@@ -609,6 +609,11 @@
       "type": "topic-review",
       "page": "/pages/blog/farm-bureau-thanksgiving-dinner-diesel/",
       "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/fbi-ai-agents-speed-cyber-intrusions/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
     {
       "type": "template-pattern",
@@ -2142,6 +2147,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/what-smart-speakers-actually-record-and-how-to-review-it/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/what-ssd-health-indicators-can-and-cannot-tell-you/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2340,7 +2350,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2364,7 +2374,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2472,7 +2482,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2484,9 +2494,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
-      "lastmod": "2026-12-07",
-      "bodyWords": 726
+      "incomingLinks": 425,
+      "lastmod": "2026-12-08",
+      "bodyWords": 737
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2496,7 +2506,7 @@
       "canonical": "https://notavello.com/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 5,
+      "incomingLinks": 6,
       "lastmod": "2026-10-20",
       "bodyWords": 1090
     },
@@ -2892,9 +2902,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 281,
-      "lastmod": "2026-12-07",
-      "bodyWords": 4249
+      "incomingLinks": 283,
+      "lastmod": "2026-12-08",
+      "bodyWords": 4276
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -3603,6 +3613,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-11-22",
       "bodyWords": 1446
+    },
+    {
+      "route": "/pages/blog/fbi-ai-agents-speed-cyber-intrusions/",
+      "file": "pages/blog/fbi-ai-agents-speed-cyber-intrusions/index.html",
+      "title": "FBI Says AI Agents Are Speeding Cyber Intrusions Across Critical Sectors — The Export | Notavello",
+      "description": "The FBI and CISA warn AI attack agents are making intrusions faster across government, finance, healthcare and utilities.",
+      "canonical": "https://notavello.com/pages/blog/fbi-ai-agents-speed-cyber-intrusions/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-09",
+      "bodyWords": 1532
     },
     {
       "route": "/pages/blog/fertilizer-bill-is-a-pipeline-bill/",
@@ -5252,217 +5274,229 @@
       "route": "/pages/blog/page-10/",
       "file": "pages/blog/page-10/index.html",
       "title": "The Export — Page 10 | Notavello",
-      "description": "Older Notavello posts from The Export, page 10 of 19.",
+      "description": "Older Notavello posts from The Export, page 10 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-10/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 670
+      "lastmod": "2026-12-08",
+      "bodyWords": 681
     },
     {
       "route": "/pages/blog/page-11/",
       "file": "pages/blog/page-11/index.html",
       "title": "The Export — Page 11 | Notavello",
-      "description": "Older Notavello posts from The Export, page 11 of 19.",
+      "description": "Older Notavello posts from The Export, page 11 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-11/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 659
+      "lastmod": "2026-12-08",
+      "bodyWords": 654
     },
     {
       "route": "/pages/blog/page-12/",
       "file": "pages/blog/page-12/index.html",
       "title": "The Export — Page 12 | Notavello",
-      "description": "Older Notavello posts from The Export, page 12 of 19.",
+      "description": "Older Notavello posts from The Export, page 12 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-12/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 688
+      "lastmod": "2026-12-08",
+      "bodyWords": 687
     },
     {
       "route": "/pages/blog/page-13/",
       "file": "pages/blog/page-13/index.html",
       "title": "The Export — Page 13 | Notavello",
-      "description": "Older Notavello posts from The Export, page 13 of 19.",
+      "description": "Older Notavello posts from The Export, page 13 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-13/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 668
+      "lastmod": "2026-12-08",
+      "bodyWords": 673
     },
     {
       "route": "/pages/blog/page-14/",
       "file": "pages/blog/page-14/index.html",
       "title": "The Export — Page 14 | Notavello",
-      "description": "Older Notavello posts from The Export, page 14 of 19.",
+      "description": "Older Notavello posts from The Export, page 14 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-14/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 650
+      "lastmod": "2026-12-08",
+      "bodyWords": 645
     },
     {
       "route": "/pages/blog/page-15/",
       "file": "pages/blog/page-15/index.html",
       "title": "The Export — Page 15 | Notavello",
-      "description": "Older Notavello posts from The Export, page 15 of 19.",
+      "description": "Older Notavello posts from The Export, page 15 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-15/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 683
+      "lastmod": "2026-12-08",
+      "bodyWords": 689
     },
     {
       "route": "/pages/blog/page-16/",
       "file": "pages/blog/page-16/index.html",
       "title": "The Export — Page 16 | Notavello",
-      "description": "Older Notavello posts from The Export, page 16 of 19.",
+      "description": "Older Notavello posts from The Export, page 16 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-16/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 691
+      "lastmod": "2026-12-08",
+      "bodyWords": 681
     },
     {
       "route": "/pages/blog/page-17/",
       "file": "pages/blog/page-17/index.html",
       "title": "The Export — Page 17 | Notavello",
-      "description": "Older Notavello posts from The Export, page 17 of 19.",
+      "description": "Older Notavello posts from The Export, page 17 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-17/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 806
+      "lastmod": "2026-12-08",
+      "bodyWords": 794
     },
     {
       "route": "/pages/blog/page-18/",
       "file": "pages/blog/page-18/index.html",
       "title": "The Export — Page 18 | Notavello",
-      "description": "Older Notavello posts from The Export, page 18 of 19.",
+      "description": "Older Notavello posts from The Export, page 18 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-18/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 842
+      "lastmod": "2026-12-08",
+      "bodyWords": 838
     },
     {
       "route": "/pages/blog/page-19/",
       "file": "pages/blog/page-19/index.html",
       "title": "The Export — Page 19 | Notavello",
-      "description": "Older Notavello posts from The Export, page 19 of 19.",
+      "description": "Older Notavello posts from The Export, page 19 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-19/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 1,
-      "lastmod": "2026-12-07",
-      "bodyWords": 884
+      "incomingLinks": 2,
+      "lastmod": "2026-12-08",
+      "bodyWords": 883
     },
     {
       "route": "/pages/blog/page-2/",
       "file": "pages/blog/page-2/index.html",
       "title": "The Export — Page 2 | Notavello",
-      "description": "Older Notavello posts from The Export, page 2 of 19.",
+      "description": "Older Notavello posts from The Export, page 2 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-2/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 749
+      "lastmod": "2026-12-08",
+      "bodyWords": 736
+    },
+    {
+      "route": "/pages/blog/page-20/",
+      "file": "pages/blog/page-20/index.html",
+      "title": "The Export — Page 20 | Notavello",
+      "description": "Older Notavello posts from The Export, page 20 of 20.",
+      "canonical": "https://notavello.com/pages/blog/page-20/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 1,
+      "lastmod": null,
+      "bodyWords": 128
     },
     {
       "route": "/pages/blog/page-3/",
       "file": "pages/blog/page-3/index.html",
       "title": "The Export — Page 3 | Notavello",
-      "description": "Older Notavello posts from The Export, page 3 of 19.",
+      "description": "Older Notavello posts from The Export, page 3 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-3/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 751
+      "lastmod": "2026-12-08",
+      "bodyWords": 756
     },
     {
       "route": "/pages/blog/page-4/",
       "file": "pages/blog/page-4/index.html",
       "title": "The Export — Page 4 | Notavello",
-      "description": "Older Notavello posts from The Export, page 4 of 19.",
+      "description": "Older Notavello posts from The Export, page 4 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-4/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 653
+      "lastmod": "2026-12-08",
+      "bodyWords": 661
     },
     {
       "route": "/pages/blog/page-5/",
       "file": "pages/blog/page-5/index.html",
       "title": "The Export — Page 5 | Notavello",
-      "description": "Older Notavello posts from The Export, page 5 of 19.",
+      "description": "Older Notavello posts from The Export, page 5 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-5/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 659
+      "lastmod": "2026-12-08",
+      "bodyWords": 662
     },
     {
       "route": "/pages/blog/page-6/",
       "file": "pages/blog/page-6/index.html",
       "title": "The Export — Page 6 | Notavello",
-      "description": "Older Notavello posts from The Export, page 6 of 19.",
+      "description": "Older Notavello posts from The Export, page 6 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-6/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 684
+      "lastmod": "2026-12-08",
+      "bodyWords": 673
     },
     {
       "route": "/pages/blog/page-7/",
       "file": "pages/blog/page-7/index.html",
       "title": "The Export — Page 7 | Notavello",
-      "description": "Older Notavello posts from The Export, page 7 of 19.",
+      "description": "Older Notavello posts from The Export, page 7 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-7/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 635
+      "lastmod": "2026-12-08",
+      "bodyWords": 643
     },
     {
       "route": "/pages/blog/page-8/",
       "file": "pages/blog/page-8/index.html",
       "title": "The Export — Page 8 | Notavello",
-      "description": "Older Notavello posts from The Export, page 8 of 19.",
+      "description": "Older Notavello posts from The Export, page 8 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-8/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 663
+      "lastmod": "2026-12-08",
+      "bodyWords": 656
     },
     {
       "route": "/pages/blog/page-9/",
       "file": "pages/blog/page-9/index.html",
       "title": "The Export — Page 9 | Notavello",
-      "description": "Older Notavello posts from The Export, page 9 of 19.",
+      "description": "Older Notavello posts from The Export, page 9 of 20.",
       "canonical": "https://notavello.com/pages/blog/page-9/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-07",
-      "bodyWords": 638
+      "lastmod": "2026-12-08",
+      "bodyWords": 633
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -6401,6 +6435,18 @@
       "bodyWords": 1005
     },
     {
+      "route": "/pages/blog/what-smart-speakers-actually-record-and-how-to-review-it/",
+      "file": "pages/blog/what-smart-speakers-actually-record-and-how-to-review-it/index.html",
+      "title": "What Smart Speakers Actually Record and How to Review It — The Export | Notavello",
+      "description": "Smart speakers listen for wake words before recording. Learn how Alexa and Google Assistant handle voice data, review history, and adjust deletion settings.",
+      "canonical": "https://notavello.com/pages/blog/what-smart-speakers-actually-record-and-how-to-review-it/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-08",
+      "bodyWords": 1110
+    },
+    {
       "route": "/pages/blog/what-ssd-health-indicators-can-and-cannot-tell-you/",
       "file": "pages/blog/what-ssd-health-indicators-can-and-cannot-tell-you/index.html",
       "title": "What SSD health indicators can and cannot tell you — The Export | Notavello",
@@ -6828,7 +6874,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -6840,7 +6886,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -6852,7 +6898,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -6864,7 +6910,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -6876,7 +6922,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -6889,8 +6935,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-08",
-      "bodyWords": 855
+      "lastmod": "2026-12-09",
+      "bodyWords": 861
     },
     {
       "route": "/pages/sample",
@@ -6912,7 +6958,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -6924,7 +6970,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -6948,7 +6994,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7392,7 +7438,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 422,
+      "incomingLinks": 425,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
