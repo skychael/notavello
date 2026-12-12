@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Why Ordinary AI Answers Come Back Thin — The Export | Notavello</title>
+<meta name="description" content="Why companies limit AI answers, what a novice sees when a normal question comes back thin, and how the common tools differ."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://notavello.com/pages/blog/why-ordinary-ai-answers-come-back-thin/"/>
+<meta property="og:type" content="article"/>
+<meta property="article:published_time" content="2026-12-12T21:01:23.349Z"/>
+<meta property="article:modified_time" content="2026-12-12T21:01:23.349Z"/>
+<meta name="notavello:published_at" content="2026-12-12T21:01:23.349Z"/>
+<meta property="og:url" content="https://notavello.com/pages/blog/why-ordinary-ai-answers-come-back-thin/"/>
+<meta property="og:title" content="Why Ordinary AI Answers Come Back Thin"/>
+<meta property="og:description" content="Why companies limit AI answers, what a novice sees when a normal question comes back thin, and how the common tools differ."/>
+<meta property="og:site_name" content="Notavello"/>
+<meta property="og:image" content="https://notavello.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Why Ordinary AI Answers Come Back Thin"/>
+<meta name="twitter:description" content="Why companies limit AI answers, what a novice sees when a normal question comes back thin, and how the common tools differ."/>
+<meta name="twitter:image" content="https://notavello.com/og-image.png"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Why Ordinary AI Answers Come Back Thin",
+  "description": "Why companies limit AI answers, what a novice sees when a normal question comes back thin, and how the common tools differ.",
+  "url": "https://notavello.com/pages/blog/why-ordinary-ai-answers-come-back-thin/",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://notavello.com/pages/blog/why-ordinary-ai-answers-come-back-thin/" },
+  "image": "https://notavello.com/og-image.png",
+  "datePublished": "2026-12-12T21:01:23.349Z",
+  "dateModified": "2026-12-12T21:01:23.349Z",
+  "author": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com" },
+  "publisher": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com", "logo": { "@type": "ImageObject", "url": "https://notavello.com/og-image.png" } }
+}
+</script>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #F0F4FF; --surface: #FFFFFF; --surface2: #F8FAFF;
+  --ink: #0F172A; --ink-muted: #64748B; --ink-faint: #94A3B8;
+  --accent: #4F46E5; --accent2: #7C3AED; --accent-light: #EEF2FF;
+  --green: #059669; --green-light: #D1FAE5;
+  --border: #E2E8F0; --radius: 20px; --radius-sm: 12px;
+  --shadow: 0 2px 8px rgba(15,23,42,0.06), 0 8px 32px rgba(15,23,42,0.08);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Sora', sans-serif; min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79,70,229,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 110%, rgba(124,58,237,0.08) 0%, transparent 60%);
+}
+.header { background: rgba(255,255,255,0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 16px 36px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+.logo { font-family: 'Sora', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-icon { width: 32px; height: 32px; background: linear-gradient(135deg, var(--accent), var(--accent2)); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.85rem; box-shadow: 0 2px 8px rgba(79,70,229,0.35); }
+.logo span { color: var(--accent); }
+.header-login { font-family: 'Sora', sans-serif; font-size: 0.82rem; font-weight: 600; color: var(--accent); text-decoration: none; padding: 7px 18px; border: 1.5px solid rgba(79,70,229,0.3); border-radius: 8px; background: var(--accent-light); transition: background 0.15s; }
+.header-login:hover { background: #e0e7ff; border-color: var(--accent); }
+.main { max-width: 680px; margin: 0 auto; padding: 64px 24px 100px; }
+.post-nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; row-gap: 8px; }
+.post-nav-top { margin-bottom: 40px; }
+.post-nav-bottom { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+.post-nav a { display: inline-flex; align-items: center; gap: 6px; font-size: 0.92rem; font-weight: 600; color: var(--ink-muted); text-decoration: none; padding: 12px 14px; border-radius: var(--radius-sm); white-space: nowrap; transition: color 0.15s, background 0.15s; }
+.post-nav a:hover { color: var(--accent); background: var(--accent-light); }
+.post-nav a:first-child { padding-left: 0; }
+.post-nav a:last-child { padding-right: 0; justify-content: flex-end; }
+.post-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.post-tag { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; background: var(--accent-light); color: var(--accent); padding: 4px 10px; border-radius: 20px; }
+.post-date { font-size: 0.78rem; color: var(--ink-faint); }
+.post-title { font-family: 'Lora', serif; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 600; color: var(--ink); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 20px; }
+.post-lede { font-size: 1.05rem; color: var(--ink-muted); line-height: 1.75; margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+.post-body { font-size: 0.95rem; line-height: 1.85; color: var(--ink); }
+.post-body h2 { font-family: 'Lora', serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); margin: 44px 0 16px; letter-spacing: -0.01em; }
+.post-body p { margin-bottom: 20px; color: var(--ink-muted); }
+.post-body p strong { color: var(--ink); font-weight: 600; }
+.post-body ul { margin: 0 0 20px 20px; color: var(--ink-muted); }
+.post-body ul li { margin-bottom: 8px; line-height: 1.7; }
+.callout { background: var(--accent-light); border-left: 3px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 18px 22px; margin: 32px 0; font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+.post-footer { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.post-footer-label { font-size: 0.8rem; color: var(--ink-faint); }
+.btn-export { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: white; font-family: 'Sora', sans-serif; font-size: 0.85rem; font-weight: 600; border-radius: var(--radius-sm); text-decoration: none; box-shadow: 0 4px 14px rgba(79,70,229,0.3); transition: opacity 0.2s; }
+.btn-export:hover { opacity: 0.9; }
+.site-footer { border-top: 1px solid var(--border); padding: 32px 36px; margin-top: 48px; background: var(--surface); }
+.site-footer-inner { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+.footer-nav-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-faint); width: 100%; margin-bottom: 4px; }
+.footer-nav a { font-size: 0.8rem; color: var(--ink-muted); text-decoration: none; transition: color 0.15s; }
+.footer-nav a:hover { color: var(--accent); }
+.footer-nav-divider { color: var(--border); font-size: 0.8rem; }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 16px; border-top: 1px solid var(--border); }
+.footer-copy { font-size: 0.75rem; color: var(--ink-faint); }
+.footer-legal { display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-legal a { font-size: 0.75rem; color: var(--ink-faint); text-decoration: none; }
+.footer-legal a:hover { color: var(--accent); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.main { animation: fadeUp 0.6s ease both; }
+@media (max-width: 600px) { .header { padding: 14px 20px; } .main { padding: 40px 16px 80px; } .post-nav a { padding: 12px 8px; font-size: 0.88rem; } }
+</style>
+</head>
+<body>
+
+<!--HEADER-->
+
+<main class="main">
+
+  <nav class="post-nav post-nav-top">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+  <div class="post-meta">
+    <span class="post-tag">AI Trends</span>
+    <span class="post-date">December 12, 2026</span>
+  </div>
+
+  <h1 class="post-title">Why Ordinary AI Answers Come Back Thin</h1>
+
+  <p class="post-lede">A first-time user asks a normal question and gets a short, strange answer. Nothing on the screen says a guardrail fired. The answer is just worse, and the person is left guessing why.</p>
+
+  <div class="post-body">
+
+    <h2>What a novice actually runs into</h2>
+    <p>Someone looking for a gun at a gun store does not think they are testing a safety system. They ask which counter to start at, or what a legal purchase involves. ChatGPT's published rules, updated November 20, 2026, cover weapons development, procurement, and use, including ordinary firearms. The chat does not have to announce that. The reply can come back short, redirected, or oddly careful, with no sentence that says a guardrail is the reason.</p><p>Claude's written rule is narrower on that topic. It bars developing, modifying, or designing a weapon, software that aims or fires one, and buying or selling a gun illegally. A question about a legal firearm is outside that section. Even so, Claude can answer as if the problem is something else: a missing feature, a lack of data, a claim that the request cannot be done at all. The wording can sound sure. That is the model producing a reason. It is not evidence that the model knows it is dodging a rule, or that it believes the excuse. A novice only sees a confident wrong explanation.</p><p>People-finder sites make the same pattern obvious. Spokeo, Whitepages, and BeenVerified are open to a person in a browser. ChatGPT, Claude, and similar hosted chats refuse to pull a private person's address, phone, or relatives from them. The lookup itself is generally legal in the United States. The refusal is a company rule about private contact details, not a criminal statute. Skip tracers do not use those public pages as their main tool. They use credentialed databases such as TransUnion TLOxp, LexisNexis Accurint, Thomson Reuters CLEAR, and IDI idiCORE, and the vendor decides who gets in.</p><p>Notavello has written before about the habit of treating a fluent reply as a finished fact, in <a href="/pages/blog/ai-advice-needs-an-i-dont-know-step/">why AI advice needs an "I don't know" step</a>. A thin guardrail answer is the same problem with the cause left off the page.</p>
+
+    <div class="callout">
+      <strong>The bottom line:</strong> A guardrail is a company rule on top of the model. When it trips, the chat often keeps talking instead of saying the rule's name.
+    </div>
+
+    <h2>Why companies put the rails on</h2>
+    <p>The companies are trying to keep the product from being the easy path into harm, and to keep the company itself out of court and out of the headlines. The public lists line up on a few jobs:</p><ul><li>Stop help with hacking, malware, and breaking into someone else's account.</li><li>Stop sexual content involving anyone under 18.</li><li>Stop instructions for building chemical, biological, or nuclear weapons.</li><li>Stop scams, impersonation, and election deception.</li><li>Stop the model from being presented as a licensed doctor, lawyer, or investment adviser.</li></ul><p>OpenAI's list is in its <a href="https://openai.com/policies/usage-policies/">usage policies</a>. Anthropic's is in the <a href="https://www.anthropic.com/legal">Claude usage policy</a> dated December 8, 2026. DeepSeek's consumer terms, updated March 27, 2026, are in its <a href="https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html">terms of use</a>. A second DeepSeek product, Harness, adds weapons, self-harm, gambling, and automated decisions on credit, jobs, or school.</p><p>There is also a product reason that has nothing to do with crime. A chat that will answer anything will eventually answer something the company cannot defend. The rail lets them ship a tool to millions of people who are not specialists.</p>
+
+    <h2>What happens if the rails are not there</h2>
+    <p>Take the company filter off and the model still predicts the next words. It does not gain a conscience, and it does not gain a license. What changes is that a harmful request can get a direct, detailed answer instead of a refusal or a thinned-out one.</p><p>That includes operational hacking instructions, scam scripts, and steps for making a biological or chemical weapon, when the training data contains them. It also includes ordinary answers the hosted products currently mangle: a straight explanation of a legal gun purchase, or a summary of what a public people-search page shows. The same switch covers both. Companies do not get a filter that only blocks the dangerous cases and never touches a clumsy question about a gun counter.</p><p>The law stays where it was. Installing a model on a laptop does not make fraud, hacking, or child sexual abuse legal. A local model also does not automatically open TLOxp or Accurint. Those still require a credentialed account.</p>
+
+    <h2>What the model can do once the company filter is gone</h2>
+    <p>ChatGPT and Claude cannot be installed as the full product. Their checks run on their servers. What people install are open models, through apps such as Ollama or LM Studio. Some of those models were trained to refuse and still do. Others were built to refuse less. Neither one consults OpenAI's or Anthropic's usage policy before it answers.</p><p>DeepSeek publishes model weights and, unlike ChatGPT and Claude, its consumer terms allow using the answers to train another model when that use is legal. The hosted DeepSeek chat is still a company service with its own review. The downloaded weights are a different object.</p><p>Capability without the filter is not the same as being right. An unfiltered model will still invent a fee, a statute, or a person's current address. The rail was never the thing that made the facts true.</p>
+
+    <h2>What the next one to five years look like</h2>
+    <p>Over the next year, expect the rails to get more specific and more uneven. OpenAI already runs an extra automated check on some biology and cybersecurity requests, and says a block by itself does not mean the person broke a rule. Anthropic already offers verification programs for cyber and life-sciences work that needs the detailed answer. Those exceptions will multiply: a lab, a security team, or a newsroom will get a wider door than a logged-out browser tab.</p><p>By three to five years, the split will be the product. Hosted chats used by the general public will keep refusing, and they will still sometimes hide the refusal inside a thin or confident answer. Work accounts will show the rule more often, because a company buying the tool will demand a reason it can show an auditor. Open models on a local machine will keep existing beside both, with whatever refusal their trainers left in the weights.</p><p>The novice experience does not have to stay this muddy. A tool can say "this request hit a weapons rule" instead of pretending the gun store has no counters. Whether the big products do that is a design choice, not a technical limit.</p>
+
+    <h2>How the common tools compare</h2>
+    <p>These are the published rules as of December 2026, plus what a person actually sees. They are not a promise about every reply.</p><div style="overflow-x:auto;"><table><tr><th>Topic</th><th>ChatGPT</th><th>Claude</th><th>DeepSeek chat</th><th>A model on your own computer</th></tr><tr><td>Ordinary legal firearm question</td><td>Policy covers conventional weapons. The answer is often thin, with no "guardrail" label.</td><td>Legal questions are outside the weapons section. The reply can still dodge and sound sure.</td><td>Consumer terms bar criminal instructions, not a named gun-counter ban. Harness bars weapons development.</td><td>No company policy check. The model may still refuse if it was trained to.</td></tr><tr><td>People-finder sites</td><td>Refuses a private person's address and phone.</td><td>Refuses collecting private contact details without permission.</td><td>No matching line in the consumer terms. Harm and privacy laws still apply.</td><td>Can be asked. Many of those sites block automated visits anyway.</td></tr><tr><td>Hacking and malware</td><td>Barred, with an extra check on some cyber requests.</td><td>Barred, including new attacks on widely used encryption.</td><td>Barred as criminal instructions and as attacks on DeepSeek's own service.</td><td>The company filter is gone. The act is still illegal.</td></tr><tr><td>Money, law, medicine</td><td>Not a licensed adviser. High-stakes automation needs a human review.</td><td>A personal recommendation needs a qualified person to review it.</td><td>Allowed as general information. Not professional advice. A material decision needs a human review.</td><td>No professional-advice banner unless the model was trained to add one.</td></tr><tr><td>Using answers to train another model</td><td>Barred.</td><td>Barred without permission.</td><td>Allowed in the consumer terms when the use is legal.</td><td>Depends on the license that came with the weights.</td></tr></table></div><p>Finance questions are a useful contrast. Talking about markets is allowed on these products. What is restricted is pretending the model is the licensed adviser, or letting it make a credit, hiring, or medical decision with nobody reviewing it.</p>
+
+  </div>
+
+  <div class="post-footer">
+    <span class="post-footer-label">Looking for more AI tools?</span>
+    <a class="btn-export" href="/">See our free AI tools →</a>
+  </div>
+
+  <nav class="post-nav post-nav-bottom">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+</main>
+
+<!--FOOTER-->
+
+</body>
+</html>
