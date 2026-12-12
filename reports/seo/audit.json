@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T21:03:05.382Z",
+  "generatedAt": "2026-12-12T21:37:38.055Z",
   "totals": {
-    "pages": 432,
-    "indexable": 427,
-    "articles": 351,
-    "sitemap": 427,
+    "pages": 433,
+    "indexable": 428,
+    "articles": 352,
+    "sitemap": 428,
     "errors": 0,
-    "warnings": 474
+    "warnings": 475
   },
   "errors": [],
   "warnings": [
@@ -748,6 +748,11 @@
     {
       "type": "template-pattern",
       "page": "/pages/blog/gmail-alias-folder-ai-agent-login-permissions/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/google-authenticator-sync-sms-passkeys-security-keys/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
     {
@@ -2390,7 +2395,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 744
     },
@@ -2414,7 +2419,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 116
     },
@@ -2522,7 +2527,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 355
     },
@@ -2534,9 +2539,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
-      "bodyWords": 741
+      "bodyWords": 740
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2942,9 +2947,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 290,
+      "incomingLinks": 291,
       "lastmod": "2026-12-12",
-      "bodyWords": 4370
+      "bodyWords": 4384
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -3931,6 +3936,18 @@
       "bodyWords": 1700
     },
     {
+      "route": "/pages/blog/google-authenticator-sync-sms-passkeys-security-keys/",
+      "file": "pages/blog/google-authenticator-sync-sms-passkeys-security-keys/index.html",
+      "title": "Is Google Authenticator Really Secure? The Hidden Weaknesses of Two-Factor Authentication — The Export | Notavello",
+      "description": "How Google Authenticator sync, SMS, passkeys and hardware security keys compare, with real cybercrime statistics and practical advice.",
+      "canonical": "https://notavello.com/pages/blog/google-authenticator-sync-sms-passkeys-security-keys/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-12",
+      "bodyWords": 2055
+    },
+    {
       "route": "/pages/blog/google-drive-vs-onedrive-file-transfer-developers/",
       "file": "pages/blog/google-drive-vs-onedrive-file-transfer-developers/index.html",
       "title": "Google Drive vs OneDrive for Developers: Which Is Better for Sending Files to Yourself? — The Export | Notavello",
@@ -3950,7 +3967,7 @@
       "canonical": "https://notavello.com/pages/blog/google-passkey-cleanup/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 2,
+      "incomingLinks": 3,
       "lastmod": "2026-12-12",
       "bodyWords": 1059
     },
@@ -4142,7 +4159,7 @@
       "canonical": "https://notavello.com/pages/blog/how-a-password-manager-changes-everyday-account-security/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 2,
+      "incomingLinks": 3,
       "lastmod": "2026-10-19",
       "bodyWords": 748
     },
@@ -5392,7 +5409,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 659
+      "bodyWords": 652
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5404,7 +5421,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 659
+      "bodyWords": 666
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5416,7 +5433,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 678
+      "bodyWords": 680
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5428,7 +5445,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 684
+      "bodyWords": 680
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5440,7 +5457,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 649
+      "bodyWords": 655
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5452,7 +5469,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 665
+      "bodyWords": 664
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5464,7 +5481,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 694
+      "bodyWords": 693
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5476,7 +5493,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 757
+      "bodyWords": 745
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5488,7 +5505,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 824
+      "bodyWords": 831
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5500,7 +5517,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 847
+      "bodyWords": 838
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5512,7 +5529,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 725
+      "bodyWords": 722
     },
     {
       "route": "/pages/blog/page-20/",
@@ -5524,7 +5541,7 @@
       "inSitemap": true,
       "incomingLinks": 1,
       "lastmod": "2026-12-12",
-      "bodyWords": 470
+      "bodyWords": 516
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5548,7 +5565,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 695
+      "bodyWords": 704
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5560,7 +5577,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 678
+      "bodyWords": 673
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5572,7 +5589,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 650
+      "bodyWords": 644
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5584,7 +5601,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 657
+      "bodyWords": 661
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5608,7 +5625,7 @@
       "inSitemap": true,
       "incomingLinks": 2,
       "lastmod": "2026-12-12",
-      "bodyWords": 645
+      "bodyWords": 649
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -6998,7 +7015,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 117
     },
@@ -7010,7 +7027,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 509
     },
@@ -7022,7 +7039,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 219
     },
@@ -7034,7 +7051,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 320
     },
@@ -7046,7 +7063,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 170
     },
@@ -7082,7 +7099,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 697
     },
@@ -7094,7 +7111,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 277
     },
@@ -7118,7 +7135,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 333
     },
@@ -7562,7 +7579,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 432,
+      "incomingLinks": 433,
       "lastmod": "2026-12-12",
       "bodyWords": 107
     }

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Is Google Authenticator Really Secure? The Hidden Weaknesses of Two-Factor Authentication — The Export | Notavello</title>
+<meta name="description" content="How Google Authenticator sync, SMS, passkeys and hardware security keys compare, with real cybercrime statistics and practical advice."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://notavello.com/pages/blog/google-authenticator-sync-sms-passkeys-security-keys/"/>
+<meta property="og:type" content="article"/>
+<meta property="article:published_time" content="2026-12-12T21:37:00.462Z"/>
+<meta property="article:modified_time" content="2026-12-12T21:37:00.462Z"/>
+<meta name="notavello:published_at" content="2026-12-12T21:37:00.462Z"/>
+<meta property="og:url" content="https://notavello.com/pages/blog/google-authenticator-sync-sms-passkeys-security-keys/"/>
+<meta property="og:title" content="Is Google Authenticator Really Secure? The Hidden Weaknesses of Two-Factor Authentication"/>
+<meta property="og:description" content="How Google Authenticator sync, SMS, passkeys and hardware security keys compare, with real cybercrime statistics and practical advice."/>
+<meta property="og:site_name" content="Notavello"/>
+<meta property="og:image" content="https://notavello.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Is Google Authenticator Really Secure? The Hidden Weaknesses of Two-Factor Authentication"/>
+<meta name="twitter:description" content="How Google Authenticator sync, SMS, passkeys and hardware security keys compare, with real cybercrime statistics and practical advice."/>
+<meta name="twitter:image" content="https://notavello.com/og-image.png"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Is Google Authenticator Really Secure? The Hidden Weaknesses of Two-Factor Authentication",
+  "description": "How Google Authenticator sync, SMS, passkeys and hardware security keys compare, with real cybercrime statistics and practical advice.",
+  "url": "https://notavello.com/pages/blog/google-authenticator-sync-sms-passkeys-security-keys/",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://notavello.com/pages/blog/google-authenticator-sync-sms-passkeys-security-keys/" },
+  "image": "https://notavello.com/og-image.png",
+  "datePublished": "2026-12-12T21:37:00.462Z",
+  "dateModified": "2026-12-12T21:37:00.462Z",
+  "author": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com" },
+  "publisher": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com", "logo": { "@type": "ImageObject", "url": "https://notavello.com/og-image.png" } }
+}
+</script>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #F0F4FF; --surface: #FFFFFF; --surface2: #F8FAFF;
+  --ink: #0F172A; --ink-muted: #64748B; --ink-faint: #94A3B8;
+  --accent: #4F46E5; --accent2: #7C3AED; --accent-light: #EEF2FF;
+  --green: #059669; --green-light: #D1FAE5;
+  --border: #E2E8F0; --radius: 20px; --radius-sm: 12px;
+  --shadow: 0 2px 8px rgba(15,23,42,0.06), 0 8px 32px rgba(15,23,42,0.08);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Sora', sans-serif; min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79,70,229,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 110%, rgba(124,58,237,0.08) 0%, transparent 60%);
+}
+.header { background: rgba(255,255,255,0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 16px 36px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+.logo { font-family: 'Sora', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-icon { width: 32px; height: 32px; background: linear-gradient(135deg, var(--accent), var(--accent2)); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.85rem; box-shadow: 0 2px 8px rgba(79,70,229,0.35); }
+.logo span { color: var(--accent); }
+.header-login { font-family: 'Sora', sans-serif; font-size: 0.82rem; font-weight: 600; color: var(--accent); text-decoration: none; padding: 7px 18px; border: 1.5px solid rgba(79,70,229,0.3); border-radius: 8px; background: var(--accent-light); transition: background 0.15s; }
+.header-login:hover { background: #e0e7ff; border-color: var(--accent); }
+.main { max-width: 680px; margin: 0 auto; padding: 64px 24px 100px; }
+.post-nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; row-gap: 8px; }
+.post-nav-top { margin-bottom: 40px; }
+.post-nav-bottom { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+.post-nav a { display: inline-flex; align-items: center; gap: 6px; font-size: 0.92rem; font-weight: 600; color: var(--ink-muted); text-decoration: none; padding: 12px 14px; border-radius: var(--radius-sm); white-space: nowrap; transition: color 0.15s, background 0.15s; }
+.post-nav a:hover { color: var(--accent); background: var(--accent-light); }
+.post-nav a:first-child { padding-left: 0; }
+.post-nav a:last-child { padding-right: 0; justify-content: flex-end; }
+.post-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.post-tag { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; background: var(--accent-light); color: var(--accent); padding: 4px 10px; border-radius: 20px; }
+.post-date { font-size: 0.78rem; color: var(--ink-faint); }
+.post-title { font-family: 'Lora', serif; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 600; color: var(--ink); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 20px; }
+.post-lede { font-size: 1.05rem; color: var(--ink-muted); line-height: 1.75; margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+.post-body { font-size: 0.95rem; line-height: 1.85; color: var(--ink); }
+.post-body h2 { font-family: 'Lora', serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); margin: 44px 0 16px; letter-spacing: -0.01em; }
+.post-body p { margin-bottom: 20px; color: var(--ink-muted); }
+.post-body p strong { color: var(--ink); font-weight: 600; }
+.post-body ul { margin: 0 0 20px 20px; color: var(--ink-muted); }
+.post-body ul li { margin-bottom: 8px; line-height: 1.7; }
+.callout { background: var(--accent-light); border-left: 3px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 18px 22px; margin: 32px 0; font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+.post-footer { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.post-footer-label { font-size: 0.8rem; color: var(--ink-faint); }
+.btn-export { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: white; font-family: 'Sora', sans-serif; font-size: 0.85rem; font-weight: 600; border-radius: var(--radius-sm); text-decoration: none; box-shadow: 0 4px 14px rgba(79,70,229,0.3); transition: opacity 0.2s; }
+.btn-export:hover { opacity: 0.9; }
+.site-footer { border-top: 1px solid var(--border); padding: 32px 36px; margin-top: 48px; background: var(--surface); }
+.site-footer-inner { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+.footer-nav-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-faint); width: 100%; margin-bottom: 4px; }
+.footer-nav a { font-size: 0.8rem; color: var(--ink-muted); text-decoration: none; transition: color 0.15s; }
+.footer-nav a:hover { color: var(--accent); }
+.footer-nav-divider { color: var(--border); font-size: 0.8rem; }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 16px; border-top: 1px solid var(--border); }
+.footer-copy { font-size: 0.75rem; color: var(--ink-faint); }
+.footer-legal { display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-legal a { font-size: 0.75rem; color: var(--ink-faint); text-decoration: none; }
+.footer-legal a:hover { color: var(--accent); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.main { animation: fadeUp 0.6s ease both; }
+@media (max-width: 600px) { .header { padding: 14px 20px; } .main { padding: 40px 16px 80px; } .post-nav a { padding: 12px 8px; font-size: 0.88rem; } }
+.post-body table th, .post-body table td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+.post-body table thead th { background: var(--accent-light); color: var(--ink); }
+.post-body table tbody th { font-weight: 500; }
+</style>
+</head>
+<body>
+
+<!--HEADER-->
+
+<main class="main">
+
+  <nav class="post-nav post-nav-top">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+  <div class="post-meta">
+    <span class="post-tag">Security</span>
+    <span class="post-date">December 12, 2026</span>
+  </div>
+
+  <h1 class="post-title">Is Google Authenticator Really Secure? The Hidden Weaknesses of Two-Factor Authentication</h1>
+
+  <p class="post-lede">Two-factor authentication is not one uniform layer of protection. A stolen phone, a compromised Google account, or a convincing phishing page can undermine some methods. Here is what actually changes when you use a separate physical security key.</p>
+
+  <div class="post-body">
+
+    <h2>One Google account, many devices: the convenience trade-off</h2>
+    <p>Google Authenticator generates time-based six-digit codes for everything from email to investment accounts. They usually change every 30 seconds, and the app works without mobile service or an internet connection.</p>
+    <p>Google introduced cloud synchronization to make replacing a phone easier. Its <a href="https://support.google.com/accounts/answer/1066447">official Authenticator documentation</a> confirms that codes saved to a Google account automatically synchronize when that account is selected in the Authenticator app on a new device. That can be a welcome backup if a phone breaks. It also changes the security model.</p>
+    <p>Imagine a household with a main smartphone, a spare travel phone, an old Android phone and a tablet, all connected to the same Google account. If a criminal obtains an unlocked device, or can unlock it, they may be able to open Authenticator or install it and select the already signed-in Google account. Depending on Google's security checks and the device's configuration, the synchronized codes may become accessible without the person having the original phone. Possession of a locked phone alone does not mean that this will happen, and a fresh sign-in may require verification.</p>
+    <div class="callout"><strong>The important distinction:</strong> The six-digit codes are not magically less secure because they are synchronized. What changes is how many devices and accounts must remain secure to protect the underlying secrets. One compromised device could expose authentication codes for several otherwise unrelated services.</div>
+    <p>Google says the codes are encrypted in transit and in its storage. That is a worthwhile safeguard, but encryption at rest is not a substitute for protecting access to an authenticated account. The app also provides an optional Privacy Screen, requiring device verification before it opens. It can protect against someone briefly borrowing an unlocked phone, but it may not stop someone who knows the same device PIN.</p>
+    <p>Users who want greater separation can choose <em>Use Authenticator without an account</em>. This keeps the codes locally instead of synchronizing them through Google. Verify recovery options before switching: Google warns that switching removes cloud-saved codes from other devices. Keep secure offline backup codes where available, and replace authentication secrets if there is reason to believe they were copied.</p>
+
+    <h2>Why a code that changes every 30 seconds can still be stolen</h2>
+    <p>Authenticator apps resist SIM swapping because they do not rely on your telephone number. They also make a stolen password substantially less useful. But a fraudulent sign-in page can ask for a genuine six-digit code and misuse it before it expires. A code's short lifetime does not bind it to the actual website.</p>
+    <p>The <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">National Institute of Standards and Technology's digital identity guidelines</a> accordingly classify one-time passwords entered by hand as not phishing-resistant. This applies whether the authenticator is synchronized, stored locally or implemented with a code-generating hardware token.</p>
+
+    <h2>Text messages and telephone calls are weaker than most people expect</h2>
+    <p>SMS verification is easy to understand and is normally better than having no second factor. It is also dependent on the telephone company and on the security of your number.</p>
+    <ul><li><strong>SIM swapping:</strong> A criminal takes control of a telephone number, allowing them to receive incoming texts and calls.</li><li><strong>Interception:</strong> Telecommunications infrastructure can be compromised. SMS is not end-to-end encrypted.</li><li><strong>Phishing:</strong> A fraudulent site or caller may persuade someone to disclose the code.</li><li><strong>Physical access:</strong> Messages may be readable on a stolen, unlocked phone or its lock screen if previews are enabled.</li><li><strong>Account recovery:</strong> A service may offer a text message as a fallback even after stronger verification is enabled.</li></ul>
+    <p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) <a href="https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf">recommends avoiding SMS authentication for highly targeted individuals</a>. Its guidance favors FIDO phishing-resistant authentication. Where a service offers no better option, however, keeping SMS enabled is usually preferable to abandoning MFA altogether.</p>
+
+    <h2>How much money is being lost?</h2>
+    <p>The FBI's <a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf">2025 Internet Crime Report</a>, published in 2026, recorded 1,008,597 complaints and $20.877 billion in reported losses, up 26% compared with 2024. This covers many types of internet crime, not only account hijacking.</p>
+    <div style="overflow-x:auto;margin:0 0 24px;"><table style="border-collapse:collapse;width:100%;font-size:.86rem;min-width:480px;"><caption style="text-align:left;font-weight:600;margin-bottom:8px;">FBI IC3: reported complaints and losses, 2023–2025</caption><thead><tr><th scope="col">Category</th><th scope="col">2023</th><th scope="col">2024</th><th scope="col">2025</th></tr></thead><tbody><tr><th scope="row">Phishing/spoofing complaints</th><td>298,878</td><td>193,407</td><td>191,561</td></tr><tr><th scope="row">Phishing/spoofing losses</th><td>$18.7M</td><td>$70.0M</td><td>$215.8M</td></tr><tr><th scope="row">SIM swap complaints</th><td>1,075</td><td>982</td><td>971</td></tr><tr><th scope="row">SIM swap losses</th><td>$48.8M</td><td>$26.0M</td><td>$17.4M</td></tr><tr><th scope="row">Personal data breach complaints</th><td>55,851</td><td>64,882</td><td>67,456</td></tr><tr><th scope="row">Identity theft complaints</th><td>19,778</td><td>21,403</td><td>31,675</td></tr></tbody></table></div>
+    <p>Reported phishing losses grew more than elevenfold between 2023 and 2025 even as the number of complaints decreased. SIM-swapping losses averaged roughly $17,885 per 2025 complaint. Neither category measures the total number of attacks that occurred, and neither identifies how many incidents involved Google specifically.</p>
+    <p>Another perspective comes from the <a href="https://www.verizon.com/business/resources/reports/dbir/">2026 Verizon Data Breach Investigations Report</a>, based on 2025 data. Among a sample of 20,023 breaches excluding errors and misuse, 31% began with software vulnerability exploitation, 16% with phishing and 13% with credential abuse. These are organizational breach statistics, not an individual account's odds of being hacked. They do demonstrate why updating software matters even when authentication is strong.</p>
+
+    <h2>How well have different methods worked?</h2>
+    <p>A year-long <a href="https://security.googleblog.com/2019/05/new-research-how-effective-is-basic.html">Google study published in 2019</a>, conducted with researchers at New York University and the University of California, San Diego, examined account hijacking protections. For the device-based challenges observed, the following outcomes were reported:</p>
+    <div style="overflow-x:auto;margin:0 0 24px;"><table style="border-collapse:collapse;width:100%;font-size:.88rem;min-width:390px;"><caption style="text-align:left;font-weight:600;margin-bottom:8px;">Historical proportion of attacks blocked in the Google study</caption><thead><tr><th scope="col">Attack type</th><th scope="col">SMS challenge</th><th scope="col">On-device prompt</th></tr></thead><tbody><tr><th scope="row">Automated bots</th><td>100%</td><td>100%</td></tr><tr><th scope="row">Mass phishing</th><td>96%</td><td>99%</td></tr><tr><th scope="row">Targeted attacks</th><td>76%</td><td>90%</td></tr></tbody></table></div>
+    <p>Among comparable targeted attacks in that historical study, 24 out of 100 would not have been blocked by the SMS challenge, versus 10 out of 100 by the device prompt. Google also reported no successful targeted phishing against its observed users who exclusively used security keys. That is not a guarantee of perfect security, and the study is not a measurement of 2026 attack techniques or a person's annual risk.</p>
+    <p>Google prompts are generally an improvement over SMS. However, people may approve an unexpected alert by mistake or because a criminal repeatedly sends requests. Number matching reduces accidental approvals but is still not equivalent to phishing-resistant authentication, as <a href="https://www.cisa.gov/sites/default/files/publications/fact-sheet-implement-number-matching-in-mfa-applications-508c.pdf">CISA explains</a>.</p>
+
+    <h2>Passkeys, physical keys and the problem of a stolen phone</h2>
+    <p>Passkeys and hardware security keys use cryptographic authentication instead of codes that can be copied into a fraudulent page. The legitimate website is part of the authentication protocol: a lookalike domain cannot obtain a valid sign-in response for the real site in the ordinary phishing scenario.</p>
+    <p>There is still an important distinction between synchronized passkeys, passkeys confined to a particular device, and an external FIDO2 key. Synced passkeys are designed to be phishing-resistant, but the account and device system that distributes them must be protected. Google itself <a href="https://support.google.com/accounts/answer/13548313">warns that anyone who can unlock a device containing a passkey may be able to access the associated Google account</a>, even after signing out. Our guide to <a href="/pages/blog/google-passkey-cleanup/">reviewing Google's passkeys and old devices</a> explains why the device list deserves attention.</p>
+    <p>A separate hardware key such as a YubiKey or Google Titan, when used in FIDO2/WebAuthn mode with an appropriately protected credential, adds a valuable separation. A criminal who takes an old phone has not automatically taken the independent hardware key. Its private authentication credential does not have to be copied to every phone. The brand is not the essential part; the phishing-resistant FIDO implementation and configuration are.</p>
+    <p>This does not make a YubiKey invincible. A thief who steals an active session or gets into already-unlocked email may not need to authenticate again. Malware can cause damage after login. A weak SMS fallback or recovery procedure can negate the benefit of the hardware key. And losing the only registered key can lock its owner out.</p>
+
+    <h2>Which authentication method is strongest?</h2>
+    <div style="overflow-x:auto;margin:0 0 24px;"><table style="border-collapse:collapse;width:100%;font-size:.85rem;min-width:470px;"><caption style="text-align:left;font-weight:600;margin-bottom:8px;">Qualitative comparison, assuming properly configured accounts</caption><thead><tr><th scope="col">Method</th><th scope="col">Relative protection</th><th scope="col">Principal limitation</th></tr></thead><tbody><tr><th scope="row">Password alone</th><td>Weakest</td><td>Phishing, reuse and credential breaches</td></tr><tr><th scope="row">Email verification</th><td>Limited</td><td>Depends on email access</td></tr><tr><th scope="row">SMS / voice code</th><td>Limited</td><td>SIM swaps, interception, phishing</td></tr><tr><th scope="row">Phone prompts</th><td>Moderate</td><td>Accidental approvals, device access</td></tr><tr><th scope="row">Synced Authenticator</th><td>Good</td><td>Phishing, device and cloud-account exposure</td></tr><tr><th scope="row">Local Authenticator</th><td>Good</td><td>Phishing, device theft or loss</td></tr><tr><th scope="row">Synced passkey</th><td>Very strong</td><td>Compromised device or sync account</td></tr><tr><th scope="row">Device-bound passkey</th><td>Very strong</td><td>Device compromise or loss</td></tr><tr><th scope="row">Separate FIDO2 hardware key</th><td>Among the strongest</td><td>Key theft/loss, recovery and session risks</td></tr></tbody></table></div>
+    <p>This is a comparative assessment, not measured universal protection percentages. A well-secured synchronized passkey can be more resistant to remote phishing than a local six-digit authenticator. Local storage offers a different advantage: isolation from the synchronization account.</p>
+
+    <h2>Does having more money make you a bigger target?</h2>
+    <p>Many phishing campaigns are indiscriminate. A criminal can send messages to thousands of people without knowing whether any of them has money. Other attacks are targeted because a potential victim appears to offer an unusually valuable payoff. The <a href="https://www.fbi.gov/contact-us/field-offices/sanfrancisco/news/press-releases/fbi-san-francisco-warns-the-public-of-the-dangers-of-sim-swapping">FBI has warned of SIM-swapping attacks targeting cryptocurrency holders</a>. Publicly discussing investments, owning a business, or controlling financial accounts can make someone an attractive target. Perceived wealth matters too; a criminal does not need a verified balance to decide to try.</p>
+    <p>The FBI's 2025 report also shows that the financial consequences differ substantially among age groups. Dividing its reported losses by complaint counts produces these approximate averages:</p>
+    <div style="overflow-x:auto;margin:0 0 24px;"><table style="border-collapse:collapse;width:100%;font-size:.88rem;min-width:330px;"><caption style="text-align:left;font-weight:600;margin-bottom:8px;">2025 FBI reported loss per complaint, by age</caption><thead><tr><th scope="col">Age</th><th scope="col">Average loss</th></tr></thead><tbody><tr><th scope="row">Under 20</th><td>$2,147</td></tr><tr><th scope="row">20–29</th><td>$5,025</td></tr><tr><th scope="row">30–39</th><td>$11,367</td></tr><tr><th scope="row">40–49</th><td>$17,704</td></tr><tr><th scope="row">50–59</th><td>$29,452</td></tr><tr><th scope="row">60 and older</th><td>$38,501</td></tr></tbody></table></div>
+    <p>People aged 60 and over reported roughly $7.75 billion in losses. Their mean loss per complaint was more than seven times that of people aged 20–29. The figures include many different scams, and they are not proof that age or wealth causes targeting. There is no reliable public dataset giving a person's annual Google-account takeover probability by net worth.</p>
+    <p>One useful way to think about your own exposure is to estimate the assets reachable through compromised accounts. If 25% of $10,000 in accessible assets were exposed in a hypothetical incident, the potential loss would be $2,500; on $250,000 it would be $62,500. The 25% is an illustration, not a breach probability or forecast. Withdrawal limits, separate security protections and fraud recovery can change the actual outcome. Someone with only $2,000 in savings could nevertheless be devastated by losing it.</p>
+
+    <h2>What to do today</h2>
+    <ul><li>Review your signed-in devices at <a href="https://myaccount.google.com/security">Google Account Security</a>. Remove old, shared or unused devices, and review their passkeys and active sessions.</li><li>Use strong, unique passwords for important accounts. Our <a href="/pages/blog/how-a-password-manager-changes-everyday-account-security/">guide to password managers</a> explains how to reduce password reuse.</li><li>Turn on Google Authenticator's Privacy Screen; consider local-only codes with a safe recovery plan if separation is more important than synchronization.</li><li>Prefer FIDO2 security keys or passkeys for your primary email, important financial accounts and any service controlling account recovery. Register a second hardware key and store it separately.</li><li>Review SMS fallbacks. Disable them only when a safer alternative and dependable recovery are available. Ask your carrier about a number-transfer lock and account PIN.</li><li>Store recovery codes offline in a safe place. Never keep every means of recovery in the same phone or cloud account.</li><li>If a device is stolen, use a trusted device to revoke its sessions, remove its credentials, remotely lock or erase it where possible, and rotate exposed authenticator secrets.</li></ul>
+    <p>For people who face elevated risk, Google's free <a href="https://landing.google.com/advancedprotection/">Advanced Protection Program</a> requires phishing-resistant sign-in options, limits third-party access and tightens account recovery. For a user who can manage two separately stored physical keys, this can be a particularly strong arrangement.</p>
+
+    <h2>The bottom line</h2>
+    <p>Google Authenticator is a useful security tool. Synchronization is neither an automatic vulnerability nor an automatic improvement: it trades some independence for easier recovery. SMS is better than no second factor but has substantial weaknesses. Passkeys resist common phishing attacks, and a separate hardware key provides additional isolation from the phone itself.</p>
+    <p>The objective is not to assume that one brand or one device will protect everything. It is to configure your accounts so that taking one phone, stealing one password or compromising one email account does not automatically provide access to your entire financial and digital life.</p>
+
+  </div>
+
+  <div class="post-footer">
+    <span class="post-footer-label">Looking for more AI tools?</span>
+    <a class="btn-export" href="/">See our free AI tools →</a>
+  </div>
+
+  <nav class="post-nav post-nav-bottom">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+</main>
+
+<!--FOOTER-->
+
+</body>
+</html>
