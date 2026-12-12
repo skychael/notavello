@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T04:17:22.486Z",
-  "latest_success_at": "2026-12-12T04:17:22.486Z",
+  "generated_at": "2026-12-12T20:49:26.374Z",
+  "latest_success_at": "2026-12-12T20:49:26.374Z",
   "status": "ok",
   "items": [
     {
@@ -9,25 +9,25 @@
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-12T03:40:49.000Z",
+      "published_at": "2026-12-12T20:46:08.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "04eec0698f9321a3",
-      "title": "Flood Warning issued December 11 at 9:12PM EST by NWS Melbourne FL",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0275e137bef1d41019b65a9db553ac23c62d63e6.001.1.cap",
-      "publisher": "National Weather Service",
-      "published_at": "2026-12-12T02:12:00.000Z",
-      "topic": "Flooding",
+      "id": "20010a07739c96ae",
+      "title": "SPC Dec 12, 2026 1930 UTC Day 3 Severe Thunderstorm Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day3otlk_1930.html",
+      "publisher": "Storm Prediction Center",
+      "published_at": "2026-12-12T19:36:50.000Z",
+      "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "18ea47240f2a4227",
-      "title": "Flood Warning issued December 11 at 9:10PM EST by NWS Melbourne FL",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.411b094045cf01e7ef30f7a36f0cdbe9fbc92f09.001.1.cap",
+      "id": "ae5c14ff3fe5bfdf",
+      "title": "Flood Warning issued December 12 at 10:17AM EST by NWS Melbourne FL",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a728887a62aa325d56d02ea2f0a919a51fc8444d.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2026-12-12T02:10:00.000Z",
+      "published_at": "2026-12-12T15:17:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     }
