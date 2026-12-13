@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T20:49:26.374Z",
-  "latest_success_at": "2026-12-12T20:49:26.374Z",
+  "generated_at": "2026-12-13T09:07:59.802Z",
+  "latest_success_at": "2026-12-13T09:07:59.802Z",
   "status": "ok",
   "items": [
     {
@@ -9,25 +9,25 @@
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-12T20:46:08.000Z",
+      "published_at": "2026-12-13T09:06:13.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "20010a07739c96ae",
-      "title": "SPC Dec 12, 2026 1930 UTC Day 3 Severe Thunderstorm Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day3otlk_1930.html",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-12T19:36:50.000Z",
-      "topic": "Hurricane",
-      "status": "ok"
-    },
-    {
-      "id": "ae5c14ff3fe5bfdf",
-      "title": "Flood Warning issued December 12 at 10:17AM EST by NWS Melbourne FL",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a728887a62aa325d56d02ea2f0a919a51fc8444d.001.1.cap",
+      "id": "e06a990970b3cd33",
+      "title": "Flood Warning issued December 12 at 8:55PM EST by NWS Melbourne FL",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.52d961600887e5254421454f4fb8c441a17d5342.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2026-12-12T15:17:00.000Z",
+      "published_at": "2026-12-13T01:55:00.000Z",
+      "topic": "Flooding",
+      "status": "ok"
+    },
+    {
+      "id": "1e5464f205b974e1",
+      "title": "Flood Warning issued December 12 at 8:35PM EST by NWS Melbourne FL",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eda4236cbadf0d34d7abe1a3cc9483ec821b63a9.001.1.cap",
+      "publisher": "National Weather Service",
+      "published_at": "2026-12-13T01:35:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     }
