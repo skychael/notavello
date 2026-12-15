@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Hackers Exploit Microsoft Flaw To Target U.S. Government Servers — The Export | Notavello</title>
+<meta name="description" content="Hackers targeted U.S. government servers through Microsoft IIS flaws. Why fast patching matters to public services and your accounts."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://notavello.com/pages/blog/microsoft-iis-flaw-government-agencies-cyberattack/"/>
+<meta property="og:type" content="article"/>
+<meta property="article:published_time" content="2026-12-15T20:46:23.109Z"/>
+<meta property="article:modified_time" content="2026-12-15T20:46:23.109Z"/>
+<meta name="notavello:published_at" content="2026-12-15T20:46:23.109Z"/>
+<meta property="og:url" content="https://notavello.com/pages/blog/microsoft-iis-flaw-government-agencies-cyberattack/"/>
+<meta property="og:title" content="Hackers Exploit Microsoft Flaw To Target U.S. Government Servers"/>
+<meta property="og:description" content="Hackers targeted U.S. government servers through Microsoft IIS flaws. Why fast patching matters to public services and your accounts."/>
+<meta property="og:site_name" content="Notavello"/>
+<meta property="og:image" content="https://notavello.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Hackers Exploit Microsoft Flaw To Target U.S. Government Servers"/>
+<meta name="twitter:description" content="Hackers targeted U.S. government servers through Microsoft IIS flaws. Why fast patching matters to public services and your accounts."/>
+<meta name="twitter:image" content="https://notavello.com/og-image.png"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hackers Exploit Microsoft Flaw To Target U.S. Government Servers",
+  "description": "Hackers targeted U.S. government servers through Microsoft IIS flaws. Why fast patching matters to public services and your accounts.",
+  "url": "https://notavello.com/pages/blog/microsoft-iis-flaw-government-agencies-cyberattack/",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://notavello.com/pages/blog/microsoft-iis-flaw-government-agencies-cyberattack/" },
+  "image": "https://notavello.com/og-image.png",
+  "datePublished": "2026-12-15T20:46:23.109Z",
+  "dateModified": "2026-12-15T20:46:23.109Z",
+  "author": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com" },
+  "publisher": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com", "logo": { "@type": "ImageObject", "url": "https://notavello.com/og-image.png" } }
+}
+</script>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #F0F4FF; --surface: #FFFFFF; --surface2: #F8FAFF;
+  --ink: #0F172A; --ink-muted: #64748B; --ink-faint: #94A3B8;
+  --accent: #4F46E5; --accent2: #7C3AED; --accent-light: #EEF2FF;
+  --green: #059669; --green-light: #D1FAE5;
+  --border: #E2E8F0; --radius: 20px; --radius-sm: 12px;
+  --shadow: 0 2px 8px rgba(15,23,42,0.06), 0 8px 32px rgba(15,23,42,0.08);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Sora', sans-serif; min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79,70,229,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 110%, rgba(124,58,237,0.08) 0%, transparent 60%);
+}
+.header { background: rgba(255,255,255,0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 16px 36px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+.logo { font-family: 'Sora', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-icon { width: 32px; height: 32px; background: linear-gradient(135deg, var(--accent), var(--accent2)); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.85rem; box-shadow: 0 2px 8px rgba(79,70,229,0.35); }
+.logo span { color: var(--accent); }
+.header-login { font-family: 'Sora', sans-serif; font-size: 0.82rem; font-weight: 600; color: var(--accent); text-decoration: none; padding: 7px 18px; border: 1.5px solid rgba(79,70,229,0.3); border-radius: 8px; background: var(--accent-light); transition: background 0.15s; }
+.header-login:hover { background: #e0e7ff; border-color: var(--accent); }
+.main { max-width: 680px; margin: 0 auto; padding: 64px 24px 100px; }
+.post-nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; row-gap: 8px; }
+.post-nav-top { margin-bottom: 40px; }
+.post-nav-bottom { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+.post-nav a { display: inline-flex; align-items: center; gap: 6px; font-size: 0.92rem; font-weight: 600; color: var(--ink-muted); text-decoration: none; padding: 12px 14px; border-radius: var(--radius-sm); white-space: nowrap; transition: color 0.15s, background 0.15s; }
+.post-nav a:hover { color: var(--accent); background: var(--accent-light); }
+.post-nav a:first-child { padding-left: 0; }
+.post-nav a:last-child { padding-right: 0; justify-content: flex-end; }
+.post-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.post-tag { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; background: var(--accent-light); color: var(--accent); padding: 4px 10px; border-radius: 20px; }
+.post-date { font-size: 0.78rem; color: var(--ink-faint); }
+.post-title { font-family: 'Lora', serif; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 600; color: var(--ink); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 20px; }
+.post-lede { font-size: 1.05rem; color: var(--ink-muted); line-height: 1.75; margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+.post-body { font-size: 0.95rem; line-height: 1.85; color: var(--ink); }
+.post-body h2 { font-family: 'Lora', serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); margin: 44px 0 16px; letter-spacing: -0.01em; }
+.post-body p { margin-bottom: 20px; color: var(--ink-muted); }
+.post-body p strong { color: var(--ink); font-weight: 600; }
+.post-body ul { margin: 0 0 20px 20px; color: var(--ink-muted); }
+.post-body ul li { margin-bottom: 8px; line-height: 1.7; }
+.callout { background: var(--accent-light); border-left: 3px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 18px 22px; margin: 32px 0; font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+.post-footer { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.post-footer-label { font-size: 0.8rem; color: var(--ink-faint); }
+.btn-export { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: white; font-family: 'Sora', sans-serif; font-size: 0.85rem; font-weight: 600; border-radius: var(--radius-sm); text-decoration: none; box-shadow: 0 4px 14px rgba(79,70,229,0.3); transition: opacity 0.2s; }
+.btn-export:hover { opacity: 0.9; }
+.site-footer { border-top: 1px solid var(--border); padding: 32px 36px; margin-top: 48px; background: var(--surface); }
+.site-footer-inner { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+.footer-nav-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-faint); width: 100%; margin-bottom: 4px; }
+.footer-nav a { font-size: 0.8rem; color: var(--ink-muted); text-decoration: none; transition: color 0.15s; }
+.footer-nav a:hover { color: var(--accent); }
+.footer-nav-divider { color: var(--border); font-size: 0.8rem; }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 16px; border-top: 1px solid var(--border); }
+.footer-copy { font-size: 0.75rem; color: var(--ink-faint); }
+.footer-legal { display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-legal a { font-size: 0.75rem; color: var(--ink-faint); text-decoration: none; }
+.footer-legal a:hover { color: var(--accent); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.main { animation: fadeUp 0.6s ease both; }
+@media (max-width: 600px) { .header { padding: 14px 20px; } .main { padding: 40px 16px 80px; } .post-nav a { padding: 12px 8px; font-size: 0.88rem; } }
+</style>
+</head>
+<body>
+
+<!--HEADER-->
+
+<main class="main">
+
+  <nav class="post-nav post-nav-top">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+  <div class="post-meta">
+    <span class="post-tag">Tech</span>
+    <span class="post-date">December 15, 2026</span>
+  </div>
+
+  <h1 class="post-title">Hackers Exploit Microsoft Flaw To Target U.S. Government Servers</h1>
+
+  <p class="post-lede">A newly disclosed Microsoft server flaw has become the kind of cyber emergency that does not stay in the server room. Researchers say U.S. federal, state and local government systems were targeted within days.</p>
+
+  <div class="post-body">
+
+    <h2>What Happened</h2>
+    <p>On December 14, 2026, the Associated Press reported that several U.S. federal, state and local government agencies had been targeted in cyberattacks exploiting a recently disclosed vulnerability in Microsoft software. The report cited research from SOCRadar, Hudson Rock and Infrawatch, which said they found evidence of attacks against government-facing websites and servers. Infrawatch said hackers accessed more than 80 U.S. government servers over about 13 hours; SOCRadar said it found evidence of access to systems in more than 30 states. The affected systems were not all publicly named, and the full impact was not immediately clear, which is exactly the part that makes this story uncomfortable rather than cinematic. <a href="https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936">AP reported the government-targeting campaign on December 14, 2026</a>.</p><p>The vulnerability at the center of the first wave is tracked as CVE-2026-142748, also called NemesIIS. In plainer English: it affects some Microsoft web server setups using IIS and ASP.NET on the older .NET Framework. That matters because IIS servers are often the front door for websites, portals, forms, dashboards and internal applications. When that front door is connected to government services, a server problem can become a benefits problem, a permit problem, a records problem, or a public-facing outage.</p><p>Microsoft published guidance on December 11 saying it was tracking active exploitation of CVE-2026-142748 and a separate critical IIS vulnerability, CVE-2026-105519. Microsoft said CVE-2026-142748 was patched in its December 8 security updates, while CVE-2026-105519 received an out-of-band update on December 10. Microsoft also said detection coverage does not replace patching, which is the cybersecurity version of saying a smoke alarm is not a fire extinguisher. <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/">Microsoft’s December 11 guidance describes the two critical vulnerabilities and the required updates</a>.</p>
+
+    <div class="callout">
+      <strong>The bottom line:</strong> This is not a mysterious movie hack. It is the ugly modern pattern: a known flaw, public-facing servers, frantic patching, and public services caught in the blast radius.
+    </div>
+
+    <h2>Why This One Moved So Fast</h2>
+    <p>The speed is the story. Modern attackers do not need to sit in a dark room handcrafting every move like a villain with excellent posture. Once a serious flaw is disclosed, criminal and state-linked groups can scan the internet for exposed systems, test whether they are vulnerable, and reuse the same playbook at scale. That does not mean every affected server was fully compromised. It does mean the window between “patch available” and “attackers are trying it everywhere” has collapsed.</p><p>The U.K. National Cyber Security Centre warned on December 9 that it was aware of active exploitation of CVE-2026-142748 and urged organizations to take immediate action. The NCSC said successful exploitation could allow an unauthenticated attacker to remotely execute code on affected systems. That phrase sounds sterile until you translate it: in the wrong configuration, an attacker who can reach the exposed server may be able to make it run attacker-controlled commands. No helpful intern needs to click a fake invoice first. <a href="https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet">The U.K. NCSC urged immediate mitigation on December 9, 2026</a>.</p><p>California’s Cybersecurity Integration Center also issued an advisory on December 9 saying it had received reports of active exploitation affecting multiple entities in the government and education sectors. The advisory said any server hosting IIS with ASP.NET Framework enabled that had not received the December 8 .NET Framework security update should be patched and restarted immediately. Restarted, not gently sighed at. <a href="https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Update_TLP_CLEAR-Critical-Remote-Code-Execution-Vulnerability-in-Microsoft-ASP.NET-and-IIS.pdf">Cal-CSIC’s advisory warned of active exploitation in government and education environments</a>.</p>
+
+    <h2>The AI Detail Is Real, But It Needs Care</h2>
+    <p>Some reporting and Microsoft’s own blog tie this incident to a broader shift toward automated or agent-assisted intrusion workflows. AP described the campaign as AI-driven based on the researchers’ accounts. Microsoft said its threat intelligence analysts directly observed use of ARTEX, an agentic offensive framework, in many attacks exploiting CVE-2026-142748, alongside other unidentified frameworks. That is a serious statement. It is not the same as saying a magic robot hacked the government by itself.</p><p>The careful version is this: Microsoft and researchers say attackers are using tools that can automate parts of the intrusion process, including scanning, exploitation and post-breach activity. Automation makes attacks faster and more repeatable. It can also make the mess noisier, because more vulnerable systems get touched in less time. The danger for ordinary people is not that a science-fiction machine has become sentient and hates your DMV appointment. The danger is that old delays in patching now meet new speed in exploitation.</p><p>That is why this post is filed under Tech rather than turning the whole thing into AI fog. The concrete verified event is a cyberattack campaign against real government-facing systems using Microsoft server vulnerabilities. The AI-assisted tooling is part of the speed and scale story, but the immediate lesson is still painfully practical: known internet-facing flaws must be fixed fast, especially where public services and sensitive records sit behind them.</p>
+
+    <h2>Why A Government Server Problem Can Become Your Problem</h2>
+    <p>Most people do not know whether their state benefits portal, county records office, school district, court system or licensing site runs on IIS, and they should not have to know. That is the whole point of public digital infrastructure: you use the service, not the plumbing. But when the plumbing is attacked, the service can slow down, go offline, or start sending scary notices weeks later.</p><p>The first visible symptom may be boring: a portal unavailable for maintenance, longer call-center waits, a password reset demand, a delayed filing, a notice that “some systems” were affected, or a letter months later saying personal information may have been exposed. Cyber incidents often arrive in public as bureaucratic fog. Nobody wants to say too much while investigators are still figuring out what was touched. Unfortunately, attackers use the same fog for scams.</p><p>If you receive an email, text or call claiming to be from a government agency after an incident like this, treat urgency as suspicious. Do not use the link in the message. Go to the agency’s website yourself, use a saved bookmark, or call a number printed on an official card, bill or prior letter. If a caller pressures you to “verify” your Social Security number, bank details, benefits login or one-time code, hang up and contact the agency directly. The scam after the breach can hurt you even when the breach itself did not expose your data.</p><p>For a calmer routine, Notavello has a practical guide to checking suspicious messages here: <a href="/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/">a calm checklist for inspecting a suspicious message</a>. It is not glamorous. It is useful. Glamour has a poor security record.</p>
+
+    <h2>What Organizations Should Have Done Yesterday</h2>
+    <p>For businesses, schools, nonprofits and local agencies, this is a blunt reminder that “we patch monthly” is not always enough. When a vulnerability is known to be actively exploited, the calendar is not in charge anymore. The risk decides the schedule.</p><p>The immediate defensive actions in Microsoft’s guidance are specific: install the relevant updates for both CVEs, reboot affected servers, verify deployment, and investigate exposed servers for signs of compromise. Microsoft also warned that patching alone may not remove attacker access if secrets were already exposed, which means affected organizations may need deeper cleanup, key rotation and incident response rather than a cheerful green check mark in an update console.</p><p>Public-facing servers deserve special treatment because they are reachable from the internet. Asset inventories should identify which systems run IIS, ASP.NET and business-critical applications. Emergency patch procedures should say who can approve downtime, who verifies the patch, who checks logs afterward, and who tells customers what happened if the service was exposed. If that plan lives only in one administrator’s head, it is not a plan. It is a hostage situation with a badge lanyard.</p><p>Organizations should also rehearse public communications before the breach. People need to know whether services remain available, whether passwords must be changed, whether payment data or identity data was involved, and where official updates will appear. Silence creates a vacuum. Criminals love vacuums. They fill them with fake reset links.</p>
+
+    <h2>What You Can Do Now</h2>
+    <p>You cannot patch a county server from your couch. You can reduce the damage if your information or accounts are later pulled into the fallout.</p><ul><li><strong>Do not trust incident-themed messages automatically.</strong> If a message says a government portal, bank, school or health provider needs urgent verification, go to the official site yourself. Do not click the message link.</li><li><strong>Use unique passwords.</strong> If one reused password leaks, attackers try it elsewhere. A password manager is less annoying than cleaning up account takeover.</li><li><strong>Turn on multi-factor authentication.</strong> Use an authenticator app or security key where available. SMS codes are better than nothing, but stronger options are better.</li><li><strong>Watch government and financial accounts.</strong> Check benefits portals, tax accounts, bank accounts and credit card activity for changes you did not make.</li><li><strong>Freeze your credit if identity data is exposed.</strong> In the U.S., you can place free credit freezes with the major credit bureaus. This will not stop every form of fraud, but it makes new-account fraud harder.</li><li><strong>Keep copies of official notices.</strong> If an agency later confirms your data was involved, save the notice, case number, dates and any offered monitoring details.</li><li><strong>Ask vendors direct questions.</strong> If your workplace, school or local group runs a website or portal, ask whether internet-facing Microsoft servers received the December 2026 updates and whether exposed systems were checked afterward.</li></ul><p>The dull advice is the good advice here. Patch quickly. Verify directly. Use different passwords. Lock down accounts. Keep records. Cybersecurity rarely rewards drama. It rewards the person who did the boring thing before the exciting thing happened.</p>
+
+  </div>
+
+  <div class="post-footer">
+    <span class="post-footer-label">Looking for more AI tools?</span>
+    <a class="btn-export" href="/">See our free AI tools →</a>
+  </div>
+
+  <nav class="post-nav post-nav-bottom">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+</main>
+
+<!--FOOTER-->
+
+</body>
+</html>
