@@ -1,37 +1,37 @@
 {
   "schema_version": "1.0",
-  "date_key": "12-14",
-  "display_date": "December 14",
-  "generated_at": "2026-12-15T05:11:11.974Z",
+  "date_key": "12-15",
+  "display_date": "December 15",
+  "generated_at": "2026-12-16T03:44:54.838Z",
   "source": "Wikimedia On This Day",
   "selection_method": "deterministic_fallback",
   "items": [
     {
-      "candidate_id": "event-917764203f8e4c9f7e704534",
+      "candidate_id": "event-db154341e8143ddd29634a89",
       "type": "event",
-      "year": 1962,
-      "text": "NASA's Mariner 2 becomes the first spacecraft to fly by Venus.",
-      "article_title": "NASA",
-      "url": "https://en.wikipedia.org/wiki/NASA",
+      "year": 1965,
+      "text": "Project Gemini: Gemini 6A, crewed by Wally Schirra and Thomas Stafford, is launched from Cape Kennedy, Florida. Four orbits later, it achieves the first space rendezvous, with Gemini 7.",
+      "article_title": "Project Gemini",
+      "url": "https://en.wikipedia.org/wiki/Project_Gemini",
+      "category": "Science and technology"
+    },
+    {
+      "candidate_id": "event-cc614e2df3b354d2b212f5b7",
+      "type": "event",
+      "year": 1944,
+      "text": "World War II: a single-engine UC-64A Norseman aeroplane carrying United States Army Air Forces Major Glenn Miller is lost in a flight over the English Channel.",
+      "article_title": "Noorduyn Norseman",
+      "url": "https://en.wikipedia.org/wiki/Noorduyn_Norseman",
       "category": "World history"
     },
     {
-      "candidate_id": "event-e14b857693be81d77afb3a25",
+      "candidate_id": "event-a9c07e968eaf93af852a5810",
       "type": "event",
-      "year": 1913,
-      "text": "Haruna, the fourth and last Kongō-class ship, launches, eventually becoming one of the Japanese workhorses during World War I and World War II.",
-      "article_title": "Japanese battleship Haruna",
-      "url": "https://en.wikipedia.org/wiki/Japanese_battleship_Haruna",
+      "year": 1981,
+      "text": "A suicide car bombing targeting the Iraqi embassy in Beirut, Lebanon, levels the embassy and kills 61 people, including Iraq's ambassador to Lebanon. The attack is considered the first modern suicide bombing.",
+      "article_title": "1981 Iraqi embassy bombing in Beirut",
+      "url": "https://en.wikipedia.org/wiki/1981_Iraqi_embassy_bombing_in_Beirut",
       "category": "World history"
-    },
-    {
-      "candidate_id": "event-a9bb1790738147336e1b5b98",
-      "type": "event",
-      "year": 1963,
-      "text": "The dam containing the Baldwin Hills Reservoir bursts, killing five people and damaging hundreds of homes in Los Angeles, California.",
-      "article_title": "Baldwin Hills Dam disaster",
-      "url": "https://en.wikipedia.org/wiki/Baldwin_Hills_Dam_disaster",
-      "category": "Disasters and exploration"
     }
   ]
 }
