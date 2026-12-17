@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T12:47:40.976Z",
+  "generatedAt": "2026-12-17T07:40:20.389Z",
   "totals": {
-    "pages": 443,
-    "indexable": 438,
-    "articles": 361,
-    "sitemap": 438,
+    "pages": 445,
+    "indexable": 440,
+    "articles": 363,
+    "sitemap": 440,
     "errors": 0,
-    "warnings": 486
+    "warnings": 490
   },
   "errors": [],
   "warnings": [
@@ -1222,6 +1222,16 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/how-to-talk-with-kids-about-chatbots-and-what-to-share-with-them/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "topic-review",
+      "page": "/pages/blog/how-to-talk-with-kids-about-chatbots-and-what-to-share-with-them/",
+      "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/how-to-tell-when-you-are-talking-to-a-chatbot-instead-of-a-person/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -1669,6 +1679,16 @@
       "type": "template-pattern",
       "page": "/pages/blog/practical-checks-to-verify-local-ai-data-boundaries/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/principal-401k-suspicious-activity-blackout/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "topic-review",
+      "page": "/pages/blog/principal-401k-suspicious-activity-blackout/",
+      "detail": "title/description lacks a clear AI, software, or computing connection"
     },
     {
       "type": "template-pattern",
@@ -2450,7 +2470,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2474,7 +2494,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2582,7 +2602,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2594,9 +2614,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
-      "lastmod": "2026-12-15",
-      "bodyWords": 734
+      "incomingLinks": 445,
+      "lastmod": "2026-12-16",
+      "bodyWords": 732
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2606,7 +2626,7 @@
       "canonical": "https://notavello.com/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 11,
+      "incomingLinks": 12,
       "lastmod": "2026-10-20",
       "bodyWords": 1090
     },
@@ -3014,9 +3034,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 300,
-      "lastmod": "2026-12-15",
-      "bodyWords": 4505
+      "incomingLinks": 302,
+      "lastmod": "2026-12-16",
+      "bodyWords": 4534
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -4819,6 +4839,18 @@
       "bodyWords": 2199
     },
     {
+      "route": "/pages/blog/how-to-talk-with-kids-about-chatbots-and-what-to-share-with-them/",
+      "file": "pages/blog/how-to-talk-with-kids-about-chatbots-and-what-to-share-with-them/index.html",
+      "title": "How to talk with kids about chatbots and what to share with them — The Export | Notavello",
+      "description": "A practical guide for parents on discussing chatbots with children, covering strengths, common errors, and private details to avoid sharing.",
+      "canonical": "https://notavello.com/pages/blog/how-to-talk-with-kids-about-chatbots-and-what-to-share-with-them/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-16",
+      "bodyWords": 883
+    },
+    {
       "route": "/pages/blog/how-to-tell-when-you-are-talking-to-a-chatbot-instead-of-a-person/",
       "file": "pages/blog/how-to-tell-when-you-are-talking-to-a-chatbot-instead-of-a-person/index.html",
       "title": "How to tell when you are talking to a chatbot instead of a person — The Export | Notavello",
@@ -5535,8 +5567,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 639
+      "lastmod": "2026-12-16",
+      "bodyWords": 629
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5547,8 +5579,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 667
+      "lastmod": "2026-12-16",
+      "bodyWords": 675
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5559,8 +5591,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 657
+      "lastmod": "2026-12-16",
+      "bodyWords": 658
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5571,8 +5603,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 689
+      "lastmod": "2026-12-16",
+      "bodyWords": 684
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5583,8 +5615,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 672
+      "lastmod": "2026-12-16",
+      "bodyWords": 675
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5595,8 +5627,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 647
+      "lastmod": "2026-12-16",
+      "bodyWords": 650
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5607,8 +5639,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 686
+      "lastmod": "2026-12-16",
+      "bodyWords": 687
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5619,8 +5651,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 678
+      "lastmod": "2026-12-16",
+      "bodyWords": 682
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5631,8 +5663,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 810
+      "lastmod": "2026-12-16",
+      "bodyWords": 783
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5643,8 +5675,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 837
+      "lastmod": "2026-12-16",
+      "bodyWords": 830
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5655,7 +5687,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
+      "lastmod": "2026-12-16",
       "bodyWords": 740
     },
     {
@@ -5667,8 +5699,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 890
+      "lastmod": "2026-12-16",
+      "bodyWords": 889
     },
     {
       "route": "/pages/blog/page-21/",
@@ -5679,8 +5711,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": null,
-      "bodyWords": 75
+      "lastmod": "2026-12-16",
+      "bodyWords": 174
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5691,8 +5723,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 737
+      "lastmod": "2026-12-16",
+      "bodyWords": 739
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5703,8 +5735,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 755
+      "lastmod": "2026-12-16",
+      "bodyWords": 757
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5715,8 +5747,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 658
+      "lastmod": "2026-12-16",
+      "bodyWords": 660
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5727,8 +5759,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 658
+      "lastmod": "2026-12-16",
+      "bodyWords": 665
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5739,8 +5771,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 681
+      "lastmod": "2026-12-16",
+      "bodyWords": 672
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5751,8 +5783,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 638
+      "lastmod": "2026-12-16",
+      "bodyWords": 648
     },
     {
       "route": "/pages/blog/page-9/",
@@ -5763,8 +5795,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-15",
-      "bodyWords": 662
+      "lastmod": "2026-12-16",
+      "bodyWords": 657
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -5801,6 +5833,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-11-20",
       "bodyWords": 775
+    },
+    {
+      "route": "/pages/blog/principal-401k-suspicious-activity-blackout/",
+      "file": "pages/blog/principal-401k-suspicious-activity-blackout/index.html",
+      "title": "Principal Restores 401(k) Access After Suspicious Activity Forced A Blackout — The Export | Notavello",
+      "description": "Principal restored 401(k) access after suspicious activity froze retirement tools. What happened and what savers should check now.",
+      "canonical": "https://notavello.com/pages/blog/principal-401k-suspicious-activity-blackout/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-17",
+      "bodyWords": 1675
     },
     {
       "route": "/pages/blog/propane-is-the-rare-fuel-cushion-left/",
@@ -7190,7 +7234,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -7202,7 +7246,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -7214,7 +7258,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -7226,7 +7270,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -7238,7 +7282,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -7251,8 +7295,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-16",
-      "bodyWords": 903
+      "lastmod": "2026-12-17",
+      "bodyWords": 909
     },
     {
       "route": "/pages/sample",
@@ -7274,7 +7318,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -7286,7 +7330,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -7310,7 +7354,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7754,7 +7798,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 443,
+      "incomingLinks": 445,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
