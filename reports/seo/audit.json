@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T07:40:20.389Z",
+  "generatedAt": "2026-12-18T07:01:24.162Z",
   "totals": {
-    "pages": 445,
-    "indexable": 440,
-    "articles": 363,
-    "sitemap": 440,
+    "pages": 447,
+    "indexable": 442,
+    "articles": 365,
+    "sitemap": 442,
     "errors": 0,
-    "warnings": 490
+    "warnings": 493
   },
   "errors": [],
   "warnings": [
@@ -1212,6 +1212,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/how-to-spot-ai-written-product-reviews-before-you-buy/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/how-to-store-account-backup-codes-safely/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -1937,6 +1942,16 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/speechify-voice-cloning-safeguards-senate-probe/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "topic-review",
+      "page": "/pages/blog/speechify-voice-cloning-safeguards-senate-probe/",
+      "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/spr-below-300-million-barrels-diesel-price-risk/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2470,7 +2485,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2494,7 +2509,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2602,7 +2617,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2614,9 +2629,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
-      "lastmod": "2026-12-16",
-      "bodyWords": 732
+      "incomingLinks": 447,
+      "lastmod": "2026-12-17",
+      "bodyWords": 721
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2626,7 +2641,7 @@
       "canonical": "https://notavello.com/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 12,
+      "incomingLinks": 13,
       "lastmod": "2026-10-20",
       "bodyWords": 1090
     },
@@ -3034,9 +3049,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 302,
-      "lastmod": "2026-12-16",
-      "bodyWords": 4534
+      "incomingLinks": 304,
+      "lastmod": "2026-12-17",
+      "bodyWords": 4557
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -4815,6 +4830,18 @@
       "bodyWords": 753
     },
     {
+      "route": "/pages/blog/how-to-spot-ai-written-product-reviews-before-you-buy/",
+      "file": "pages/blog/how-to-spot-ai-written-product-reviews-before-you-buy/index.html",
+      "title": "How to spot AI-written product reviews before you buy — The Export | Notavello",
+      "description": "Learn to identify patterns in machine-generated reviews, understand platform labels, and focus on stronger signals when shopping online.",
+      "canonical": "https://notavello.com/pages/blog/how-to-spot-ai-written-product-reviews-before-you-buy/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-17",
+      "bodyWords": 832
+    },
+    {
       "route": "/pages/blog/how-to-store-account-backup-codes-safely/",
       "file": "pages/blog/how-to-store-account-backup-codes-safely/index.html",
       "title": "How to store account backup codes safely — The Export | Notavello",
@@ -5567,8 +5594,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 629
+      "lastmod": "2026-12-17",
+      "bodyWords": 622
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5579,8 +5606,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 675
+      "lastmod": "2026-12-17",
+      "bodyWords": 677
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5591,8 +5618,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 658
+      "lastmod": "2026-12-17",
+      "bodyWords": 650
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5603,8 +5630,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 684
+      "lastmod": "2026-12-17",
+      "bodyWords": 689
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5615,8 +5642,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 675
+      "lastmod": "2026-12-17",
+      "bodyWords": 678
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5627,8 +5654,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 650
+      "lastmod": "2026-12-17",
+      "bodyWords": 647
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5639,8 +5666,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 687
+      "lastmod": "2026-12-17",
+      "bodyWords": 682
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5651,8 +5678,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 682
+      "lastmod": "2026-12-17",
+      "bodyWords": 685
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5663,8 +5690,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 783
+      "lastmod": "2026-12-17",
+      "bodyWords": 777
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5675,8 +5702,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 830
+      "lastmod": "2026-12-17",
+      "bodyWords": 824
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5687,7 +5714,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
+      "lastmod": "2026-12-17",
       "bodyWords": 740
     },
     {
@@ -5699,8 +5726,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 889
+      "lastmod": "2026-12-17",
+      "bodyWords": 871
     },
     {
       "route": "/pages/blog/page-21/",
@@ -5711,8 +5738,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-16",
-      "bodyWords": 174
+      "lastmod": "2026-12-17",
+      "bodyWords": 278
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5723,8 +5750,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 739
+      "lastmod": "2026-12-17",
+      "bodyWords": 743
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5735,8 +5762,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 757
+      "lastmod": "2026-12-17",
+      "bodyWords": 754
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5747,8 +5774,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 660
+      "lastmod": "2026-12-17",
+      "bodyWords": 668
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5759,8 +5786,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 665
+      "lastmod": "2026-12-17",
+      "bodyWords": 666
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5771,8 +5798,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 672
+      "lastmod": "2026-12-17",
+      "bodyWords": 667
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5783,8 +5810,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 648
+      "lastmod": "2026-12-17",
+      "bodyWords": 653
     },
     {
       "route": "/pages/blog/page-9/",
@@ -5795,8 +5822,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-16",
-      "bodyWords": 657
+      "lastmod": "2026-12-17",
+      "bodyWords": 664
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -6217,6 +6244,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-07-22",
       "bodyWords": 1297
+    },
+    {
+      "route": "/pages/blog/speechify-voice-cloning-safeguards-senate-probe/",
+      "file": "pages/blog/speechify-voice-cloning-safeguards-senate-probe/index.html",
+      "title": "Speechify Tightens Voice Cloning After Senate Scam Probe — The Export | Notavello",
+      "description": "Speechify added voice-cloning safeguards after a Senate probe. Why fake voices are now a real fraud risk for families.",
+      "canonical": "https://notavello.com/pages/blog/speechify-voice-cloning-safeguards-senate-probe/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-18",
+      "bodyWords": 1578
     },
     {
       "route": "/pages/blog/spr-below-300-million-barrels-diesel-price-risk/",
@@ -7234,7 +7273,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -7246,7 +7285,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -7258,7 +7297,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -7270,7 +7309,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -7282,7 +7321,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -7295,8 +7334,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-17",
-      "bodyWords": 909
+      "lastmod": "2026-12-18",
+      "bodyWords": 915
     },
     {
       "route": "/pages/sample",
@@ -7318,7 +7357,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -7330,7 +7369,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -7354,7 +7393,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7798,7 +7837,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 445,
+      "incomingLinks": 447,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
