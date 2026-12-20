@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T06:49:19.135Z",
+  "generatedAt": "2026-12-20T06:56:55.484Z",
   "totals": {
-    "pages": 448,
-    "indexable": 443,
-    "articles": 366,
-    "sitemap": 443,
+    "pages": 450,
+    "indexable": 445,
+    "articles": 368,
+    "sitemap": 445,
     "errors": 0,
-    "warnings": 494
+    "warnings": 496
   },
   "errors": [],
   "warnings": [
@@ -783,6 +783,11 @@
     {
       "type": "template-pattern",
       "page": "/pages/blog/gr00t-1-7-unifies-humanoid-policy-development/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/greece-ai-assisted-cyberattack-government-logins/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
     {
@@ -2262,6 +2267,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/what-on-device-ai-means-for-your-privacy/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/what-quantization-changes-in-a-local-ai-model/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2490,7 +2500,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2514,7 +2524,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2622,7 +2632,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2634,9 +2644,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
-      "lastmod": "2026-12-18",
-      "bodyWords": 717
+      "incomingLinks": 450,
+      "lastmod": "2026-12-19",
+      "bodyWords": 712
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2646,7 +2656,7 @@
       "canonical": "https://notavello.com/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 14,
+      "incomingLinks": 15,
       "lastmod": "2026-10-20",
       "bodyWords": 1090
     },
@@ -3054,9 +3064,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 305,
-      "lastmod": "2026-12-18",
-      "bodyWords": 4571
+      "incomingLinks": 307,
+      "lastmod": "2026-12-19",
+      "bodyWords": 4590
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -3386,13 +3396,13 @@
       "route": "/pages/blog/claude-in-chrome-what-to-expect/",
       "file": "pages/blog/claude-in-chrome-what-to-expect/index.html",
       "title": "Handing the Mouse to an AI: What Claude in Chrome Actually Does (and How to Make It Stop) — The Export | Notavello",
-      "description": "Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, how the plan step works, and where the stop button is.",
+      "description": "Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, which permission mode to pick, and where the stop button is.",
       "canonical": "https://notavello.com/pages/blog/claude-in-chrome-what-to-expect/",
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-07-22",
-      "bodyWords": 1470
+      "lastmod": "2026-12-19",
+      "bodyWords": 1904
     },
     {
       "route": "/pages/blog/claude-max-model-power-guide/",
@@ -4137,6 +4147,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-07-18",
       "bodyWords": 1249
+    },
+    {
+      "route": "/pages/blog/greece-ai-assisted-cyberattack-government-logins/",
+      "file": "pages/blog/greece-ai-assisted-cyberattack-government-logins/index.html",
+      "title": "Greece Tightens Government Logins After AI-Assisted Cyberattack — The Export | Notavello",
+      "description": "Greece tightened public-service logins after an AI-assisted cyberattack. Why faster hacking now matters to ordinary users.",
+      "canonical": "https://notavello.com/pages/blog/greece-ai-assisted-cyberattack-government-logins/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-20",
+      "bodyWords": 1555
     },
     {
       "route": "/pages/blog/half-a-hormuz-is-still-a-fuel-bill/",
@@ -5599,8 +5621,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 626
+      "lastmod": "2026-12-19",
+      "bodyWords": 641
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5611,8 +5633,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 674
+      "lastmod": "2026-12-19",
+      "bodyWords": 661
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5623,8 +5645,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 657
+      "lastmod": "2026-12-19",
+      "bodyWords": 664
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5635,8 +5657,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 686
+      "lastmod": "2026-12-19",
+      "bodyWords": 684
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5647,8 +5669,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 681
+      "lastmod": "2026-12-19",
+      "bodyWords": 675
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5659,8 +5681,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 643
+      "lastmod": "2026-12-19",
+      "bodyWords": 645
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5671,8 +5693,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 677
+      "lastmod": "2026-12-19",
+      "bodyWords": 669
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5683,8 +5705,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 693
+      "lastmod": "2026-12-19",
+      "bodyWords": 698
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5695,8 +5717,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 767
+      "lastmod": "2026-12-19",
+      "bodyWords": 754
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5707,8 +5729,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 824
+      "lastmod": "2026-12-19",
+      "bodyWords": 826
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5719,8 +5741,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 741
+      "lastmod": "2026-12-19",
+      "bodyWords": 745
     },
     {
       "route": "/pages/blog/page-20/",
@@ -5731,8 +5753,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 871
+      "lastmod": "2026-12-19",
+      "bodyWords": 859
     },
     {
       "route": "/pages/blog/page-21/",
@@ -5743,8 +5765,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-18",
-      "bodyWords": 322
+      "lastmod": "2026-12-19",
+      "bodyWords": 419
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5755,8 +5777,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 739
+      "lastmod": "2026-12-19",
+      "bodyWords": 730
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5767,7 +5789,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-19",
       "bodyWords": 751
     },
     {
@@ -5779,8 +5801,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 676
+      "lastmod": "2026-12-19",
+      "bodyWords": 687
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5791,8 +5813,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 666
+      "lastmod": "2026-12-19",
+      "bodyWords": 677
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5803,8 +5825,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 662
+      "lastmod": "2026-12-19",
+      "bodyWords": 652
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5815,7 +5837,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-19",
       "bodyWords": 657
     },
     {
@@ -5827,8 +5849,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-18",
-      "bodyWords": 659
+      "lastmod": "2026-12-19",
+      "bodyWords": 655
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -6803,6 +6825,18 @@
       "bodyWords": 1074
     },
     {
+      "route": "/pages/blog/what-on-device-ai-means-for-your-privacy/",
+      "file": "pages/blog/what-on-device-ai-means-for-your-privacy/index.html",
+      "title": "What on-device AI means for your privacy — The Export | Notavello",
+      "description": "Learn how on-device AI keeps data local versus cloud processing, and simple ways to check which approach an app or feature uses on your phone or computer.",
+      "canonical": "https://notavello.com/pages/blog/what-on-device-ai-means-for-your-privacy/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-19",
+      "bodyWords": 728
+    },
+    {
       "route": "/pages/blog/what-quantization-changes-in-a-local-ai-model/",
       "file": "pages/blog/what-quantization-changes-in-a-local-ai-model/index.html",
       "title": "What Quantization Changes in a Local AI Model — The Export | Notavello",
@@ -6985,14 +7019,14 @@
     {
       "route": "/pages/blog/why-chatgpt-atlas-feels-so-good/",
       "file": "pages/blog/why-chatgpt-atlas-feels-so-good/index.html",
-      "title": "Why ChatGPT Atlas Feels So Good: The Browser Was the Product All Along — The Export | Notavello",
-      "description": "ChatGPT Atlas feels faster than an AI extension because it is a browser, not a bolt-on. Here is how it works and why agent mode clicks so well.",
+      "title": "Why ChatGPT Atlas Felt So Good, and Why That Didn't Save It — The Export | Notavello",
+      "description": "OpenAI retired its ChatGPT Atlas browser in August 2026. Here is what made it feel so good, what happened to it, and what former users should do now.",
       "canonical": "https://notavello.com/pages/blog/why-chatgpt-atlas-feels-so-good/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 2,
-      "lastmod": "2026-07-22",
-      "bodyWords": 1720
+      "incomingLinks": 3,
+      "lastmod": "2026-12-19",
+      "bodyWords": 1374
     },
     {
       "route": "/pages/blog/why-coffee-is-so-expensive-2026/",
@@ -7290,7 +7324,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -7302,7 +7336,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -7314,7 +7348,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -7326,7 +7360,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -7338,7 +7372,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -7351,8 +7385,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-19",
-      "bodyWords": 921
+      "lastmod": "2026-12-20",
+      "bodyWords": 927
     },
     {
       "route": "/pages/sample",
@@ -7374,7 +7408,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -7386,7 +7420,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -7410,7 +7444,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7854,7 +7888,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 448,
+      "incomingLinks": 450,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
