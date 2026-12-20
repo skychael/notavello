@@ -4,27 +4,28 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Handing the Mouse to an AI: What Claude in Chrome Actually Does (and How to Make It Stop) — The Export | Notavello</title>
-<meta name="description" content="Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, how the plan step works, and where the stop button is."/>
+<meta name="description" content="Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, which permission mode to pick, and where the stop button is."/>
 <meta name="robots" content="index, follow"/>
 <link rel="canonical" href="https://notavello.com/pages/blog/claude-in-chrome-what-to-expect/"/>
 <meta property="og:type" content="article"/>
 <meta property="og:url" content="https://notavello.com/pages/blog/claude-in-chrome-what-to-expect/"/>
 <meta property="og:title" content="Handing the Mouse to an AI: What Claude in Chrome Actually Does (and How to Make It Stop)"/>
-<meta property="og:description" content="Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, how the plan step works, and where the stop button is."/>
+<meta property="og:description" content="Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, which permission mode to pick, and where the stop button is."/>
 <meta property="og:site_name" content="Notavello"/>
 <meta property="og:image" content="https://notavello.com/og-image.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Handing the Mouse to an AI: What Claude in Chrome Actually Does (and How to Make It Stop)"/>
-<meta name="twitter:description" content="Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, how the plan step works, and where the stop button is."/>
+<meta name="twitter:description" content="Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, which permission mode to pick, and where the stop button is."/>
 <meta name="twitter:image" content="https://notavello.com/og-image.png"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Handing the Mouse to an AI: What Claude in Chrome Actually Does (and How to Make It Stop)",
-  "description": "Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, how the plan step works, and where the stop button is.",
+  "description": "Claude in Chrome clicks, types, and fills forms for you. What to expect, what it's good at, which permission mode to pick, and where the stop button is.",
   "url": "https://notavello.com/pages/blog/claude-in-chrome-what-to-expect/",
   "datePublished": "2026-06-10",
+  "dateModified": "2026-12-19",
   "publisher": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com" }
 }
 </script>
@@ -70,6 +71,7 @@ body {
 .post-body p strong { color: var(--ink); font-weight: 600; }
 .post-body ul { margin: 0 0 20px 20px; color: var(--ink-muted); }
 .post-body ul li { margin-bottom: 8px; line-height: 1.7; }
+.post-body a { color: var(--accent); }
 .callout { background: var(--accent-light); border-left: 3px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 18px 22px; margin: 32px 0; font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
 .post-footer { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
 .post-footer-label { font-size: 0.8rem; color: var(--ink-faint); }
@@ -110,65 +112,102 @@ body {
 
   <div class="post-meta">
     <span class="post-tag">AI Tools</span>
-    <span class="post-date">June 10, 2026</span>
+    <span class="post-date">June 10, 2026 · Updated December 19, 2026</span>
   </div>
 
   <h1 class="post-title">Handing the Mouse to an AI: What Claude in Chrome Actually Does (and How to Make It Stop)</h1>
 
-  <p class="post-lede">There's now a class of AI that doesn't just answer questions — it drives your browser. It clicks, types, scrolls, and fills out forms while you watch. I installed Claude in Chrome this week, got startled by it within five minutes, and learned the things nobody puts in the marketing copy. Here's the honest version.</p>
+  <p class="post-lede">There's now a class of AI that doesn't just answer questions — it drives your browser. It clicks, types, scrolls, and fills out forms while you watch. I installed Claude in Chrome in June, got startled by it within five minutes, and learned the things nobody puts in the marketing copy. The product has changed a lot since then, so here's the honest version, brought up to date.</p>
 
   <div class="post-body">
 
-    <h2>What Claude in Chrome actually is</h2>
-    <p>Claude in Chrome is a browser extension from Anthropic that puts Claude in a side panel of your browser — but unlike a normal chatbot, it can <strong>take actions on real web pages</strong>. You describe a task in plain English ("go through my email settings and check the forwarding rules") and Claude navigates the site itself: it opens menus, reads what's on screen, clicks buttons, and types into fields, using the same simulated mouse-and-keyboard actions a human would make.</p>
-    <p>The mental model that helped me: it's not a smarter chatbot, it's a <strong>temp worker sitting at your computer</strong>. You're the supervisor. You give the assignment, you watch it work, and you can grab the wheel at any moment. The division of labor matters: <strong>you</strong> handle the logins — your passwords stay with you, and the AI should never be the one typing your credentials. Claude handles the clicking safari that comes after.</p>
-    <p>It's available to paid Claude subscribers and currently labeled a beta, which is the software industry's way of saying "it works, but keep one hand near the wheel." That's accurate.</p>
-
-    <h2>Yes, it has to be actual Chrome</h2>
-    <p>If you live in Brave, Vivaldi, Arc, or another Chromium-based browser, here's the bad news: the extension <strong>only officially works in Google Chrome</strong>. Anthropic states flat-out that other Chromium browsers aren't supported. As a daily Brave user, I wasn't thrilled — but there's a silver lining in the workaround. I now keep Chrome as a dedicated "the AI does chores in this one" browser, separate from my daily driver. That separation turns out to be a feature: the agent only ever sees the sites I deliberately bring it to.</p>
-    <p>Setup is short: install Chrome, install the extension from the Chrome Web Store (the official entry point is claude.ai/chrome), sign in with your existing Claude account, and open the sidebar. The first time Claude wants to act on a site, it asks for permission for that site specifically — permissions are granted per-site, not globally, which is exactly how it should be.</p>
-
-    <h2>The plan step — the part that confused me at first</h2>
-    <p>Here's the thing that genuinely threw me. Within minutes of installing, a panel appeared in my sidebar titled <strong>"Claude's plan"</strong> — a numbered list of steps it intended to take, on a page I cared about, and my honest first reaction was: <em>how do I stop this thing?</em></p>
-    <p>The answer turned out to be the most reassuring detail in the whole product: <strong>I had already stopped it, by doing nothing.</strong> The plan is a proposal, not an action. Claude writes out exactly what it intends to do — step 1, step 2, step 3 — and then it sits and waits for one of two buttons: <strong>Approve plan</strong> or <strong>Make changes</strong>. Until you click Approve, zero clicks happen. The list that looks like an AI going rogue is actually the AI asking permission in writing.</p>
-    <p>Once you understand that, the plan step becomes the best part of the experience. You can read the steps, catch a misunderstanding before it happens ("no, the <em>other</em> inbox"), hit Make Changes, and correct it in plain English. It's a contract review before the work starts.</p>
-
     <div class="callout">
-      <strong>The golden rule:</strong> nothing runs until you click Approve. If a plan appears and you don't like it — or don't understand it — just don't approve it. Close the panel with the X. The scariest-looking moment of the product is actually its safest.
+      <strong>What changed since June:</strong> the original version of this post said nothing runs until you approve a plan. <strong>That is no longer the default.</strong> The newer side panel starts in a mode where Claude works without asking about each step. If you want to approve things first, you now have to choose that. Details below, checked against Anthropic's help pages on December 19, 2026.
     </div>
 
-    <h2>The stop button, the Esc key, and the X</h2>
-    <p>For when something <em>is</em> running, you have three off-switches, and you should know them before you need them:</p>
+    <h2>What Claude in Chrome actually is</h2>
+    <p>Claude in Chrome is a browser extension from Anthropic that puts Claude in a side panel of your browser — but unlike a normal chatbot, it can <strong>take actions on real web pages</strong>. You describe a task in plain English ("go through my email settings and check the forwarding rules") and Claude navigates the site itself: it opens menus, reads what's on screen, clicks buttons, and types into fields, using the same simulated mouse-and-keyboard actions a human would make.</p>
+    <p>The mental model that helped me: it's not a smarter chatbot, it's a <strong>temp worker sitting at your computer</strong>. You're the supervisor. You give the assignment, you watch it work, and you can grab the wheel at any moment. The division of labor matters: <strong>you</strong> handle the logins — your passwords stay with you, and you should never type one into the chat. Claude handles the clicking safari that comes after.</p>
+    <p>It's available on every paid Claude plan. Whether it's still a beta depends on which Anthropic page you read: the <a href="https://claude.com/chrome">product page</a> says it's generally available, while the <a href="https://support.claude.com/en/articles/12902428-using-claude-in-chrome-safely">safety guide</a> still calls the browser version a beta. Either way, keep one hand near the wheel.</p>
+
+    <h2>Which browser you need</h2>
+    <p>For the side panel, use Google Chrome. Anthropic's <a href="https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome">setup guide</a> says other Chromium browsers and mobile devices aren't supported. The exception is for developers: the <a href="https://code.claude.com/docs/en/chrome">Claude Code documentation</a> says its browser connection also works with Edge, Brave, Arc, Vivaldi, and Opera.</p>
+    <p>As a daily Brave user, I keep Chrome as a dedicated "the AI does chores in this one" browser, separate from my daily driver. That separation turns out to be a feature: the agent isn't working in the browser where the rest of my life is logged in. Anthropic recommends something similar, a separate browser profile with no access to sensitive accounts.</p>
+    <p>Setup is short: install Chrome, add the Claude extension from the Chrome Web Store, sign in with your Claude account, and click the Claude icon to open the side panel.</p>
+
+    <h2>Two side panels, and why yours may not match the screenshots</h2>
+    <p>There are now two versions of the side panel, and they ask permission differently:</p>
     <ul>
-      <li><strong>The Stop button</strong> in the side panel halts the task mid-action.</li>
-      <li><strong>The Esc key</strong> does the same thing from the keyboard — useful when the AI has the mouse busy.</li>
-      <li><strong>Closing the side panel</strong> (the X at the top) ends the session entirely.</li>
+      <li><strong>The newer panel</strong> runs as a Claude Cowork session. It's the standard one on Max, Ultra, and Team, is still rolling out to Pro, and on Enterprise an admin has to turn it on. Your sessions are saved to your Claude history, can be picked up on another device, and can use your skills and connectors.</li>
+      <li><strong>The classic panel</strong> is the one I installed in June. You can go back to it from the three-dot menu with "Switch back to classic." It's also the only one that can record a workflow by watching you do it.</li>
     </ul>
-    <p>On top of that, Claude pauses on its own before sensitive actions — things like purchases, sending messages, or deleting data — and asks for confirmation even mid-task. In my testing it errs on the side of asking too often rather than too rarely, which is mildly annoying and entirely correct.</p>
+
+    <h2>Pick your permission mode before you type anything</h2>
+    <p>A drop-down on the chat box sets how much Claude does on its own. This is the most important setting in the product:</p>
+    <ul>
+      <li><strong>Manually approve.</strong> Claude checks with you before it acts. This used to be called "Ask before acting."</li>
+      <li><strong>Automatically approve.</strong> Claude keeps working and runs a safety check on each action. It blocks what looks unsafe and stops to ask when it needs you. <strong>This is the default in the newer panel.</strong></li>
+      <li><strong>Skip all approvals.</strong> Claude doesn't pause, and nothing checks its actions automatically. This used to be "Act without asking." I'd leave it alone.</li>
+    </ul>
+    <p>The newer panel remembers your last choice, so glance at the drop-down before each job. Anthropic's <a href="https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide">permissions guide</a> has the full details.</p>
+
+    <h2>What happened to "Claude's plan"</h2>
+    <p>In June, a panel titled <strong>"Claude's plan"</strong> appeared within minutes of installing, and my honest first reaction was: <em>how do I stop this thing?</em> The answer was that I already had, by doing nothing. The plan was a proposal, and Claude waited for me to click <strong>Approve plan</strong> or <strong>Make changes</strong>.</p>
+    <p>That step still exists, but only in the classic panel with "Manually approve" selected. In the newer panel, "Manually approve" skips the plan and asks before each action instead. Your choices are to allow everything on that website, allow it this one time, or deny it.</p>
+
+    <div class="callout">
+      <strong>The new golden rule:</strong> don't assume Claude is waiting for you. Check the mode first. For a new site, or anything involving money, messages, or important files, switch to "Manually approve" and choose "Allow this time only."
+    </div>
+
+    <h2>How to make it stop</h2>
+    <p>Know this before you need it: <strong>use the Stop button in the side panel.</strong> When I tested the original version in June, the Esc key also worked.</p>
+    <p>Don't count on closing the panel to stop a job. I used to recommend that, but sessions in the newer panel run in the cloud and are saved to your account, and Claude can keep working while you're in another tab. Press Stop first, then close it.</p>
+
+    <h2>What it will ask about, and what it won't do</h2>
+    <p>According to Anthropic, some actions need your explicit permission in every mode: entering potentially sensitive information, granting authorizations, changing permission settings, and permanently deleting things.</p>
+    <p>Others are off the table even if you say yes. The permissions guide lists making purchases, creating accounts, handling sensitive card or ID data, and executing trades. So it can help you compare products, but plan on doing the checkout yourself.</p>
+    <p>Sending a message is <em>not</em> on either list. If Claude is working in your email, use "Manually approve."</p>
+
+    <h2>What else is new</h2>
+    <ul>
+      <li><strong>Scheduled tasks.</strong> Claude can repeat a browser job daily, weekly, monthly, or annually.</li>
+      <li><strong>Shortcuts.</strong> Save a prompt that worked, then type "/" to use it again.</li>
+      <li><strong>Several tabs at once.</strong> Drag tabs into Claude's tab group and it can work across all of them.</li>
+      <li><strong>Safer sign-ins.</strong> With the Claude desktop app open, Claude can show a secure sign-in form on some sites, designed to keep your password out of the chat. There's also a 1Password connection, in beta on Mac.</li>
+      <li><strong>Starting from other Claude apps.</strong> The desktop app and Claude Code can both hand work to Chrome.</li>
+    </ul>
 
     <h2>How smart is it, really? It depends on the task</h2>
     <p>Here's the part vendors won't tell you plainly: an AI agent's intelligence is <strong>wildly uneven across task types</strong>, and knowing the terrain is the difference between delight and frustration.</p>
     <p><strong>Where it's genuinely strong:</strong> reading and auditing. "Go through every settings page in this account and tell me anything unusual" is a perfect task — it's mostly looking, it covers tedious ground a human dreads, and a mistake costs nothing. Same for filling repetitive forms, extracting data from multiple pages into a summary, and multi-step workflows you can describe clearly ("open each of these, archive the ones that say X").</p>
     <p><strong>Where it's middling:</strong> tasks requiring judgment calls it can't verify. "Find me the best deal" works, but "best" is doing a lot of lifting — review the answer, don't just trust it. Unusual or badly built websites also slow it down; if a page confuses a screen reader, it'll confuse an agent too.</p>
-    <p><strong>Where it's weak:</strong> anything truly novel, anything behind a CAPTCHA (sites are actively fighting bots, including yours), and long open-ended missions with no checkpoints. Independent benchmarks of computer-using agents still show them well behind human performance on complex tasks — these tools went mainstream in the past year, but "mainstream" and "infallible" are different words. Treat the agent like a capable new assistant on day one: great with clear instructions, supervised on anything that matters.</p>
+    <p><strong>Where it's weak:</strong> anything truly novel, anything behind a CAPTCHA (Claude can now try some of them if you give permission, but there's a daily limit and it doesn't work everywhere), and long open-ended missions with no checkpoints. These tools have gone mainstream, but "mainstream" and "infallible" are different words. Treat the agent like a capable new assistant on day one: great with clear instructions, supervised on anything that matters.</p>
 
     <h2>Can ChatGPT, Gemini, and the others do this too?</h2>
-    <p>Yes — this is a full-blown arms race, and every major AI company has an entry. The approaches differ in a way that matters:</p>
+    <p>Yes, though the lineup has changed since June. Two of the four rivals I originally listed are gone under those names:</p>
     <ul>
-      <li><strong>OpenAI's ChatGPT Atlas</strong> is a whole separate browser built around ChatGPT, with an "agent mode" for automated tasks. It launched Mac-first, with agent features tied to paid plans.</li>
-      <li><strong>Perplexity's Comet</strong> is also a standalone AI-first browser, free to use and strongest at research-style work — though its automated shopping features landed it in a legal fight with Amazon, the first lawsuit of its kind.</li>
-      <li><strong>Google's Gemini in Chrome</strong> bakes an agent into the browser most people already use, with auto-browse abilities gated behind Google's premium AI subscriptions.</li>
-      <li><strong>Microsoft's Copilot Mode in Edge</strong> bolts a free assistant onto Edge.</li>
+      <li><strong>OpenAI's ChatGPT Atlas</strong> was a separate browser built around ChatGPT. It was <a href="https://en.wikipedia.org/wiki/ChatGPT_Atlas">shut down in August 2026</a>, and OpenAI has moved its browsing features into its other ChatGPT products.</li>
+      <li><strong>Perplexity's Comet</strong> is a standalone AI browser. Amazon sued over its shopping agent and won an early order blocking it, but <a href="https://thenextweb.com/news/amazon-loses-perplexity-comet-ai-shopping-ruling">an appeals court threw that order out</a> in August. At last report the case was still going.</li>
+      <li><strong>Google's Gemini in Chrome</strong> builds the agent into Chrome itself. <a href="https://gemini.google/subscriptions/">Google lists</a> its auto browse feature for paid subscribers in the US and India.</li>
+      <li><strong>Microsoft's Copilot Mode in Edge</strong> was <a href="https://promptlyfound.com/news/microsoft-retires-copilot-mode-in-edge-and-folds-its-features-into-edge">retired as a separate mode</a> in May, with its features folded into Edge. The part that acts for you is reportedly limited to Microsoft 365 Premium subscribers in the US.</li>
     </ul>
-    <p>Claude's approach — an extension inside regular Chrome rather than a replacement browser — is the least disruptive of the bunch: you keep your browser, your bookmarks, your habits, and add the agent on top. The replacement browsers integrate deeper but ask you to move your whole digital life into them. Pick your poison; the capability itself is now table stakes.</p>
+    <p>Claude's approach is an extension inside regular Chrome rather than a replacement browser. You keep your browser, your bookmarks, and your habits, and add the agent on top. After watching Atlas come and go, that looks like the safer bet.</p>
 
     <h2>The safety stuff worth taking seriously</h2>
-    <p>One risk deserves plain-English explanation because it's unique to browser agents: <strong>prompt injection</strong>. A malicious website can hide instructions in its content — invisible text, sneaky form labels — hoping the AI reads them and treats them as orders from you. Anthropic builds defenses against this and publishes its testing, but no vendor claims the problem is solved. The practical defenses are simple: grant site permissions only to places you trust, keep confirmation prompts turned on for anything sensitive, and don't point an agent at sketchy corners of the internet.</p>
-    <p>And the rule worth repeating one more time: <strong>never hand any AI your passwords.</strong> You log in; the agent works in the session you opened. Any tool, article, or person telling you otherwise is giving you bad advice.</p>
+    <p>One risk deserves a plain-English explanation: <strong>prompt injection</strong>. A malicious website can hide instructions in its content — invisible text, sneaky form labels — hoping the AI reads them and treats them as orders from you. Anthropic says its defenses cut successful attacks to under 0.08% in its own internal testing. That's a good number, but it's the company grading its own work, and Anthropic says plainly that the risk is not zero.</p>
+    <p>The other risk is simpler: <strong>Claude takes screenshots of the tabs it works in.</strong> Anything visible there can become part of the conversation, and in the newer panel that conversation is saved to your account. Close the bank statement first.</p>
+    <p>The practical defenses:</p>
+    <ul>
+      <li>Stick to sites you trust, and only choose "always allow" for those.</li>
+      <li>Use a separate Chrome profile that isn't signed in to banking, medical, or government accounts.</li>
+      <li>Stop the task if Claude wanders to a site you didn't expect or asks for information that doesn't fit the job.</li>
+      <li><strong>Never type a password into the chat.</strong> Sign in on the site yourself, or use the secure form and check that it names the right site.</li>
+    </ul>
 
     <h2>The bottom line</h2>
-    <p>After a week, here's my honest read: Claude in Chrome is the first version of this technology that feels less like a demo and more like a tool — <em>because</em> of the friction, not despite it. The plan-approval step that confused me at first is the whole design philosophy in one screen: the AI proposes, you dispose. For settings safaris, form drudgery, and "check fifteen things across six menus" jobs, it's already a genuine time-saver. For anything involving your money, your data, or your reputation, it's a capable assistant that still needs a supervisor.</p>
-    <p>That supervisor is you. Keep the Esc key warm.</p>
+    <p>In June I liked Claude in Chrome <em>because</em> of the friction: the AI proposed, and you approved. The newer version trades much of that friction for speed. It asks less, does more on its own, and leans on automatic safety checks in between.</p>
+    <p>For settings safaris, form drudgery, and "check fifteen things across six menus" jobs, that's a reasonable trade. For anything involving your money, your data, or your reputation, switch to "Manually approve" and watch it work. It's a capable assistant that still needs a supervisor.</p>
+    <p>That supervisor is you. Know where the Stop button is.</p>
 
   </div>
 
