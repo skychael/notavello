@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T09:10:09.401Z",
-  "latest_success_at": "2026-12-21T09:10:09.401Z",
+  "generated_at": "2026-12-21T19:07:39.347Z",
+  "latest_success_at": "2026-12-21T19:07:39.347Z",
   "status": "ok",
   "items": [
     {
@@ -9,26 +9,26 @@
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-21T09:07:42.000Z",
+      "published_at": "2026-12-21T19:02:02.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "a605a4fb70977cb7",
-      "title": "SPC Day 2 Fire Weather Outlook",
-      "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy2.html",
+      "id": "4c31190a9c521e8a",
+      "title": "SPC Dec 21, 2026 1730 UTC Day 2 Convective Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_1730.html",
       "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-21T07:31:28.000Z",
+      "published_at": "2026-12-21T17:28:10.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "577689e4c4b11dcc",
-      "title": "SPC Dec 21, 2026 0700 UTC Day 2 Convective Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_0700.html",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-21T06:35:11.000Z",
-      "topic": "Hurricane",
+      "id": "0aa11c2b8dffdf0b",
+      "title": "Winter Storm Watch issued December 21 at 6:55AM AKST until December 23 at 9:00AM AKST by NWS Juneau AK",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.344722b1212a068962fb8d0dff627ba7fcb90441.001.1.cap",
+      "publisher": "National Weather Service",
+      "published_at": "2026-12-21T15:55:00.000Z",
+      "topic": "Flooding",
       "status": "ok"
     }
   ]
