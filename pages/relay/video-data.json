@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-20T20:05:55.587Z",
-  "latest_success_at": "2026-12-20T20:05:55.587Z",
+  "checked_at": "2026-12-21T05:41:06.969Z",
+  "latest_success_at": "2026-12-21T05:41:06.969Z",
   "status": "ok",
   "items": [
     {
@@ -35,6 +35,17 @@
       "published_at": "2026-12-20T06:00:26.000Z",
       "source_priority": 8,
       "is_livestream_replay": false,
+      "status": "ok"
+    },
+    {
+      "video_id": "dnzXkl_5eJo",
+      "title": "Force Thirteen Sundays - December 20, 2026",
+      "url": "https://www.youtube.com/watch?v=dnzXkl_5eJo",
+      "channel_name": "Force Thirteen",
+      "channel_id": "UCr7wmRGObn4Mmiuk_MmgeTQ",
+      "published_at": "2026-12-20T17:19:45.000Z",
+      "source_priority": 8,
+      "is_livestream_replay": true,
       "status": "ok"
     }
   ]
