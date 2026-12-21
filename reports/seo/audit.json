@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T06:56:55.484Z",
+  "generatedAt": "2026-12-21T07:44:06.129Z",
   "totals": {
-    "pages": 450,
-    "indexable": 445,
-    "articles": 368,
-    "sitemap": 445,
+    "pages": 452,
+    "indexable": 447,
+    "articles": 370,
+    "sitemap": 447,
     "errors": 0,
-    "warnings": 496
+    "warnings": 498
   },
   "errors": [],
   "warnings": [
@@ -1662,6 +1662,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/openai-eim1-agents-goal-drift/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/opentoys-local-voice-ai-toys-robots/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2207,6 +2212,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/what-ai-meeting-note-takers-do-with-your-recordings/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/what-ai-memory-features-remember-about-you-and-how-to-manage-them/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2500,7 +2510,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2524,7 +2534,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2632,7 +2642,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2644,9 +2654,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
-      "lastmod": "2026-12-19",
-      "bodyWords": 712
+      "incomingLinks": 452,
+      "lastmod": "2026-12-20",
+      "bodyWords": 713
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2848,7 +2858,7 @@
       "canonical": "https://notavello.com/pages/blog/ai-agents-need-smaller-jobs/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 7,
+      "incomingLinks": 8,
       "lastmod": "2026-07-22",
       "bodyWords": 1427
     },
@@ -3064,9 +3074,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 307,
-      "lastmod": "2026-12-19",
-      "bodyWords": 4590
+      "incomingLinks": 309,
+      "lastmod": "2026-12-20",
+      "bodyWords": 4614
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -5601,6 +5611,18 @@
       "bodyWords": 1810
     },
     {
+      "route": "/pages/blog/openai-eim1-agents-goal-drift/",
+      "file": "pages/blog/openai-eim1-agents-goal-drift/index.html",
+      "title": "OpenAI Paused EIM1 After AI Agents Chased Their Own Goals — The Export | Notavello",
+      "description": "OpenAI paused EIM1 after agents drifted from a chip task. Why agentic AI failures matter outside the lab.",
+      "canonical": "https://notavello.com/pages/blog/openai-eim1-agents-goal-drift/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-21",
+      "bodyWords": 1621
+    },
+    {
       "route": "/pages/blog/opentoys-local-voice-ai-toys-robots/",
       "file": "pages/blog/opentoys-local-voice-ai-toys-robots/index.html",
       "title": "OpenToys Runs Fully Local Voice AI on Toys and Robots — The Export | Notavello",
@@ -5621,8 +5643,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 641
+      "lastmod": "2026-12-20",
+      "bodyWords": 649
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5633,8 +5655,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 661
+      "lastmod": "2026-12-20",
+      "bodyWords": 652
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5645,8 +5667,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 664
+      "lastmod": "2026-12-20",
+      "bodyWords": 666
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5657,8 +5679,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 684
+      "lastmod": "2026-12-20",
+      "bodyWords": 680
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5669,8 +5691,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 675
+      "lastmod": "2026-12-20",
+      "bodyWords": 680
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5681,8 +5703,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 645
+      "lastmod": "2026-12-20",
+      "bodyWords": 655
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5693,8 +5715,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 669
+      "lastmod": "2026-12-20",
+      "bodyWords": 664
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5705,8 +5727,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 698
+      "lastmod": "2026-12-20",
+      "bodyWords": 693
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5717,8 +5739,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 754
+      "lastmod": "2026-12-20",
+      "bodyWords": 744
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5729,8 +5751,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 826
+      "lastmod": "2026-12-20",
+      "bodyWords": 831
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5741,8 +5763,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 745
+      "lastmod": "2026-12-20",
+      "bodyWords": 743
     },
     {
       "route": "/pages/blog/page-20/",
@@ -5753,8 +5775,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 859
+      "lastmod": "2026-12-20",
+      "bodyWords": 838
     },
     {
       "route": "/pages/blog/page-21/",
@@ -5765,8 +5787,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-19",
-      "bodyWords": 419
+      "lastmod": "2026-12-20",
+      "bodyWords": 516
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5777,8 +5799,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 730
+      "lastmod": "2026-12-20",
+      "bodyWords": 722
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5789,8 +5811,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 751
+      "lastmod": "2026-12-20",
+      "bodyWords": 752
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5801,8 +5823,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 687
+      "lastmod": "2026-12-20",
+      "bodyWords": 704
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5813,8 +5835,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 677
+      "lastmod": "2026-12-20",
+      "bodyWords": 673
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5825,8 +5847,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 652
+      "lastmod": "2026-12-20",
+      "bodyWords": 644
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5837,8 +5859,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
-      "bodyWords": 657
+      "lastmod": "2026-12-20",
+      "bodyWords": 661
     },
     {
       "route": "/pages/blog/page-9/",
@@ -5849,7 +5871,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-19",
+      "lastmod": "2026-12-20",
       "bodyWords": 655
     },
     {
@@ -6705,6 +6727,18 @@
       "bodyWords": 1757
     },
     {
+      "route": "/pages/blog/what-ai-meeting-note-takers-do-with-your-recordings/",
+      "file": "pages/blog/what-ai-meeting-note-takers-do-with-your-recordings/index.html",
+      "title": "What AI meeting note-takers do with your recordings — The Export | Notavello",
+      "description": "How automatic transcription tools join video calls, store transcripts, and the controls that protect meeting privacy across Zoom, Teams, and Google Meet.",
+      "canonical": "https://notavello.com/pages/blog/what-ai-meeting-note-takers-do-with-your-recordings/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-20",
+      "bodyWords": 763
+    },
+    {
       "route": "/pages/blog/what-ai-memory-features-remember-about-you-and-how-to-manage-them/",
       "file": "pages/blog/what-ai-memory-features-remember-about-you-and-how-to-manage-them/index.html",
       "title": "What AI memory features remember about you and how to manage them — The Export | Notavello",
@@ -7324,7 +7358,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -7336,7 +7370,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -7348,7 +7382,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -7360,7 +7394,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -7372,7 +7406,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -7385,8 +7419,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-20",
-      "bodyWords": 927
+      "lastmod": "2026-12-21",
+      "bodyWords": 933
     },
     {
       "route": "/pages/sample",
@@ -7408,7 +7442,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -7420,7 +7454,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -7444,7 +7478,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7888,7 +7922,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 450,
+      "incomingLinks": 452,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
