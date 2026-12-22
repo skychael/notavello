@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T19:07:39.347Z",
-  "latest_success_at": "2026-12-21T19:07:39.347Z",
+  "generated_at": "2026-12-22T01:32:21.997Z",
+  "latest_success_at": "2026-12-22T01:32:21.997Z",
   "status": "ok",
   "items": [
     {
@@ -9,25 +9,25 @@
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-21T19:02:02.000Z",
+      "published_at": "2026-12-22T01:12:10.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "4c31190a9c521e8a",
-      "title": "SPC Dec 21, 2026 1730 UTC Day 2 Convective Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_1730.html",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-21T17:28:10.000Z",
-      "topic": "Hurricane",
-      "status": "ok"
-    },
-    {
-      "id": "0aa11c2b8dffdf0b",
-      "title": "Winter Storm Watch issued December 21 at 6:55AM AKST until December 23 at 9:00AM AKST by NWS Juneau AK",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.344722b1212a068962fb8d0dff627ba7fcb90441.001.1.cap",
+      "id": "428cdb554ca42afa",
+      "title": "Flood Warning issued December 21 at 8:10PM EST by NWS Melbourne FL",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c16afdebc7a8bd0cc1d4c76d1f560ca5ee63f842.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2026-12-21T15:55:00.000Z",
+      "published_at": "2026-12-22T01:10:00.000Z",
+      "topic": "Flooding",
+      "status": "ok"
+    },
+    {
+      "id": "6193cd14a011f6d8",
+      "title": "Flood Warning issued December 21 at 8:03PM EST by NWS Melbourne FL",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c76ccd5f7adcb57d4c758150d5bff0a08ebca42.001.1.cap",
+      "publisher": "National Weather Service",
+      "published_at": "2026-12-22T01:03:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     }
