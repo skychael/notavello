@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T09:03:00.386Z",
-  "latest_success_at": "2026-12-22T09:03:00.386Z",
+  "generated_at": "2026-12-22T16:54:04.370Z",
+  "latest_success_at": "2026-12-22T16:54:04.370Z",
   "status": "ok",
   "items": [
     {
@@ -9,26 +9,26 @@
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-22T09:00:08.000Z",
+      "published_at": "2026-12-22T16:50:14.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "577689e4c4b11dcc",
-      "title": "SPC Dec 22, 2026 0700 UTC Day 2 Convective Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_0700.html",
+      "id": "a345ba9881a18297",
+      "title": "SPC Day 1 Fire Weather Outlook",
+      "url": "https://www.spc.noaa.gov/products/fire_wx/fwdy1.html",
       "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-22T06:41:15.000Z",
+      "published_at": "2026-12-22T16:34:34.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "7cb9935bf42b6ff3",
-      "title": "SPC Dec 22, 2026 0600 UTC Day 1 Convective Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day1otlk_1200.html",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-22T06:03:17.000Z",
-      "topic": "Hurricane",
+      "id": "2a11f9bd0f51ba10",
+      "title": "Flood Warning issued December 22 at 11:41AM EST by NWS Melbourne FL",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1355cb0db5107cf8dff9b9de25953039b81b5315.001.1.cap",
+      "publisher": "National Weather Service",
+      "published_at": "2026-12-22T16:41:00.000Z",
+      "topic": "Flooding",
       "status": "ok"
     }
   ]
