@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T07:44:06.129Z",
+  "generatedAt": "2026-12-22T07:51:31.575Z",
   "totals": {
-    "pages": 452,
-    "indexable": 447,
-    "articles": 370,
-    "sitemap": 447,
+    "pages": 454,
+    "indexable": 449,
+    "articles": 372,
+    "sitemap": 449,
     "errors": 0,
-    "warnings": 498
+    "warnings": 500
   },
   "errors": [],
   "warnings": [
@@ -1052,6 +1052,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/how-to-give-an-ai-assistant-less-access-to-your-email-and-files/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/how-to-investigate-disappearing-disk-space/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -1797,6 +1802,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/renfe-hackers-stole-traveler-data-before-christmas/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/retry-strategies-and-success-pings-for-scheduled-jobs/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2510,7 +2520,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2534,7 +2544,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2642,7 +2652,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2654,9 +2664,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
-      "lastmod": "2026-12-20",
-      "bodyWords": 713
+      "incomingLinks": 454,
+      "lastmod": "2026-12-21",
+      "bodyWords": 724
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2666,7 +2676,7 @@
       "canonical": "https://notavello.com/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 15,
+      "incomingLinks": 16,
       "lastmod": "2026-10-20",
       "bodyWords": 1090
     },
@@ -3074,9 +3084,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 309,
-      "lastmod": "2026-12-20",
-      "bodyWords": 4614
+      "incomingLinks": 311,
+      "lastmod": "2026-12-21",
+      "bodyWords": 4643
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -4603,6 +4613,18 @@
       "bodyWords": 876
     },
     {
+      "route": "/pages/blog/how-to-give-an-ai-assistant-less-access-to-your-email-and-files/",
+      "file": "pages/blog/how-to-give-an-ai-assistant-less-access-to-your-email-and-files/index.html",
+      "title": "How to give an AI assistant less access to your email and files — The Export | Notavello",
+      "description": "Learn how connected apps work with AI assistants, how to review permissions for email and files, and steps to revoke access you no longer need.",
+      "canonical": "https://notavello.com/pages/blog/how-to-give-an-ai-assistant-less-access-to-your-email-and-files/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-21",
+      "bodyWords": 778
+    },
+    {
       "route": "/pages/blog/how-to-guide-claude-through-file-edits/",
       "file": "pages/blog/how-to-guide-claude-through-file-edits/index.html",
       "title": "How to Guide Claude Through File Edits Without Losing Control — The Export | Notavello",
@@ -5643,8 +5665,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 649
+      "lastmod": "2026-12-21",
+      "bodyWords": 668
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5655,8 +5677,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 652
+      "lastmod": "2026-12-21",
+      "bodyWords": 651
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5667,7 +5689,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
+      "lastmod": "2026-12-21",
       "bodyWords": 666
     },
     {
@@ -5679,8 +5701,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 680
+      "lastmod": "2026-12-21",
+      "bodyWords": 674
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5691,8 +5713,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 680
+      "lastmod": "2026-12-21",
+      "bodyWords": 678
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5703,8 +5725,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 655
+      "lastmod": "2026-12-21",
+      "bodyWords": 657
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5715,8 +5737,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 664
+      "lastmod": "2026-12-21",
+      "bodyWords": 657
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5727,8 +5749,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 693
+      "lastmod": "2026-12-21",
+      "bodyWords": 699
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5739,8 +5761,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 744
+      "lastmod": "2026-12-21",
+      "bodyWords": 715
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5751,8 +5773,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 831
+      "lastmod": "2026-12-21",
+      "bodyWords": 837
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5763,8 +5785,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 743
+      "lastmod": "2026-12-21",
+      "bodyWords": 735
     },
     {
       "route": "/pages/blog/page-20/",
@@ -5775,8 +5797,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 838
+      "lastmod": "2026-12-21",
+      "bodyWords": 848
     },
     {
       "route": "/pages/blog/page-21/",
@@ -5787,8 +5809,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-20",
-      "bodyWords": 516
+      "lastmod": "2026-12-21",
+      "bodyWords": 599
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5799,8 +5821,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 722
+      "lastmod": "2026-12-21",
+      "bodyWords": 721
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5811,8 +5833,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 752
+      "lastmod": "2026-12-21",
+      "bodyWords": 751
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5823,8 +5845,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 704
+      "lastmod": "2026-12-21",
+      "bodyWords": 721
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5835,8 +5857,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 673
+      "lastmod": "2026-12-21",
+      "bodyWords": 665
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5847,8 +5869,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 644
+      "lastmod": "2026-12-21",
+      "bodyWords": 641
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5859,8 +5881,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 661
+      "lastmod": "2026-12-21",
+      "bodyWords": 675
     },
     {
       "route": "/pages/blog/page-9/",
@@ -5871,8 +5893,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-20",
-      "bodyWords": 655
+      "lastmod": "2026-12-21",
+      "bodyWords": 635
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -6041,6 +6063,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-11-10",
       "bodyWords": 820
+    },
+    {
+      "route": "/pages/blog/renfe-hackers-stole-traveler-data-before-christmas/",
+      "file": "pages/blog/renfe-hackers-stole-traveler-data-before-christmas/index.html",
+      "title": "Renfe Says Hackers Stole Traveler Data Before Christmas Travel Rush — The Export | Notavello",
+      "description": "Renfe says hackers stole traveler contact, loyalty and hashed password data. Why this breach is made for holiday phishing.",
+      "canonical": "https://notavello.com/pages/blog/renfe-hackers-stole-traveler-data-before-christmas/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-22",
+      "bodyWords": 1331
     },
     {
       "route": "/pages/blog/retry-strategies-and-success-pings-for-scheduled-jobs/",
@@ -7358,7 +7392,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -7370,7 +7404,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -7382,7 +7416,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -7394,7 +7428,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -7406,7 +7440,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -7419,8 +7453,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-21",
-      "bodyWords": 933
+      "lastmod": "2026-12-22",
+      "bodyWords": 939
     },
     {
       "route": "/pages/sample",
@@ -7442,7 +7476,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -7454,7 +7488,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -7478,7 +7512,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7922,7 +7956,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 452,
+      "incomingLinks": 454,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
