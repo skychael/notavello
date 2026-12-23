@@ -1,36 +1,36 @@
 {
   "schema_version": "1.0",
-  "date_key": "12-22",
-  "display_date": "December 22",
-  "generated_at": "2026-12-22T15:53:43.922Z",
+  "date_key": "12-23",
+  "display_date": "December 23",
+  "generated_at": "2026-12-23T15:48:22.570Z",
   "source": "Wikimedia On This Day",
-  "selection_method": "deterministic_fallback",
+  "selection_method": "ai",
   "items": [
     {
-      "candidate_id": "event-7495abfe2cf56fd99b323b1e",
+      "candidate_id": "event-1bc28e92ad1ab30c5f6d4576",
       "type": "event",
-      "year": 1964,
-      "text": "The first test flight of the SR-71 (Blackbird) takes place at Air Force Plant 42 in Palmdale, California, United States.",
-      "article_title": "Lockheed SR-71 Blackbird",
-      "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
-      "category": "World history"
-    },
-    {
-      "candidate_id": "event-01cb1b2f16378ed5449c12b3",
-      "type": "event",
-      "year": 2018,
-      "text": "A tsunami caused by an eruption of Anak Krakatau in Indonesia kills at least 430 people and injures almost a thousand more.",
-      "article_title": "2018 Sunda Strait tsunami",
-      "url": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
+      "year": 1972,
+      "text": "The 16 survivors of the Andes flight disaster are rescued after 73 days, surviving by cannibalism.",
+      "article_title": "Uruguayan Air Force Flight 571",
+      "url": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
       "category": "Disasters and exploration"
     },
     {
-      "candidate_id": "event-d09817c637468b010306bafc",
+      "candidate_id": "event-3187b40da9ccb020c16f4a3d",
       "type": "event",
-      "year": 2008,
-      "text": "An ash dike ruptures at a solid waste containment area for a Tennessee Valley Authority coal-fired power plant in Roane County, Tennessee, releasing 4.2 million m3 (1.1 billion US gal) of coal fly ash slurry in the largest industrial spill in U.S. history.",
-      "article_title": "Kingston Fossil Plant coal fly ash slurry spill",
-      "url": "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant_coal_fly_ash_slurry_spill",
+      "year": 1947,
+      "text": "The transistor is first demonstrated at Bell Laboratories.",
+      "article_title": "Transistor",
+      "url": "https://en.wikipedia.org/wiki/Transistor",
+      "category": "Science and technology"
+    },
+    {
+      "candidate_id": "event-2c119b66ea034b2f4bf60abf",
+      "type": "event",
+      "year": 1979,
+      "text": "Soviet–Afghan War: Soviet Union forces occupy Kabul, the Afghan capital.",
+      "article_title": "Soviet–Afghan War",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
       "category": "World history"
     }
   ]
