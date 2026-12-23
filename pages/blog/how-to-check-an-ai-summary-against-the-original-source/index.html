@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>How to check an AI summary against the original source — The Export | Notavello</title>
+<meta name="description" content="A fast routine to spot-check AI summaries of articles, documents, and search results before relying on them."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://notavello.com/pages/blog/how-to-check-an-ai-summary-against-the-original-source/"/>
+<meta property="og:type" content="article"/>
+<meta property="article:published_time" content="2026-12-22T16:59:46.428Z"/>
+<meta property="article:modified_time" content="2026-12-22T16:59:46.428Z"/>
+<meta name="notavello:published_at" content="2026-12-22T16:59:46.428Z"/>
+<meta name="syndication-origin-site" content="toysforbots"/>
+<meta name="syndication-origin-id" content="toysforbots:how-to-check-an-ai-summary-against-the-original-source"/>
+<meta name="syndication-origin-slug" content="how-to-check-an-ai-summary-against-the-original-source"/>
+<meta name="syndication-origin-url" content="https://toysforbots.com/blog/how-to-check-an-ai-summary-against-the-original-source/"/>
+<meta name="syndication-source-format" content="toysforbots-syndication-v1"/>
+<meta property="og:url" content="https://notavello.com/pages/blog/how-to-check-an-ai-summary-against-the-original-source/"/>
+<meta property="og:title" content="How to check an AI summary against the original source"/>
+<meta property="og:description" content="A fast routine to spot-check AI summaries of articles, documents, and search results before relying on them."/>
+<meta property="og:site_name" content="Notavello"/>
+<meta property="og:image" content="https://notavello.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="How to check an AI summary against the original source"/>
+<meta name="twitter:description" content="A fast routine to spot-check AI summaries of articles, documents, and search results before relying on them."/>
+<meta name="twitter:image" content="https://notavello.com/og-image.png"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to check an AI summary against the original source",
+  "description": "A fast routine to spot-check AI summaries of articles, documents, and search results before relying on them.",
+  "url": "https://notavello.com/pages/blog/how-to-check-an-ai-summary-against-the-original-source/",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://notavello.com/pages/blog/how-to-check-an-ai-summary-against-the-original-source/" },
+  "image": "https://notavello.com/og-image.png",
+  "datePublished": "2026-12-22T16:59:46.428Z",
+  "dateModified": "2026-12-22T16:59:46.428Z",
+  "author": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com" },
+  "publisher": { "@type": "Organization", "name": "Notavello", "url": "https://notavello.com", "logo": { "@type": "ImageObject", "url": "https://notavello.com/og-image.png" } }
+}
+</script>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #F0F4FF; --surface: #FFFFFF; --surface2: #F8FAFF;
+  --ink: #0F172A; --ink-muted: #64748B; --ink-faint: #94A3B8;
+  --accent: #4F46E5; --accent2: #7C3AED; --accent-light: #EEF2FF;
+  --green: #059669; --green-light: #D1FAE5;
+  --border: #E2E8F0; --radius: 20px; --radius-sm: 12px;
+  --shadow: 0 2px 8px rgba(15,23,42,0.06), 0 8px 32px rgba(15,23,42,0.08);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Sora', sans-serif; min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79,70,229,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 110%, rgba(124,58,237,0.08) 0%, transparent 60%);
+}
+.header { background: rgba(255,255,255,0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 16px 36px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+.logo { font-family: 'Sora', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-icon { width: 32px; height: 32px; background: linear-gradient(135deg, var(--accent), var(--accent2)); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.85rem; box-shadow: 0 2px 8px rgba(79,70,229,0.35); }
+.logo span { color: var(--accent); }
+.header-login { font-family: 'Sora', sans-serif; font-size: 0.82rem; font-weight: 600; color: var(--accent); text-decoration: none; padding: 7px 18px; border: 1.5px solid rgba(79,70,229,0.3); border-radius: 8px; background: var(--accent-light); transition: background 0.15s; }
+.header-login:hover { background: #e0e7ff; border-color: var(--accent); }
+.main { max-width: 680px; margin: 0 auto; padding: 64px 24px 100px; }
+.post-nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; row-gap: 8px; }
+.post-nav-top { margin-bottom: 40px; }
+.post-nav-bottom { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+.post-nav a { display: inline-flex; align-items: center; gap: 6px; font-size: 0.92rem; font-weight: 600; color: var(--ink-muted); text-decoration: none; padding: 12px 14px; border-radius: var(--radius-sm); white-space: nowrap; transition: color 0.15s, background 0.15s; }
+.post-nav a:hover { color: var(--accent); background: var(--accent-light); }
+.post-nav a:first-child { padding-left: 0; }
+.post-nav a:last-child { padding-right: 0; justify-content: flex-end; }
+.post-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.post-tag { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; background: var(--accent-light); color: var(--accent); padding: 4px 10px; border-radius: 20px; }
+.post-date { font-size: 0.78rem; color: var(--ink-faint); }
+.post-title { font-family: 'Lora', serif; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 600; color: var(--ink); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 20px; }
+.post-lede { font-size: 1.05rem; color: var(--ink-muted); line-height: 1.75; margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+.post-body { font-size: 0.95rem; line-height: 1.85; color: var(--ink); }
+.post-body h2 { font-family: 'Lora', serif; font-size: 1.3rem; font-weight: 600; color: var(--ink); margin: 44px 0 16px; letter-spacing: -0.01em; }
+.post-body p { margin-bottom: 20px; color: var(--ink-muted); }
+.post-body p strong { color: var(--ink); font-weight: 600; }
+.post-body ul { margin: 0 0 20px 20px; color: var(--ink-muted); }
+.post-body ul li { margin-bottom: 8px; line-height: 1.7; }
+.callout { background: var(--accent-light); border-left: 3px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 18px 22px; margin: 32px 0; font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
+.post-footer { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.post-footer-label { font-size: 0.8rem; color: var(--ink-faint); }
+.btn-export { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: white; font-family: 'Sora', sans-serif; font-size: 0.85rem; font-weight: 600; border-radius: var(--radius-sm); text-decoration: none; box-shadow: 0 4px 14px rgba(79,70,229,0.3); transition: opacity 0.2s; }
+.btn-export:hover { opacity: 0.9; }
+.site-footer { border-top: 1px solid var(--border); padding: 32px 36px; margin-top: 48px; background: var(--surface); }
+.site-footer-inner { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+.footer-nav-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-faint); width: 100%; margin-bottom: 4px; }
+.footer-nav a { font-size: 0.8rem; color: var(--ink-muted); text-decoration: none; transition: color 0.15s; }
+.footer-nav a:hover { color: var(--accent); }
+.footer-nav-divider { color: var(--border); font-size: 0.8rem; }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 16px; border-top: 1px solid var(--border); }
+.footer-copy { font-size: 0.75rem; color: var(--ink-faint); }
+.footer-legal { display: flex; gap: 16px; flex-wrap: wrap; }
+.footer-legal a { font-size: 0.75rem; color: var(--ink-faint); text-decoration: none; }
+.footer-legal a:hover { color: var(--accent); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+.main { animation: fadeUp 0.6s ease both; }
+@media (max-width: 600px) { .header { padding: 14px 20px; } .main { padding: 40px 16px 80px; } .post-nav a { padding: 12px 8px; font-size: 0.88rem; } }
+</style>
+</head>
+<body>
+
+<!--HEADER-->
+
+<main class="main">
+
+  <nav class="post-nav post-nav-top">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+  <div class="post-meta">
+    <span class="post-tag">Everyday AI</span>
+    <span class="post-date">December 22, 2026</span>
+  </div>
+
+  <h1 class="post-title">How to check an AI summary against the original source</h1>
+
+  <p class="post-lede">AI tools now produce summaries of web pages, reports, and search results in seconds. These outputs can save time, yet they sometimes drop key details, reorder facts, or add phrasing that changes meaning. A short verification routine keeps the benefit while reducing the chance of acting on an incomplete or altered version. The process takes roughly thirty seconds once it becomes habit and works for both short overviews and longer document condensations. It relies on direct comparison rather than trust in the model alone. Start by opening the original source in one window or tab and the AI summary in another. This side-by-side view forms the basis of every later check.</p>
+
+  <div class="post-body">
+
+<h2>Open the source first</h2>
+<p>Always begin with the original material rather than the summary. This order prevents the AI version from shaping what you look for. Load the full article, document, or search result page and keep it visible. If the source is long, note the main sections or headings so you can jump between them quickly during comparison. Keeping both the source and the summary open at the same time lets you move back and forth without losing context or having to reload pages. This setup also makes it easier to copy short passages from the source when you need to confirm exact wording later in the check.</p><div class="callout"><strong>Quick routine</strong> Open the source. Scan the summary for main claims. Match each claim to the source text. Note any missing sections or added interpretations. Decide whether the summary is usable or needs a closer read.</div>
+<h2>Match the main claims</h2>
+<p>Read the summary once for its central statements. Then locate each statement in the source text. Check that numbers, names, dates, and conclusions appear in the same form. Small wording changes can shift emphasis even when the underlying fact stays the same. If a claim cannot be found or appears only in a different context, flag it for further review. Treating the summary as a list of assertions rather than a narrative helps isolate each point so none is overlooked during the matching step. Repeating the scan a second time after the first pass can catch any statements that were initially missed.</p><ul><li>Underline or highlight matching passages in the source.</li><li>Note any summary sentence that lacks a clear counterpart.</li><li>Verify that quoted material matches the original exactly.</li></ul>
+<h2>Look for omissions and additions</h2>
+<p>Summaries often leave out entire sections or examples to stay short. Scan the source headings and first paragraphs of each section to see what the summary skipped. Also watch for new phrasing in the summary that does not appear in the source. Added interpretation can turn a neutral report into a stronger or weaker conclusion than the author intended. Checking the final paragraph or closing section of the source is especially useful because many summaries compress or omit the ending entirely. When an addition appears, trace it back to see whether it combines two separate ideas from different parts of the source or introduces an idea that has no anchor at all.</p><ul><li>Check whether the summary covers the source conclusion.</li><li>Confirm that limitations or caveats mentioned in the source remain in the summary.</li><li>Compare the order of points to see if sequence was altered.</li></ul>
+<h2>Use the source structure as a map</h2>
+<p>Most articles and documents follow a visible order of introduction, evidence, and closing points. Use that order to guide your check. Move through the source section by section and ask whether the summary reflects the same progression. This method catches cases where the AI has rearranged content or combined unrelated paragraphs into one statement. When the source contains subheadings, treat each one as a checkpoint and verify that the summary addresses the material under that heading before moving to the next. If the source is a search result page rather than a single article, apply the same sectional approach by reviewing each listed result in turn.</p>
+<h2>Decide next steps</h2>
+<p>After the quick comparison, choose one of three outcomes. If every major claim matches and no important section is missing, the summary can be used with low risk. If a few details differ or one section is absent, read the affected part of the source before proceeding. If several claims cannot be located or the tone has shifted, set the summary aside and read the source directly. The routine ends with this clear decision rather than continued uncertainty. Keeping a short note of any flagged items for later reference helps when the same summary is revisited or when the source must be cited in another document. Returning to the source whenever the summary will support a decision or shared document reduces the chance that an overlooked gap will affect later work.</p><ul><li>Keep a short note of any flagged items for later reference.</li><li>Return to the source whenever the summary will support a decision or shared document.</li></ul><h2>Sources</h2><ul><li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/validate-copilot-output" rel="noopener noreferrer">support.microsoft.com</a></li><li><a href="https://support.google.com/websearch/answer/14901683?hl=eN&amp;amp;ref_topic=16011146" rel="noopener noreferrer">support.google.com</a></li></ul>
+
+  </div>
+
+  <div class="post-footer">
+    <span class="post-footer-label">Looking for more AI tools?</span>
+    <a class="btn-export" href="/">See our free AI tools →</a>
+  </div>
+
+  <nav class="post-nav post-nav-bottom">
+    <a href="/pages/blog/">← The Export</a>
+    <a href="/pages/blog/all-posts/">All Posts</a>
+    <a href="/pages/blog/all-posts/">Older Posts →</a>
+  </nav>
+
+</main>
+
+<!--FOOTER-->
+
+</body>
+</html>

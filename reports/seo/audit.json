@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T07:51:31.575Z",
+  "generatedAt": "2026-12-23T07:43:18.007Z",
   "totals": {
-    "pages": 454,
-    "indexable": 449,
-    "articles": 372,
-    "sitemap": 449,
+    "pages": 456,
+    "indexable": 451,
+    "articles": 374,
+    "sitemap": 451,
     "errors": 0,
-    "warnings": 500
+    "warnings": 502
   },
   "errors": [],
   "warnings": [
@@ -369,6 +369,11 @@
       "type": "topic-review",
       "page": "/pages/blog/choosing-the-right-restart-policy-for-your-raspberry-pi-systemd-service/",
       "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/cisa-automated-ai-attack-tools-us-agencies-infrastructure/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
     {
       "type": "template-pattern",
@@ -989,6 +994,11 @@
       "type": "topic-review",
       "page": "/pages/blog/how-to-back-up-application-settings-before-troubleshooting/",
       "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/how-to-check-an-ai-summary-against-the-original-source/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
     {
       "type": "template-pattern",
@@ -2520,7 +2530,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2544,7 +2554,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2652,7 +2662,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2664,9 +2674,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
-      "lastmod": "2026-12-21",
-      "bodyWords": 724
+      "incomingLinks": 456,
+      "lastmod": "2026-12-22",
+      "bodyWords": 715
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2676,7 +2686,7 @@
       "canonical": "https://notavello.com/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 16,
+      "incomingLinks": 17,
       "lastmod": "2026-10-20",
       "bodyWords": 1090
     },
@@ -3084,9 +3094,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 311,
-      "lastmod": "2026-12-21",
-      "bodyWords": 4643
+      "incomingLinks": 313,
+      "lastmod": "2026-12-22",
+      "bodyWords": 4671
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -3411,6 +3421,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-07-22",
       "bodyWords": 969
+    },
+    {
+      "route": "/pages/blog/cisa-automated-ai-attack-tools-us-agencies-infrastructure/",
+      "file": "pages/blog/cisa-automated-ai-attack-tools-us-agencies-infrastructure/index.html",
+      "title": "CISA Says Automated AI Attack Tools Have Hit U.S. Agencies And Infrastructure — The Export | Notavello",
+      "description": "CISA says AI attack tools are already hitting agencies and infrastructure. Why faster attacks raise ordinary risks and what to do now.",
+      "canonical": "https://notavello.com/pages/blog/cisa-automated-ai-attack-tools-us-agencies-infrastructure/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-23",
+      "bodyWords": 1545
     },
     {
       "route": "/pages/blog/claude-in-chrome-what-to-expect/",
@@ -4491,6 +4513,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-07-31",
       "bodyWords": 806
+    },
+    {
+      "route": "/pages/blog/how-to-check-an-ai-summary-against-the-original-source/",
+      "file": "pages/blog/how-to-check-an-ai-summary-against-the-original-source/index.html",
+      "title": "How to check an AI summary against the original source — The Export | Notavello",
+      "description": "A fast routine to spot-check AI summaries of articles, documents, and search results before relying on them.",
+      "canonical": "https://notavello.com/pages/blog/how-to-check-an-ai-summary-against-the-original-source/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-22",
+      "bodyWords": 853
     },
     {
       "route": "/pages/blog/how-to-check-whether-a-photo-was-made-or-edited-by-ai/",
@@ -5665,8 +5699,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 668
+      "lastmod": "2026-12-22",
+      "bodyWords": 667
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5677,8 +5711,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 651
+      "lastmod": "2026-12-22",
+      "bodyWords": 640
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5689,8 +5723,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 666
+      "lastmod": "2026-12-22",
+      "bodyWords": 668
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5701,8 +5735,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 674
+      "lastmod": "2026-12-22",
+      "bodyWords": 671
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5713,8 +5747,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 678
+      "lastmod": "2026-12-22",
+      "bodyWords": 687
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5725,8 +5759,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 657
+      "lastmod": "2026-12-22",
+      "bodyWords": 664
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5737,8 +5771,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 657
+      "lastmod": "2026-12-22",
+      "bodyWords": 646
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5749,8 +5783,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 699
+      "lastmod": "2026-12-22",
+      "bodyWords": 696
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5761,8 +5795,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 715
+      "lastmod": "2026-12-22",
+      "bodyWords": 714
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5773,8 +5807,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 837
+      "lastmod": "2026-12-22",
+      "bodyWords": 831
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5785,8 +5819,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 735
+      "lastmod": "2026-12-22",
+      "bodyWords": 744
     },
     {
       "route": "/pages/blog/page-20/",
@@ -5797,8 +5831,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 848
+      "lastmod": "2026-12-22",
+      "bodyWords": 826
     },
     {
       "route": "/pages/blog/page-21/",
@@ -5809,8 +5843,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-21",
-      "bodyWords": 599
+      "lastmod": "2026-12-22",
+      "bodyWords": 700
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5821,8 +5855,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 721
+      "lastmod": "2026-12-22",
+      "bodyWords": 726
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5833,8 +5867,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 751
+      "lastmod": "2026-12-22",
+      "bodyWords": 745
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5845,8 +5879,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 721
+      "lastmod": "2026-12-22",
+      "bodyWords": 727
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5857,7 +5891,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
+      "lastmod": "2026-12-22",
       "bodyWords": 665
     },
     {
@@ -5869,8 +5903,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 641
+      "lastmod": "2026-12-22",
+      "bodyWords": 636
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5881,8 +5915,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 675
+      "lastmod": "2026-12-22",
+      "bodyWords": 687
     },
     {
       "route": "/pages/blog/page-9/",
@@ -5893,8 +5927,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-21",
-      "bodyWords": 635
+      "lastmod": "2026-12-22",
+      "bodyWords": 639
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -7392,7 +7426,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -7404,7 +7438,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -7416,7 +7450,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -7428,7 +7462,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -7440,7 +7474,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -7453,8 +7487,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-22",
-      "bodyWords": 939
+      "lastmod": "2026-12-23",
+      "bodyWords": 945
     },
     {
       "route": "/pages/sample",
@@ -7476,7 +7510,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -7488,7 +7522,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -7512,7 +7546,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -7956,7 +7990,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 454,
+      "incomingLinks": 456,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
