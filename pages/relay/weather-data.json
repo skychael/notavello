@@ -1,33 +1,33 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T11:37:36.680Z",
-  "latest_success_at": "2026-12-24T11:37:36.680Z",
+  "generated_at": "2026-12-24T18:51:33.664Z",
+  "latest_success_at": "2026-12-24T18:51:33.664Z",
   "status": "ok",
   "items": [
+    {
+      "id": "f43448cc13dd2005",
+      "title": "Flood Warning issued December 24 at 11:45AM EST by NWS Boston/Norton MA",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.92ec7e6d9e3579812509c30a38841adc8063b6db.001.1.cap",
+      "publisher": "National Weather Service",
+      "published_at": "2026-12-24T16:45:00.000Z",
+      "topic": "Flooding",
+      "status": "ok"
+    },
     {
       "id": "ba526a051bc1f8f6",
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-24T11:30:07.000Z",
+      "published_at": "2026-12-24T18:50:07.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "f12ab09a194058ca",
-      "title": "SPC MD 2594",
-      "url": "https://www.spc.noaa.gov/products/md/md2594.html",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-24T11:04:03.000Z",
-      "topic": "Hurricane",
-      "status": "ok"
-    },
-    {
-      "id": "c8c5358b560a1214",
-      "title": "Flood Warning issued December 24 at 5:41AM EST until December 26 at 5:00PM EST by NWS Upton NY",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.694f09007ddc65af31675fdec13c39a6092bee45.001.1.cap",
+      "id": "d7289a0d7a051e06",
+      "title": "Flood Warning issued December 24 at 12:28PM EST until December 26 at 3:48PM EST by NWS Upton NY",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e29394cc7e9409fd04c8765e72588d614938644.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2026-12-24T10:41:00.000Z",
+      "published_at": "2026-12-24T17:28:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     }
