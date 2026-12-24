@@ -1,37 +1,37 @@
 {
   "schema_version": "1.0",
-  "date_key": "12-23",
-  "display_date": "December 23",
-  "generated_at": "2026-12-23T15:48:22.570Z",
+  "date_key": "12-24",
+  "display_date": "December 24",
+  "generated_at": "2026-12-24T15:42:55.962Z",
   "source": "Wikimedia On This Day",
-  "selection_method": "ai",
+  "selection_method": "deterministic_fallback",
   "items": [
     {
-      "candidate_id": "event-1bc28e92ad1ab30c5f6d4576",
+      "candidate_id": "event-53b839e246843a0f2bb57cb2",
       "type": "event",
-      "year": 1972,
-      "text": "The 16 survivors of the Andes flight disaster are rescued after 73 days, surviving by cannibalism.",
-      "article_title": "Uruguayan Air Force Flight 571",
-      "url": "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
-      "category": "Disasters and exploration"
-    },
-    {
-      "candidate_id": "event-3187b40da9ccb020c16f4a3d",
-      "type": "event",
-      "year": 1947,
-      "text": "The transistor is first demonstrated at Bell Laboratories.",
-      "article_title": "Transistor",
-      "url": "https://en.wikipedia.org/wiki/Transistor",
-      "category": "Science and technology"
-    },
-    {
-      "candidate_id": "event-2c119b66ea034b2f4bf60abf",
-      "type": "event",
-      "year": 1979,
-      "text": "Soviet–Afghan War: Soviet Union forces occupy Kabul, the Afghan capital.",
-      "article_title": "Soviet–Afghan War",
-      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
+      "year": 1944,
+      "text": "World War II: The Belgian Troopship Leopoldville was torpedoed and sank with the loss of 763 soldiers and 56 crew.",
+      "article_title": "SS Léopoldville (1928)",
+      "url": "https://en.wikipedia.org/wiki/SS_L%C3%A9opoldville_(1928)",
       "category": "World history"
+    },
+    {
+      "candidate_id": "event-8ada698face7085f0b6fa2c5",
+      "type": "event",
+      "year": 1968,
+      "text": "Apollo program: The crew of Apollo 8 enters into orbit around the Moon, becoming the first humans to do so. They performed ten lunar orbits, took the Earthrise photograph, broadcast live TV pictures, and read the first ten verses of Genesis.",
+      "article_title": "Apollo program",
+      "url": "https://en.wikipedia.org/wiki/Apollo_program",
+      "category": "World history"
+    },
+    {
+      "candidate_id": "event-7b2f28093d51fbf1c3f838ac",
+      "type": "event",
+      "year": 2018,
+      "text": "A helicopter crash kills Martha Érika Alonso, first female Governor of Puebla, Mexico, and her husband Rafael Moreno Valle Rosas, former governor.",
+      "article_title": "2018 Puebla helicopter crash",
+      "url": "https://en.wikipedia.org/wiki/2018_Puebla_helicopter_crash",
+      "category": "Disasters and exploration"
     }
   ]
 }
