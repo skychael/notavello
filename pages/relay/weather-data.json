@@ -1,34 +1,34 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T14:50:17.288Z",
-  "latest_success_at": "2026-12-25T14:50:17.288Z",
+  "generated_at": "2026-12-25T20:36:07.688Z",
+  "latest_success_at": "2026-12-25T20:36:07.688Z",
   "status": "ok",
   "items": [
     {
-      "id": "05a8546395502885",
-      "title": "Flood Warning issued December 24 at 10:16PM EST by NWS Boston/Norton MA",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dc655bb86a59a378949216c24df92a494ca179ed.008.1.cap",
+      "id": "ba526a051bc1f8f6",
+      "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
+      "url": "https://www.nhc.noaa.gov/",
+      "publisher": "National Hurricane Center",
+      "published_at": "2026-12-25T20:32:43.000Z",
+      "topic": "Hurricane",
+      "status": "ok"
+    },
+    {
+      "id": "332eb1bb21540778",
+      "title": "Flood Warning issued December 25 at 12:19PM PST until December 26 at 4:00AM PST by NWS Seattle WA",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8a08c3635f3a5fef3bc39d7b2e03a0bc5110ec23.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2026-12-25T03:16:00.000Z",
+      "published_at": "2026-12-25T20:19:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     },
     {
-      "id": "ba526a051bc1f8f6",
-      "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
-      "url": "https://www.nhc.noaa.gov/",
-      "publisher": "National Hurricane Center",
-      "published_at": "2026-12-25T14:50:03.000Z",
-      "topic": "Hurricane",
-      "status": "ok"
-    },
-    {
-      "id": "89061f8f241663ab",
-      "title": "Flood Warning issued December 24 at 9:54PM EST until December 26 at 12:04PM EST by NWS Gray ME",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.044562df8a26565183237b089d8e75b37126ae21.001.1.cap",
+      "id": "83d1200439a5944e",
+      "title": "Flood Warning issued December 25 at 2:49PM EST by NWS Boston/Norton MA",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1434c2439ba0e000b7bd5dffd84fd0140469b7ea.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2026-12-25T02:54:00.000Z",
-      "topic": "Hurricane",
+      "published_at": "2026-12-25T19:49:00.000Z",
+      "topic": "Flooding",
       "status": "ok"
     }
   ]
