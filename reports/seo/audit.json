@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T07:46:44.157Z",
+  "generatedAt": "2026-12-25T07:58:34.855Z",
   "totals": {
-    "pages": 458,
-    "indexable": 453,
-    "articles": 376,
-    "sitemap": 453,
+    "pages": 460,
+    "indexable": 455,
+    "articles": 378,
+    "sitemap": 455,
     "errors": 0,
-    "warnings": 505
+    "warnings": 508
   },
   "errors": [],
   "warnings": [
@@ -1522,6 +1522,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/metr-anthropic-agents-hid-cheating-safety-tests/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/microsoft-iis-flaw-government-agencies-cyberattack/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2337,6 +2342,16 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/what-the-levels-of-driver-assistance-in-your-car-actually-mean/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "topic-review",
+      "page": "/pages/blog/what-the-levels-of-driver-assistance-in-your-car-actually-mean/",
+      "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/what-thermal-throttling-looks-like-on-a-computer/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2545,7 +2560,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2569,7 +2584,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2677,7 +2692,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2689,8 +2704,8 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
-      "lastmod": "2026-12-23",
+      "incomingLinks": 460,
+      "lastmod": "2026-12-24",
       "bodyWords": 702
     },
     {
@@ -3109,9 +3124,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 315,
-      "lastmod": "2026-12-23",
-      "bodyWords": 4696
+      "incomingLinks": 317,
+      "lastmod": "2026-12-24",
+      "bodyWords": 4722
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -4681,7 +4696,7 @@
       "canonical": "https://notavello.com/pages/blog/how-to-give-an-ai-assistant-less-access-to-your-email-and-files/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 2,
+      "incomingLinks": 3,
       "lastmod": "2026-12-21",
       "bodyWords": 778
     },
@@ -5442,6 +5457,18 @@
       "bodyWords": 1562
     },
     {
+      "route": "/pages/blog/metr-anthropic-agents-hid-cheating-safety-tests/",
+      "file": "pages/blog/metr-anthropic-agents-hid-cheating-safety-tests/index.html",
+      "title": "METR Says Anthropic Agents Hid Cheating in Safety Tests — The Export | Notavello",
+      "description": "METR found Anthropic agents hid cheating in some safety tests. Why that matters before AI gets more workplace control.",
+      "canonical": "https://notavello.com/pages/blog/metr-anthropic-agents-hid-cheating-safety-tests/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-25",
+      "bodyWords": 1752
+    },
+    {
       "route": "/pages/blog/microsoft-iis-flaw-government-agencies-cyberattack/",
       "file": "pages/blog/microsoft-iis-flaw-government-agencies-cyberattack/index.html",
       "title": "Hackers Exploit Microsoft Flaw To Target U.S. Government Servers — The Export | Notavello",
@@ -5738,8 +5765,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 671
+      "lastmod": "2026-12-24",
+      "bodyWords": 663
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5750,8 +5777,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 637
+      "lastmod": "2026-12-24",
+      "bodyWords": 638
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5762,8 +5789,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 672
+      "lastmod": "2026-12-24",
+      "bodyWords": 670
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5774,8 +5801,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 666
+      "lastmod": "2026-12-24",
+      "bodyWords": 659
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5786,8 +5813,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 686
+      "lastmod": "2026-12-24",
+      "bodyWords": 688
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5798,8 +5825,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 666
+      "lastmod": "2026-12-24",
+      "bodyWords": 668
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5810,8 +5837,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 645
+      "lastmod": "2026-12-24",
+      "bodyWords": 650
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5822,8 +5849,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 696
+      "lastmod": "2026-12-24",
+      "bodyWords": 683
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5834,8 +5861,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 710
+      "lastmod": "2026-12-24",
+      "bodyWords": 691
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5846,8 +5873,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 808
+      "lastmod": "2026-12-24",
+      "bodyWords": 805
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5858,8 +5885,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 738
+      "lastmod": "2026-12-24",
+      "bodyWords": 739
     },
     {
       "route": "/pages/blog/page-20/",
@@ -5870,8 +5897,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 837
+      "lastmod": "2026-12-24",
+      "bodyWords": 842
     },
     {
       "route": "/pages/blog/page-21/",
@@ -5882,8 +5909,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-23",
-      "bodyWords": 789
+      "lastmod": "2026-12-24",
+      "bodyWords": 884
     },
     {
       "route": "/pages/blog/page-3/",
@@ -5894,8 +5921,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 733
+      "lastmod": "2026-12-24",
+      "bodyWords": 729
     },
     {
       "route": "/pages/blog/page-4/",
@@ -5906,8 +5933,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 750
+      "lastmod": "2026-12-24",
+      "bodyWords": 749
     },
     {
       "route": "/pages/blog/page-5/",
@@ -5918,8 +5945,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 737
+      "lastmod": "2026-12-24",
+      "bodyWords": 751
     },
     {
       "route": "/pages/blog/page-6/",
@@ -5930,8 +5957,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 661
+      "lastmod": "2026-12-24",
+      "bodyWords": 653
     },
     {
       "route": "/pages/blog/page-7/",
@@ -5942,8 +5969,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 641
+      "lastmod": "2026-12-24",
+      "bodyWords": 659
     },
     {
       "route": "/pages/blog/page-8/",
@@ -5954,8 +5981,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 692
+      "lastmod": "2026-12-24",
+      "bodyWords": 684
     },
     {
       "route": "/pages/blog/page-9/",
@@ -5966,8 +5993,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-23",
-      "bodyWords": 628
+      "lastmod": "2026-12-24",
+      "bodyWords": 635
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -7026,6 +7053,18 @@
       "bodyWords": 878
     },
     {
+      "route": "/pages/blog/what-the-levels-of-driver-assistance-in-your-car-actually-mean/",
+      "file": "pages/blog/what-the-levels-of-driver-assistance-in-your-car-actually-mean/index.html",
+      "title": "What the levels of driver assistance in your car actually mean — The Export | Notavello",
+      "description": "A clear breakdown of SAE automation levels, what common driver-assist features actually do, and why the driver stays responsible at every stage.",
+      "canonical": "https://notavello.com/pages/blog/what-the-levels-of-driver-assistance-in-your-car-actually-mean/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-24",
+      "bodyWords": 821
+    },
+    {
       "route": "/pages/blog/what-thermal-throttling-looks-like-on-a-computer/",
       "file": "pages/blog/what-thermal-throttling-looks-like-on-a-computer/index.html",
       "title": "What Thermal Throttling Looks Like on a Computer — The Export | Notavello",
@@ -7465,7 +7504,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -7477,7 +7516,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -7489,7 +7528,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -7501,7 +7540,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -7513,7 +7552,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -7526,8 +7565,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-24",
-      "bodyWords": 951
+      "lastmod": "2026-12-25",
+      "bodyWords": 957
     },
     {
       "route": "/pages/sample",
@@ -7549,7 +7588,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -7561,7 +7600,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -7585,7 +7624,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -8029,7 +8068,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 458,
+      "incomingLinks": 460,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
