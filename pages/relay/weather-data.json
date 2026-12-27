@@ -1,34 +1,34 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T13:29:42.894Z",
-  "latest_success_at": "2026-12-27T13:29:42.894Z",
+  "generated_at": "2026-12-27T18:54:45.128Z",
+  "latest_success_at": "2026-12-27T18:54:45.128Z",
   "status": "ok",
   "items": [
     {
       "id": "ba526a051bc1f8f6",
-      "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
+      "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-27T13:20:15.000Z",
+      "published_at": "2026-12-27T18:52:08.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "df6bb313c49279b0",
-      "title": "Flood Warning issued December 27 at 8:22AM EST by NWS Melbourne FL",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4e898f89d946a601d2ea62130d5d0eda2ecf999e.001.1.cap",
-      "publisher": "National Weather Service",
-      "published_at": "2026-12-27T13:22:00.000Z",
-      "topic": "Flooding",
+      "id": "4c31190a9c521e8a",
+      "title": "SPC Dec 27, 2026 1730 UTC Day 2 Convective Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_1730.html",
+      "publisher": "Storm Prediction Center",
+      "published_at": "2026-12-27T17:20:12.000Z",
+      "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "29d487297380efc1",
-      "title": "Flood Warning issued December 27 at 8:14AM EST by NWS Melbourne FL",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f794482549c295c0bf879af5443522a0fb268274.001.1.cap",
-      "publisher": "National Weather Service",
-      "published_at": "2026-12-27T13:14:00.000Z",
-      "topic": "Flooding",
+      "id": "b5ad93019d019ede",
+      "title": "Atlantic Tropical Weather Outlook",
+      "url": "https://www.nhc.noaa.gov/gtwo.php?basin=atlc",
+      "publisher": "National Hurricane Center",
+      "published_at": "2026-12-27T15:58:17.000Z",
+      "topic": "Hurricane",
       "status": "ok"
     }
   ]
