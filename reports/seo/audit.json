@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T08:42:16.301Z",
+  "generatedAt": "2026-12-29T08:45:01.460Z",
   "totals": {
-    "pages": 467,
-    "indexable": 462,
-    "articles": 384,
-    "sitemap": 462,
+    "pages": 469,
+    "indexable": 464,
+    "articles": 386,
+    "sitemap": 464,
     "errors": 0,
-    "warnings": 515
+    "warnings": 517
   },
   "errors": [],
   "warnings": [
@@ -638,6 +638,11 @@
     {
       "type": "template-pattern",
       "page": "/pages/blog/fbi-ai-agents-speed-cyber-intrusions/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/fbi-north-korean-facestealer-ai-video-call-scam/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
     {
@@ -2282,6 +2287,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/what-ai-alerts-on-smart-doorbells-and-cameras-detect/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/what-ai-meeting-note-takers-do-with-your-recordings/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2595,7 +2605,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2619,7 +2629,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2727,7 +2737,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2739,9 +2749,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
-      "lastmod": "2026-12-27",
-      "bodyWords": 708
+      "incomingLinks": 469,
+      "lastmod": "2026-12-28",
+      "bodyWords": 717
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2751,7 +2761,7 @@
       "canonical": "https://notavello.com/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 20,
+      "incomingLinks": 21,
       "lastmod": "2026-10-20",
       "bodyWords": 1090
     },
@@ -3159,9 +3169,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 323,
-      "lastmod": "2026-12-27",
-      "bodyWords": 4798
+      "incomingLinks": 325,
+      "lastmod": "2026-12-28",
+      "bodyWords": 4828
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -3930,6 +3940,18 @@
       "incomingLinks": 2,
       "lastmod": "2026-12-09",
       "bodyWords": 1532
+    },
+    {
+      "route": "/pages/blog/fbi-north-korean-facestealer-ai-video-call-scam/",
+      "file": "pages/blog/fbi-north-korean-facestealer-ai-video-call-scam/index.html",
+      "title": "FBI Says North Korean FaceStealer Used Fake Video Calls And AI To Steal $400 Million — The Export | Notavello",
+      "description": "FBI says FaceStealer used fake video calls, stolen webcam clips and AI deepfakes to steal crypto and target developers.",
+      "canonical": "https://notavello.com/pages/blog/fbi-north-korean-facestealer-ai-video-call-scam/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-29",
+      "bodyWords": 1612
     },
     {
       "route": "/pages/blog/fertilizer-bill-is-a-pipeline-bill/",
@@ -5836,8 +5858,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 659
+      "lastmod": "2026-12-28",
+      "bodyWords": 655
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5848,8 +5870,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 626
+      "lastmod": "2026-12-28",
+      "bodyWords": 641
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5860,8 +5882,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 674
+      "lastmod": "2026-12-28",
+      "bodyWords": 661
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5872,8 +5894,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 657
+      "lastmod": "2026-12-28",
+      "bodyWords": 664
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5884,8 +5906,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 686
+      "lastmod": "2026-12-28",
+      "bodyWords": 684
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5896,8 +5918,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 681
+      "lastmod": "2026-12-28",
+      "bodyWords": 675
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5908,8 +5930,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 643
+      "lastmod": "2026-12-28",
+      "bodyWords": 645
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5920,8 +5942,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 677
+      "lastmod": "2026-12-28",
+      "bodyWords": 669
     },
     {
       "route": "/pages/blog/page-18/",
@@ -5932,8 +5954,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 693
+      "lastmod": "2026-12-28",
+      "bodyWords": 698
     },
     {
       "route": "/pages/blog/page-19/",
@@ -5944,8 +5966,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 766
+      "lastmod": "2026-12-28",
+      "bodyWords": 754
     },
     {
       "route": "/pages/blog/page-2/",
@@ -5956,8 +5978,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 720
+      "lastmod": "2026-12-28",
+      "bodyWords": 715
     },
     {
       "route": "/pages/blog/page-20/",
@@ -5968,8 +5990,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 824
+      "lastmod": "2026-12-28",
+      "bodyWords": 826
     },
     {
       "route": "/pages/blog/page-21/",
@@ -5980,8 +6002,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 871
+      "lastmod": "2026-12-28",
+      "bodyWords": 859
     },
     {
       "route": "/pages/blog/page-22/",
@@ -5992,8 +6014,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-27",
-      "bodyWords": 322
+      "lastmod": "2026-12-28",
+      "bodyWords": 419
     },
     {
       "route": "/pages/blog/page-3/",
@@ -6004,8 +6026,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 741
+      "lastmod": "2026-12-28",
+      "bodyWords": 745
     },
     {
       "route": "/pages/blog/page-4/",
@@ -6016,8 +6038,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 739
+      "lastmod": "2026-12-28",
+      "bodyWords": 730
     },
     {
       "route": "/pages/blog/page-5/",
@@ -6028,7 +6050,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
+      "lastmod": "2026-12-28",
       "bodyWords": 751
     },
     {
@@ -6040,8 +6062,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 676
+      "lastmod": "2026-12-28",
+      "bodyWords": 687
     },
     {
       "route": "/pages/blog/page-7/",
@@ -6052,8 +6074,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 666
+      "lastmod": "2026-12-28",
+      "bodyWords": 677
     },
     {
       "route": "/pages/blog/page-8/",
@@ -6064,8 +6086,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
-      "bodyWords": 662
+      "lastmod": "2026-12-28",
+      "bodyWords": 652
     },
     {
       "route": "/pages/blog/page-9/",
@@ -6076,7 +6098,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-27",
+      "lastmod": "2026-12-28",
       "bodyWords": 657
     },
     {
@@ -6968,6 +6990,18 @@
       "bodyWords": 1341
     },
     {
+      "route": "/pages/blog/what-ai-alerts-on-smart-doorbells-and-cameras-detect/",
+      "file": "pages/blog/what-ai-alerts-on-smart-doorbells-and-cameras-detect/index.html",
+      "title": "What AI alerts on smart doorbells and cameras detect — The Export | Notavello",
+      "description": "Learn how smart doorbells and cameras use AI for person, package, and face detection, where processing occurs, and privacy settings that respect neighbors",
+      "canonical": "https://notavello.com/pages/blog/what-ai-alerts-on-smart-doorbells-and-cameras-detect/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-28",
+      "bodyWords": 747
+    },
+    {
       "route": "/pages/blog/what-ai-meeting-note-takers-do-with-your-recordings/",
       "file": "pages/blog/what-ai-meeting-note-takers-do-with-your-recordings/index.html",
       "title": "What AI meeting note-takers do with your recordings — The Export | Notavello",
@@ -7623,7 +7657,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -7635,7 +7669,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -7647,7 +7681,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -7659,7 +7693,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -7671,7 +7705,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -7684,8 +7718,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-28",
-      "bodyWords": 975
+      "lastmod": "2026-12-29",
+      "bodyWords": 981
     },
     {
       "route": "/pages/sample",
@@ -7707,7 +7741,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-11-29",
       "bodyWords": 697
     },
@@ -7719,7 +7753,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -7743,7 +7777,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -8187,7 +8221,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 467,
+      "incomingLinks": 469,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
