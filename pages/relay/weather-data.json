@@ -1,15 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T09:27:00.608Z",
-  "latest_success_at": "2026-12-30T09:27:00.608Z",
+  "generated_at": "2026-12-30T17:43:06.300Z",
+  "latest_success_at": "2026-12-30T17:43:06.300Z",
   "status": "ok",
   "items": [
     {
-      "id": "44862ef859111d8c",
-      "title": "Flood Warning issued December 29 at 11:33PM EST by NWS Boston/Norton MA",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99caf46be2dc9525cf0e951d1ea7d4dd145813ab.006.1.cap",
+      "id": "b027ac83cacef958",
+      "title": "Flood Warning issued December 30 at 11:21AM EST until January 2 at 1:00AM EST by NWS Boston/Norton MA",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee4d8c8575a54cd93f912d6bed7fe3aaa15d37ae.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2026-12-30T04:33:00.000Z",
+      "published_at": "2026-12-30T16:21:00.000Z",
+      "topic": "Flooding",
+      "status": "ok"
+    },
+    {
+      "id": "e017cd05e1a8a0e6",
+      "title": "Atmospheric river floods Bay Area as Southern California faces High Risk of excessive rainfall",
+      "url": "https://watchers.news/2026/12/30/california-atmospheric-river-flooding",
+      "publisher": "The Watchers",
+      "published_at": "2026-12-30T10:44:20.000Z",
       "topic": "Flooding",
       "status": "ok"
     },
@@ -18,16 +27,7 @@
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-30T09:25:44.000Z",
-      "topic": "Hurricane",
-      "status": "ok"
-    },
-    {
-      "id": "f96d8d4917bc3d7d",
-      "title": "SPC Dec 30, 2026 0830 UTC Day 3 Severe Thunderstorm Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day3otlk_0830.html",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-30T08:28:00.000Z",
+      "published_at": "2026-12-30T17:40:14.000Z",
       "topic": "Hurricane",
       "status": "ok"
     }
