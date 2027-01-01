@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T08:27:43.221Z",
+  "generatedAt": "2027-01-01T08:49:29.729Z",
   "totals": {
-    "pages": 473,
-    "indexable": 468,
-    "articles": 390,
-    "sitemap": 468,
+    "pages": 475,
+    "indexable": 470,
+    "articles": 392,
+    "sitemap": 470,
     "errors": 0,
-    "warnings": 521
+    "warnings": 524
   },
   "errors": [],
   "warnings": [
@@ -283,6 +283,16 @@
     {
       "type": "topic-review",
       "page": "/pages/blog/big-crude-build-not-pump-relief/",
+      "detail": "title/description lacks a clear AI, software, or computing connection"
+    },
+    {
+      "type": "template-pattern",
+      "page": "/pages/blog/blackboard-lms-offline-unauthorized-access-seven-customers/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "topic-review",
+      "page": "/pages/blog/blackboard-lms-offline-unauthorized-access-seven-customers/",
       "detail": "title/description lacks a clear AI, software, or computing connection"
     },
     {
@@ -2322,6 +2332,11 @@
     },
     {
       "type": "template-pattern",
+      "page": "/pages/blog/what-ai-still-cannot-do-on-its-own/",
+      "detail": "generated-post metadata and shared locked layout; editorial review only"
+    },
+    {
+      "type": "template-pattern",
       "page": "/pages/blog/what-an-ai-context-window-actually-changes/",
       "detail": "generated-post metadata and shared locked layout; editorial review only"
     },
@@ -2625,7 +2640,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-08-02",
       "bodyWords": 744
     },
@@ -2649,7 +2664,7 @@
       "canonical": "https://notavello.com/exporters/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-26",
       "bodyWords": 116
     },
@@ -2757,7 +2772,7 @@
       "canonical": "https://notavello.com/pages/about",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-22",
       "bodyWords": 355
     },
@@ -2769,9 +2784,9 @@
       "canonical": "https://notavello.com/pages/blog/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
-      "lastmod": "2026-12-30",
-      "bodyWords": 710
+      "incomingLinks": 475,
+      "lastmod": "2026-12-31",
+      "bodyWords": 712
     },
     {
       "route": "/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
@@ -2781,7 +2796,7 @@
       "canonical": "https://notavello.com/pages/blog/a-calm-checklist-for-inspecting-a-suspicious-message/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 22,
+      "incomingLinks": 23,
       "lastmod": "2026-10-20",
       "bodyWords": 1090
     },
@@ -3201,9 +3216,9 @@
       "canonical": "https://notavello.com/pages/blog/all-posts/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 329,
-      "lastmod": "2026-12-30",
-      "bodyWords": 4881
+      "incomingLinks": 331,
+      "lastmod": "2026-12-31",
+      "bodyWords": 4906
     },
     {
       "route": "/pages/blog/anhydrous-ammonia-is-the-fall-farm-bill/",
@@ -3348,6 +3363,18 @@
       "incomingLinks": 4,
       "lastmod": "2026-08-14",
       "bodyWords": 1388
+    },
+    {
+      "route": "/pages/blog/blackboard-lms-offline-unauthorized-access-seven-customers/",
+      "file": "pages/blog/blackboard-lms-offline-unauthorized-access-seven-customers/index.html",
+      "title": "Blackboard Took Its LMS Offline After Unauthorized Access Hit 7 Customers — The Export | Notavello",
+      "description": "Blackboard took its LMS offline after unauthorized access hit seven customers. What students and schools should do now.",
+      "canonical": "https://notavello.com/pages/blog/blackboard-lms-offline-unauthorized-access-seven-customers/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2027-01-01",
+      "bodyWords": 1832
     },
     {
       "route": "/pages/blog/bls-truck-freight-prices-rose-as-diesel-stayed-above-six/",
@@ -5914,8 +5941,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 635
+      "lastmod": "2026-12-31",
+      "bodyWords": 639
     },
     {
       "route": "/pages/blog/page-11/",
@@ -5926,8 +5953,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 668
+      "lastmod": "2026-12-31",
+      "bodyWords": 667
     },
     {
       "route": "/pages/blog/page-12/",
@@ -5938,8 +5965,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 651
+      "lastmod": "2026-12-31",
+      "bodyWords": 640
     },
     {
       "route": "/pages/blog/page-13/",
@@ -5950,8 +5977,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 666
+      "lastmod": "2026-12-31",
+      "bodyWords": 668
     },
     {
       "route": "/pages/blog/page-14/",
@@ -5962,8 +5989,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 674
+      "lastmod": "2026-12-31",
+      "bodyWords": 671
     },
     {
       "route": "/pages/blog/page-15/",
@@ -5974,8 +6001,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 678
+      "lastmod": "2026-12-31",
+      "bodyWords": 687
     },
     {
       "route": "/pages/blog/page-16/",
@@ -5986,8 +6013,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 657
+      "lastmod": "2026-12-31",
+      "bodyWords": 664
     },
     {
       "route": "/pages/blog/page-17/",
@@ -5998,8 +6025,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 657
+      "lastmod": "2026-12-31",
+      "bodyWords": 646
     },
     {
       "route": "/pages/blog/page-18/",
@@ -6010,8 +6037,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 699
+      "lastmod": "2026-12-31",
+      "bodyWords": 696
     },
     {
       "route": "/pages/blog/page-19/",
@@ -6022,8 +6049,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 715
+      "lastmod": "2026-12-31",
+      "bodyWords": 714
     },
     {
       "route": "/pages/blog/page-2/",
@@ -6034,8 +6061,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 727
+      "lastmod": "2026-12-31",
+      "bodyWords": 718
     },
     {
       "route": "/pages/blog/page-20/",
@@ -6046,8 +6073,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 837
+      "lastmod": "2026-12-31",
+      "bodyWords": 831
     },
     {
       "route": "/pages/blog/page-21/",
@@ -6058,8 +6085,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 848
+      "lastmod": "2026-12-31",
+      "bodyWords": 826
     },
     {
       "route": "/pages/blog/page-22/",
@@ -6070,8 +6097,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 1,
-      "lastmod": "2026-12-30",
-      "bodyWords": 599
+      "lastmod": "2026-12-31",
+      "bodyWords": 700
     },
     {
       "route": "/pages/blog/page-3/",
@@ -6082,8 +6109,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 735
+      "lastmod": "2026-12-31",
+      "bodyWords": 744
     },
     {
       "route": "/pages/blog/page-4/",
@@ -6094,8 +6121,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 721
+      "lastmod": "2026-12-31",
+      "bodyWords": 726
     },
     {
       "route": "/pages/blog/page-5/",
@@ -6106,8 +6133,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 751
+      "lastmod": "2026-12-31",
+      "bodyWords": 745
     },
     {
       "route": "/pages/blog/page-6/",
@@ -6118,8 +6145,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 721
+      "lastmod": "2026-12-31",
+      "bodyWords": 727
     },
     {
       "route": "/pages/blog/page-7/",
@@ -6130,7 +6157,7 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
+      "lastmod": "2026-12-31",
       "bodyWords": 665
     },
     {
@@ -6142,8 +6169,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 641
+      "lastmod": "2026-12-31",
+      "bodyWords": 636
     },
     {
       "route": "/pages/blog/page-9/",
@@ -6154,8 +6181,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 2,
-      "lastmod": "2026-12-30",
-      "bodyWords": 675
+      "lastmod": "2026-12-31",
+      "bodyWords": 687
     },
     {
       "route": "/pages/blog/pakistan-saudi-troops-oil-bypass-routes/",
@@ -7094,6 +7121,18 @@
       "bodyWords": 957
     },
     {
+      "route": "/pages/blog/what-ai-still-cannot-do-on-its-own/",
+      "file": "pages/blog/what-ai-still-cannot-do-on-its-own/index.html",
+      "title": "What AI Still Cannot Do on Its Own — The Export | Notavello",
+      "description": "AI can explain how to fix a car. A mechanic can fix it. The jobs, skills and responsibilities that still need people, as of December 31, 2026.",
+      "canonical": "https://notavello.com/pages/blog/what-ai-still-cannot-do-on-its-own/",
+      "robots": "index, follow",
+      "inSitemap": true,
+      "incomingLinks": 2,
+      "lastmod": "2026-12-31",
+      "bodyWords": 4400
+    },
+    {
       "route": "/pages/blog/what-an-ai-context-window-actually-changes/",
       "file": "pages/blog/what-an-ai-context-window-actually-changes/index.html",
       "title": "What an AI Context Window Actually Changes — The Export | Notavello",
@@ -7725,7 +7764,7 @@
       "canonical": "https://notavello.com/pages/contact",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-22",
       "bodyWords": 117
     },
@@ -7737,7 +7776,7 @@
       "canonical": "https://notavello.com/pages/faq",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-22",
       "bodyWords": 509
     },
@@ -7749,7 +7788,7 @@
       "canonical": "https://notavello.com/pages/pricing",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-22",
       "bodyWords": 219
     },
@@ -7761,7 +7800,7 @@
       "canonical": "https://notavello.com/pages/privacy",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-22",
       "bodyWords": 320
     },
@@ -7773,7 +7812,7 @@
       "canonical": "https://notavello.com/pages/relay/",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-31",
       "bodyWords": 170
     },
@@ -7786,8 +7825,8 @@
       "robots": "index, follow",
       "inSitemap": true,
       "incomingLinks": 3,
-      "lastmod": "2026-12-31",
-      "bodyWords": 993
+      "lastmod": "2027-01-01",
+      "bodyWords": 1001
     },
     {
       "route": "/pages/sample",
@@ -7809,7 +7848,7 @@
       "canonical": "https://notavello.com/pages/sitemap",
       "robots": "noindex, follow",
       "inSitemap": false,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-12-30",
       "bodyWords": 708
     },
@@ -7821,7 +7860,7 @@
       "canonical": "https://notavello.com/pages/terms",
       "robots": "index, follow",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-22",
       "bodyWords": 277
     },
@@ -7845,7 +7884,7 @@
       "canonical": "https://notavello.com/",
       "robots": "index, follow",
       "inSitemap": false,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-22",
       "bodyWords": 333
     },
@@ -8289,7 +8328,7 @@
       "canonical": "https://notavello.com/weather",
       "robots": "",
       "inSitemap": true,
-      "incomingLinks": 473,
+      "incomingLinks": 475,
       "lastmod": "2026-07-26",
       "bodyWords": 107
     }
