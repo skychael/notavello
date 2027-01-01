@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T21:54:07.092Z",
-  "latest_success_at": "2026-12-31T21:54:07.092Z",
+  "generated_at": "2027-01-01T02:48:03.487Z",
+  "latest_success_at": "2027-01-01T02:48:03.487Z",
   "status": "ok",
   "items": [
     {
@@ -15,19 +15,19 @@
     },
     {
       "id": "ba526a051bc1f8f6",
-      "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
+      "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2026-12-31T21:53:46.000Z",
+      "published_at": "2027-01-01T02:40:19.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "33ea98b81d2d196c",
-      "title": "SPC Day 3-8 Fire Weather Outlook",
-      "url": "https://www.spc.noaa.gov/products/exper/fire_wx",
-      "publisher": "Storm Prediction Center",
-      "published_at": "2026-12-31T21:44:19.000Z",
+      "id": "02241481a809aaaf",
+      "title": "Flood Warning issued December 31 at 9:36PM EST by NWS Melbourne FL",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc58ed15da0901bd625d0bd8cb725bcffa21a9ff.001.1.cap",
+      "publisher": "National Weather Service",
+      "published_at": "2027-01-01T02:36:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     }
