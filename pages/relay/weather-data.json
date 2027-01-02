@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-02T00:47:00.447Z",
-  "latest_success_at": "2027-01-02T00:47:00.447Z",
+  "generated_at": "2027-01-02T07:48:44.040Z",
+  "latest_success_at": "2027-01-02T07:48:44.040Z",
   "status": "ok",
   "items": [
     {
-      "id": "5232a27cf48045d5",
-      "title": "Flash Flood Warning issued January 1 at 4:20PM PST until January 2 at 4:15AM PST by NWS San Diego CA",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fe1406494793a0d03ea006ac6d21c9f55a89bca.001.1.cap",
+      "id": "b04a4e1135b91053",
+      "title": "Flash Flood Warning issued January 1 at 6:14PM PST until January 2 at 4:15AM PST by NWS San Diego CA",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.168cbd739d3ec4bf8ec13ac930182080d04b7287.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2027-01-02T00:20:00.000Z",
+      "published_at": "2027-01-02T02:14:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     },
@@ -18,17 +18,17 @@
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2027-01-02T00:45:56.000Z",
+      "published_at": "2027-01-02T07:40:06.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "9171ad2dc37189f5",
-      "title": "Flood Warning issued January 1 at 4:45PM PST until January 3 at 9:21AM PST by NWS San Diego CA",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.109e44baad58f1b88b9de6861ff45e62e6a78777.001.1.cap",
-      "publisher": "National Weather Service",
-      "published_at": "2027-01-02T00:45:00.000Z",
-      "topic": "Flooding",
+      "id": "577689e4c4b11dcc",
+      "title": "SPC Jan 2, 2027 0700 UTC Day 2 Convective Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_0700.html",
+      "publisher": "Storm Prediction Center",
+      "published_at": "2027-01-02T06:54:46.000Z",
+      "topic": "Hurricane",
       "status": "ok"
     }
   ]
