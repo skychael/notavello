@@ -1,34 +1,34 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-02T07:48:44.040Z",
-  "latest_success_at": "2027-01-02T07:48:44.040Z",
+  "generated_at": "2027-01-02T15:25:24.123Z",
+  "latest_success_at": "2027-01-02T15:25:24.123Z",
   "status": "ok",
   "items": [
-    {
-      "id": "b04a4e1135b91053",
-      "title": "Flash Flood Warning issued January 1 at 6:14PM PST until January 2 at 4:15AM PST by NWS San Diego CA",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.168cbd739d3ec4bf8ec13ac930182080d04b7287.001.1.cap",
-      "publisher": "National Weather Service",
-      "published_at": "2027-01-02T02:14:00.000Z",
-      "topic": "Flooding",
-      "status": "ok"
-    },
     {
       "id": "ba526a051bc1f8f6",
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2027-01-02T07:40:06.000Z",
+      "published_at": "2027-01-02T15:22:20.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "577689e4c4b11dcc",
-      "title": "SPC Jan 2, 2027 0700 UTC Day 2 Convective Outlook",
-      "url": "https://www.spc.noaa.gov/products/outlook/day2otlk_0700.html",
+      "id": "367a48215cbad27a",
+      "title": "SPC Jan 2, 2027 1300 UTC Day 1 Convective Outlook",
+      "url": "https://www.spc.noaa.gov/products/outlook/day1otlk_1300.html",
       "publisher": "Storm Prediction Center",
-      "published_at": "2027-01-02T06:54:46.000Z",
+      "published_at": "2027-01-02T12:59:53.000Z",
       "topic": "Hurricane",
+      "status": "ok"
+    },
+    {
+      "id": "8206cebf93dbab00",
+      "title": "Flood Warning issued January 2 at 9:54AM EST by NWS Melbourne FL",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54c453e9e92ef041f947b23ce6d633e9cef0efec.001.1.cap",
+      "publisher": "National Weather Service",
+      "published_at": "2027-01-02T14:54:00.000Z",
+      "topic": "Flooding",
       "status": "ok"
     }
   ]
