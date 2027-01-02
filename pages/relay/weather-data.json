@@ -1,33 +1,33 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T18:55:59.743Z",
-  "latest_success_at": "2027-01-01T18:55:59.743Z",
+  "generated_at": "2027-01-02T00:47:00.447Z",
+  "latest_success_at": "2027-01-02T00:47:00.447Z",
   "status": "ok",
   "items": [
+    {
+      "id": "5232a27cf48045d5",
+      "title": "Flash Flood Warning issued January 1 at 4:20PM PST until January 2 at 4:15AM PST by NWS San Diego CA",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fe1406494793a0d03ea006ac6d21c9f55a89bca.001.1.cap",
+      "publisher": "National Weather Service",
+      "published_at": "2027-01-02T00:20:00.000Z",
+      "topic": "Flooding",
+      "status": "ok"
+    },
     {
       "id": "ba526a051bc1f8f6",
       "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "publisher": "National Hurricane Center",
-      "published_at": "2027-01-01T18:50:13.000Z",
+      "published_at": "2027-01-02T00:45:56.000Z",
       "topic": "Hurricane",
       "status": "ok"
     },
     {
-      "id": "b8a95af9d77c62ab",
-      "title": "Flood Warning issued January 1 at 10:12AM PST until January 2 at 10:00PM PST by NWS San Diego CA",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.281a45c7bb09f57544b003326127b22e6be8e16c.001.1.cap",
+      "id": "9171ad2dc37189f5",
+      "title": "Flood Warning issued January 1 at 4:45PM PST until January 3 at 9:21AM PST by NWS San Diego CA",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.109e44baad58f1b88b9de6861ff45e62e6a78777.001.1.cap",
       "publisher": "National Weather Service",
-      "published_at": "2027-01-01T18:12:00.000Z",
-      "topic": "Flooding",
-      "status": "ok"
-    },
-    {
-      "id": "33a2799853a9d198",
-      "title": "Winter Storm Warning issued January 1 at 6:54AM PST until January 2 at 10:00PM PST by NWS Elko NV",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.59db50f34f2c7a367c0247257f935253a9f59cf6.001.1.cap",
-      "publisher": "National Weather Service",
-      "published_at": "2027-01-01T14:54:00.000Z",
+      "published_at": "2027-01-02T00:45:00.000Z",
       "topic": "Flooding",
       "status": "ok"
     }
